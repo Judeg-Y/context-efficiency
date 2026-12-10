@@ -1,0 +1,14 @@
+{
+  "appid": "",
+  "projectname": "合成打工人",
+  "compileType": "game",
+  "setting": {
+    "urlCheck": false,
+    "es6": false,
+    "minified": false
+  },
+  "packOptions": {
+    "ignore": []
+  },
+  "condition": {}
+}

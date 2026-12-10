@@ -1,0 +1,12 @@
+{
+  "name": "hecheng-dagong",
+  "version": "1.0.0",
+  "private": true,
+  "description": "合成打工人 —— 抖音小游戏（TRAE × 抖音小游戏创作活动参赛作品）",
+  "scripts": {
+    "build": "node tools/build.js",
+    "test": "node tools/test-core.js",
+    "smoke": "node tools/smoke.js",
+    "all": "node tools/build.js && node tools/test-core.js && node tools/smoke.js"
+  }
+}
