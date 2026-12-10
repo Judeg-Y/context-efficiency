@@ -1,0 +1,13 @@
+{
+  "name": "pinzi-tt",
+  "version": "0.1.0",
+  "private": true,
+  "description": "拼出个字 —— 把 Game-Anything（MIT）的规则内核移植到抖音小游戏的示例工程",
+  "scripts": {
+    "build": "node tools/build.js",
+    "smoke": "node tools/smoke.js",
+    "ablation": "node tools/ablation.mjs 100",
+    "shots": "node tools/render-check.js /tmp/pinzi-shots",
+    "all": "node tools/build.js && node tools/smoke.js"
+  }
+}

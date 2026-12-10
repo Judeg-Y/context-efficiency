@@ -1,0 +1,8 @@
+{
+  "appid": "",
+  "projectname": "拼出个字",
+  "compileType": "game",
+  "setting": { "urlCheck": false, "es6": false, "minified": false },
+  "packOptions": { "ignore": [] },
+  "condition": {}
+}
