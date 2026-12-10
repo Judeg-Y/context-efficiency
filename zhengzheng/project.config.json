@@ -1,0 +1,11 @@
+{
+  "description": "蒸蒸日上：叠蒸笼，60 秒一局，每天同一锅",
+  "projectname": "zhengzheng-rishang",
+  "compileType": "game",
+  "appid": "",
+  "libVersion": "latest",
+  "setting": {
+    "es6": false,
+    "minified": false
+  }
+}

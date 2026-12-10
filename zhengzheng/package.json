@@ -1,0 +1,12 @@
+{
+  "name": "zhengzheng-rishang",
+  "version": "1.0.0",
+  "private": true,
+  "description": "蒸蒸日上：叠蒸笼，60 秒一局，每天同一锅",
+  "scripts": {
+    "build": "node tools/build.js",
+    "test": "node tools/build.js && node tools/test-rules.js && node tools/smoke.js",
+    "render": "node tools/render-check.js",
+    "ablation": "node tools/ablation.mjs"
+  }
+}
