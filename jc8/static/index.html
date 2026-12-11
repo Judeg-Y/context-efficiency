@@ -36,6 +36,9 @@ main{display:grid;grid-template-columns:1fr 320px;gap:16px;padding:16px;max-widt
 .opt{border:1px solid var(--line);border-radius:8px;padding:8px;cursor:pointer;background:#12161d;transition:.12s}
 .opt:hover{border-color:#3b4556}
 .opt.sel{border-color:var(--sel);background:#16233a;box-shadow:0 0 0 1px var(--sel) inset}
+.opt.off{opacity:.38;cursor:not-allowed}
+.banner{background:#3a2a12;border:1px solid var(--warn);color:#ffd591;border-radius:8px;padding:10px 14px;margin-bottom:12px}
+.nosale{color:var(--warn);font-weight:600}
 .opt .lb{font-size:13px;color:var(--dim)}
 .opt .sp{font-size:18px;font-weight:700}
 .opt .tx{font-size:11px;color:var(--dim);margin-top:2px}
@@ -102,6 +105,11 @@ function devText(d){ return d==null?'':(d>=1.139?'★可能错价 ':(d<=0.93?'�
 
 function renderToday(){
   const box=$('#today'); box.innerHTML='';
+  const open=DATA.matches.filter(m=>m.sellable).length;
+  if(!open){
+    box.insertAdjacentHTML('beforeend',
+      `<div class="banner">今天 ${DATA.matches.length} 场全部<b>还没开售</b>，赔率已放出但官方未开放投注。现在只能看盘和记录意向，不能出票——点「刷新数据」等开售后再选。</div>`);
+  }
   DATA.matches.forEach(m=>{
     const el=document.createElement('div'); el.className='card';
     const chips=(m.signals||[]).map(s=>`<span class="chip ${s.lv}">${s.tag}</span>`).join('');
@@ -112,7 +120,7 @@ function renderToday(){
       return `<div class="pool">${title}</div><div class="opts">`+arr.map(o=>{
         const on=SEL[m.match_id]&&SEL[m.match_id].key===o.key&&SEL[m.match_id].pool===o.pool;
         const tr=o.trend>0?'↑':(o.trend<0?'↓':'');
-        return `<div class="opt ${on?'sel':''}" data-mid="${m.match_id}" data-pool="${o.pool}" data-key="${o.key}">
+        return `<div class="opt ${on?'sel':''} ${m.sellable?'':'off'}" data-mid="${m.match_id}" data-pool="${o.pool}" data-key="${o.key}">
           <div class="lb">${o.label.split('·').pop()} ${tr}</div>
           <div class="sp">${o.sp.toFixed(2)}</div>
           <div class="tx">概率 ${pct(o.p_hat)} · EV ${(o.ev*100).toFixed(0)}%</div>
@@ -122,7 +130,7 @@ function renderToday(){
     const extra=Object.entries(m.extra||{}).map(([t,v])=>`<div class="xx">${t} 最热：${v.map(x=>x.k+'='+x.v.toFixed(2)).join('  ')}</div>`).join('');
     const intl=m.intl?`<div class="xx">国际盘 ${m.intl.provider} ${m.intl.dec.h.toFixed(2)}/${m.intl.dec.d.toFixed(2)}/${m.intl.dec.a.toFixed(2)}（水位${m.intl.overround}）让球 ${m.intl.spread||'-'} 大小 ${m.intl.total||'-'}</div>`:`<div class="xx">国际盘：未匹配</div>`;
     el.innerHTML=`<div class="hd"><span class="num">${m.num}</span><span class="tm">${m.home} vs ${m.away}</span>
-      <span class="lg">${m.league} · ${m.kickoff.slice(5,16)} · ${m.sellable?'可售':'未开售'}</span></div>
+      <span class="lg">${m.league} · ${m.kickoff.slice(5,16)} · ${m.sellable?'可售':'<span class="nosale">未开售</span>'}</span></div>
       <div class="head">${m.headline}</div>
       <div class="chips">${sig}</div>
       <ul class="story">${story}</ul>
@@ -137,6 +145,7 @@ function renderToday(){
 
 function toggle({mid,pool,key}){
   const m=DATA.matches.find(x=>String(x.match_id)===String(mid));
+  if(!m.sellable){alert(m.num+' 还没开售，暂时不能选');return;}
   const o=[...m.had,...m.hhad].find(x=>x.pool===pool&&x.key===key);
   if(SEL[mid]&&SEL[mid].pool===pool&&SEL[mid].key===key) delete SEL[mid];
   else SEL[mid]={match_id:m.match_id,num:m.num,home:m.home,away:m.away,pool:o.pool,key:o.key,

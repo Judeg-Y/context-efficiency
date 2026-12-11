@@ -278,6 +278,14 @@ class H(BaseHTTPRequestHandler):
             ids = [l["match_id"] for l in legs]
             if len(set(ids)) != len(ids):
                 return self._send({"ok": False, "error": "同一场比赛不能串"}, 400)
+            try:
+                sell = {m.match_id: m.sellable for m in C.fetch_pool()}
+            except Exception:  # noqa: BLE001
+                sell = {}
+            blocked = [l["num"] for l in legs if not sell.get(l["match_id"], True)]
+            if blocked:
+                return self._send({"ok": False,
+                                   "error": f"这些场次还没开售，不能记录：{'、'.join(blocked)}"}, 400)
             sp = math.prod(float(l["sp"]) for l in legs)
             p = math.prod(float(l["p_hat"]) for l in legs)
             notes = int(body.get("notes") or 1)
