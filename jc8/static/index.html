@@ -173,10 +173,28 @@ function renderAside(){
 }
 
 async function loadToday(force){
-  $('#meta').textContent='加载中…（首次约 1-2 分钟）';
-  const r=await fetch('/api/today'+(force?'?force=1':'')); DATA=await r.json();
-  $('#meta').textContent=`业务日 ${DATA.business_date} · ${DATA.count} 场 · 国际盘匹配 ${DATA.intl_matched} 场 · ★可能错价 ${DATA.star_count} 个 · 更新 ${DATA.generated.slice(11,19)}`;
-  renderToday();
+  const t0=Date.now();
+  const tick=setInterval(()=>{
+    const s=Math.round((Date.now()-t0)/1000);
+    $('#meta').textContent=`加载中… ${s}s（首次要拉赛果+国际盘，约 1-2 分钟；已有缓存则秒开）`;
+  },1000);
+  try{
+    let r=await fetch('/api/today'+(force?'?force=1':''));
+    if(!r.ok) throw new Error('接口返回 '+r.status);
+    let j=await r.json();
+    let tries=0;
+    while(j.building && tries++<90){
+      await new Promise(x=>setTimeout(x,2000));
+      r=await fetch('/api/today'); j=await r.json();
+    }
+    if(j.building) throw new Error(j.error||'后台构建超时');
+    DATA=j;
+    $('#meta').textContent=`业务日 ${DATA.business_date} · ${DATA.count} 场 · 国际盘匹配 ${DATA.intl_matched} 场 · ★可能错价 ${DATA.star_count} 个 · 更新 ${DATA.generated.slice(11,19)}`;
+    renderToday();
+  }catch(e){
+    $('#meta').innerHTML=`<span class="bad-t">加载失败：${e.message}</span> <button class="sec" onclick="loadToday(true)">重试</button>`;
+    $('#today').innerHTML=`<div class="banner">数据没拉下来：${e.message}<br>先确认服务在跑：<code>cd /workspace/jc8 &amp;&amp; python3 app.py --port 8765</code>，然后点上面的重试。</div>`;
+  }finally{ clearInterval(tick); }
 }
 
 async function loadPicks(){

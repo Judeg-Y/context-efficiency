@@ -10,6 +10,7 @@ import json
 import math
 import os
 import threading
+import time
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import urlparse, parse_qs
 
@@ -17,8 +18,35 @@ import jc8core as C
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DB = os.path.join(HERE, "data", "jc.sqlite")
-LOCK = threading.Lock()
-CACHE = {"key": None, "payload": None}
+CACHE_FILE = os.path.join(HERE, "data", "today.json")
+CACHE_TTL = 600
+STATE = {"payload": None, "building": False, "ts": None}
+
+
+def _load_cache():
+    try:
+        with open(CACHE_FILE, encoding="utf-8") as f:
+            return json.load(f)
+    except Exception:  # noqa: BLE001
+        return None
+
+
+def _save_cache(p):
+    os.makedirs(os.path.dirname(CACHE_FILE), exist_ok=True)
+    with open(CACHE_FILE, "w", encoding="utf-8") as f:
+        json.dump(p, f, ensure_ascii=False)
+
+
+def _build_bg():
+    try:
+        p = build_today()
+        _save_cache(p)
+        STATE["payload"] = p
+        STATE["ts"] = time.time()
+    except Exception as e:  # noqa: BLE001
+        STATE["error"] = str(e)
+    finally:
+        STATE["building"] = False
 
 
 # ---------------- 人话情报生成 ----------------
@@ -164,7 +192,8 @@ def build_today() -> dict:
     store = C.Store(DB)
     ms = C.fetch_pool()
     end = _dt.date.today()
-    rows = C.fetch_results((end - _dt.timedelta(days=120)).isoformat(), end.isoformat())
+    # 赛果增量拉取：库里有 120 天历史，只补最近 10 天，避免每次全量重拉
+    rows = C.fetch_results((end - _dt.timedelta(days=10)).isoformat(), end.isoformat())
     store.save_results(rows)
     fi = C.FormIndex(store.recent_results(120))
     ds = set()
@@ -257,10 +286,19 @@ class H(BaseHTTPRequestHandler):
         if u.path == "/api/today":
             q = parse_qs(u.query)
             force = q.get("force", ["0"])[0] == "1"
-            with LOCK:
-                if force or CACHE["payload"] is None:
-                    CACHE["payload"] = build_today()
-                return self._send(CACHE["payload"])
+            if STATE["payload"] is None:
+                STATE["payload"] = _load_cache()
+                if STATE["payload"]:
+                    STATE["ts"] = os.path.getmtime(CACHE_FILE)
+            fresh = bool(STATE["payload"]) and STATE["ts"] and (time.time() - STATE["ts"] < CACHE_TTL)
+            if force or not fresh:
+                if not STATE["building"]:
+                    STATE["building"] = True
+                    STATE.pop("error", None)
+                    threading.Thread(target=_build_bg, daemon=True).start()
+                if not STATE["payload"]:
+                    return self._send({"building": True, "error": STATE.get("error")})
+            return self._send(STATE["payload"])
         if u.path == "/api/picks":
             store = C.Store(DB)
             return self._send({"picks": store.picks()})
