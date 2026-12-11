@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>竞彩选注台</title>
+<style>
+:root{--bg:#0f1217;--card:#171b22;--line:#262c36;--fg:#e6e9ee;--dim:#8b95a5;
+--star:#f5c542;--hot:#ff7a45;--bad:#5b6577;--warn:#e0a030;--ok:#3fb950;--sel:#1f6feb}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:14px/1.6 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
+header{position:sticky;top:0;z-index:9;background:#12161d;border-bottom:1px solid var(--line);padding:10px 16px}
+.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+h1{font-size:16px;margin:0;font-weight:600}
+.meta{color:var(--dim);font-size:12px}
+.tabs{margin-left:auto;display:flex;gap:6px}
+.tab{padding:5px 12px;border:1px solid var(--line);border-radius:6px;cursor:pointer;color:var(--dim)}
+.tab.on{color:#fff;border-color:var(--sel);background:#16233a}
+main{display:grid;grid-template-columns:1fr 320px;gap:16px;padding:16px;max-width:1400px;margin:0 auto}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;margin-bottom:12px}
+.hd{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.num{color:var(--star);font-weight:600}
+.tm{font-size:16px;font-weight:600}
+.lg{color:var(--dim);font-size:12px}
+.head{margin:8px 0;padding:8px 10px;border-left:3px solid var(--star);background:#1b2029;border-radius:0 6px 6px 0;font-weight:600}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0}
+.chip{font-size:12px;padding:2px 8px;border-radius:20px;border:1px solid var(--line);color:var(--dim)}
+.chip.star{color:#1a1200;background:var(--star);border-color:var(--star);font-weight:600}
+.chip.hot{color:#fff;background:var(--hot);border-color:var(--hot)}
+.chip.bad{color:#fff;background:var(--bad);border-color:var(--bad)}
+.chip.warn{color:#1a1200;background:var(--warn);border-color:var(--warn)}
+.story{color:#c3cad6;margin:6px 0;padding-left:18px}
+.story li{margin:2px 0}
+.opts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:8px}
+.opt{border:1px solid var(--line);border-radius:8px;padding:8px;cursor:pointer;background:#12161d}
+.opt:hover{border-color:#3b4556}
+.opt.sel{border-color:var(--sel);background:#16233a;box-shadow:0 0 0 1px var(--sel) inset}
+.opt.off{opacity:.38;cursor:not-allowed}
+.opt .lb{font-size:13px;color:var(--dim)}
+.opt .sp{font-size:18px;font-weight:700}
+.opt .tx{font-size:11px;color:var(--dim);margin-top:2px}
+.opt .dev{font-size:11px;font-weight:600}
+.dev.star{color:var(--star)} .dev.bad{color:var(--bad)} .dev.ok{color:var(--ok)}
+.pool{font-size:12px;color:var(--dim);margin-top:10px}
+.xx{font-size:12px;color:var(--dim);margin-top:6px}
+aside{position:sticky;top:64px;height:fit-content}
+.sel-leg{border-bottom:1px solid var(--line);padding:6px 0;font-size:13px}
+.kv{display:flex;justify-content:space-between;padding:3px 0}
+button{background:var(--sel);color:#fff;border:0;border-radius:6px;padding:8px 14px;cursor:pointer;font-size:14px}
+button.sec{background:#262c36} button:disabled{opacity:.45;cursor:not-allowed}
+input[type=number]{background:#12161d;border:1px solid var(--line);color:var(--fg);border-radius:6px;padding:5px;width:70px}
+.banner{background:#3a2a12;border:1px solid var(--warn);color:#ffd591;border-radius:8px;padding:10px 14px;margin-bottom:12px}
+.nosale{color:var(--warn);font-weight:600}
+.bad-t{color:var(--hot)} .good-t{color:var(--ok)}
+.tag{display:inline-block;font-size:11px;padding:1px 7px;border-radius:10px;border:1px solid var(--line);color:var(--dim)}
+.tag.hit{color:#fff;background:var(--ok);border-color:var(--ok)}
+.tag.miss{color:#fff;background:var(--bad);border-color:var(--bad)}
+.hide{display:none}
+</style>
+</head>
+<body>
+<header>
+  <div class="row">
+    <h1>竞彩选注台</h1>
+    <span class="meta" id="meta">加载中…</span>
+    <div class="tabs">
+      <span class="tab on" data-t="today">今日赛事</span>
+      <span class="tab" data-t="picks">我的记录</span>
+      <button class="sec" id="reload">刷新数据</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section id="today"></section>
+  <aside>
+    <div class="card">
+      <div class="row"><b>选注单</b><span class="meta" id="nlegs">0 腿</span></div>
+      <div id="legs"></div>
+      <div style="margin-top:10px">
+        <div class="kv"><span>连乘 SP</span><b id="sp">-</b></div>
+        <div class="kv"><span>全中概率</span><b id="ph">-</b></div>
+        <div class="kv"><span>期望回报</span><b id="ev">-</b></div>
+        <div class="kv"><span>注数 / 成本</span><span><input type="number" id="notes" value="1" min="1"> 注 = <b id="cost">2</b> 元</span></div>
+        <div class="kv"><span>命中奖金</span><b id="pay">-</b></div>
+      </div>
+      <div id="rule" class="meta" style="margin:8px 0"></div>
+      <button id="save" disabled>记录这笔</button>
+    </div>
+  </aside>
+</main>
+
+<section id="picks" class="hide" style="max-width:1400px;margin:0 auto;padding:0 16px 40px"></section>
+
+<script>
+let DATA=null, SEL={};
+const $=s=>document.querySelector(s);
+const pct=x=>(x*100).toFixed(1)+'%';
+const devClass=d=>d==null?'':(d>=1.139?'star':(d<=0.93?'bad':'ok'));
+const devText=d=>d==null?'':(d>=1.139?'★可能错价 ':(d<=0.93?'定价偏高 ':''))+'偏离'+d.toFixed(2);
+
+function optRow(m,arr,title){
+  if(!arr.length) return `<div class="pool">${title}：未开盘</div>`;
+  return `<div class="pool">${title}</div><div class="opts">`+arr.map(o=>{
+    const on=SEL[m.match_id]&&SEL[m.match_id].key===o.key&&SEL[m.match_id].pool===o.pool;
+    const tr=o.trend>0?'↑':(o.trend<0?'↓':'');
+    return `<div class="opt ${on?'sel':''} ${m.sellable?'':'off'}" data-mid="${m.match_id}" data-pool="${o.pool}" data-key="${o.key}">
+      <div class="lb">${o.label.split('·').pop()} ${tr}</div>
+      <div class="sp">${o.sp.toFixed(2)}</div>
+      <div class="tx">概率 ${pct(o.p_hat)} · EV ${(o.ev*100).toFixed(0)}%</div>
+      ${o.dev!=null?`<div class="dev ${devClass(o.dev)}">${devText(o.dev)}</div>`:''}
+    </div>`;}).join('')+`</div>`;
+}
+
+function renderToday(){
+  const box=$('#today'); box.innerHTML='';
+  if(!DATA.matches.some(m=>m.sellable))
+    box.insertAdjacentHTML('beforeend',`<div class="banner">今天 ${DATA.matches.length} 场全部<b>还没开售</b>，赔率已放出但官方未开放投注。只能看盘，不能出票——点「刷新数据」等开售。</div>`);
+  DATA.matches.forEach(m=>{
+    const el=document.createElement('div'); el.className='card';
+    const sig=(m.signals||[]).map(s=>`<span class="chip ${s.lv}">${s.tag} · ${s.text}</span>`).join('');
+    const story=(m.story||[]).map(s=>`<li>${s}</li>`).join('');
+    const extra=Object.entries(m.extra||{}).map(([t,v])=>`<div class="xx">${t} 最热：${v.map(x=>x.k+'='+x.v.toFixed(2)).join('  ')}</div>`).join('');
+    const intl=m.intl?`<div class="xx">国际盘 ${m.intl.provider} ${m.intl.dec.h.toFixed(2)}/${m.intl.dec.d.toFixed(2)}/${m.intl.dec.a.toFixed(2)}（水位${m.intl.overround}）让球 ${m.intl.spread||'-'} 大小 ${m.intl.total||'-'}</div>`:`<div class="xx">国际盘：未匹配</div>`;
+    const h2=m.h2h&&m.h2h.n?`<div class="xx">历史交锋 ${m.h2h.n} 场：主${m.h2h.home_wins} 平${m.h2h.draws} 客${m.h2h.away_wins}</div>`:'';
+    el.innerHTML=`<div class="hd"><span class="num">${m.num}</span><span class="tm">${m.home} vs ${m.away}</span>
+      <span class="lg">${m.league} · ${m.kickoff.slice(5,16)} · ${m.sellable?'可售':'<span class="nosale">未开售</span>'}</span></div>
+      <div class="head">${m.headline}</div>
+      <div class="chips">${sig}</div>
+      <ul class="story">${story}</ul>
+      ${optRow(m,m.had,'胜平负')}${optRow(m,m.hhad,'让球胜平负')}
+      ${h2}${extra}${intl}
+      <div class="xx">阵容/伤停：暂无数据源（不编造）</div>`;
+    box.appendChild(el);
+  });
+  box.querySelectorAll('.opt').forEach(e=>e.onclick=()=>toggle(e.dataset));
+  renderAside();
+}
+
+function toggle({mid,pool,key}){
+  const m=DATA.matches.find(x=>String(x.match_id)===String(mid));
+  if(!m.sellable){alert(m.num+' 还没开售，暂时不能选');return;}
+  const o=[...m.had,...m.hhad].find(x=>x.pool===pool&&x.key===key);
+  if(SEL[mid]&&SEL[mid].pool===pool&&SEL[mid].key===key) delete SEL[mid];
+  else SEL[mid]={match_id:m.match_id,num:m.num,home:m.home,away:m.away,pool:o.pool,key:o.key,
+    label:o.label,sp:o.sp,p_hat:o.p_hat,goal_line:o.goal_line,kickoff:m.kickoff};
+  renderToday();
+}
+
+function renderAside(){
+  const legs=Object.values(SEL);
+  $('#nlegs').textContent=legs.length+' 腿';
+  $('#legs').innerHTML=legs.map(l=>`<div class="sel-leg"><b>${l.num}</b> ${l.home}vs${l.away}<br>
+    <span class="meta">${l.label} · SP ${l.sp.toFixed(2)} · ${pct(l.p_hat)}</span></div>`).join('')||'<div class="meta">点击左侧选项加入</div>';
+  const notes=Math.max(1,parseInt($('#notes').value)||1);
+  if(!legs.length){['sp','ph','ev','pay'].forEach(i=>$('#'+i).textContent='-');$('#cost').textContent='2';$('#rule').textContent='';$('#save').disabled=true;return;}
+  const sp=legs.reduce((a,l)=>a*l.sp,1), ph=legs.reduce((a,l)=>a*l.p_hat,1), ev=ph*sp-1;
+  $('#sp').textContent=sp.toFixed(2); $('#ph').textContent=pct(ph);
+  $('#ev').innerHTML=`<span class="${ev>=0?'good-t':'bad-t'}">${(ev*100).toFixed(1)}%</span>`;
+  $('#cost').textContent=2*notes; $('#pay').textContent=(sp*2*notes).toFixed(0)+' 元';
+  $('#rule').innerHTML=legs.length<2?'<span class="bad-t">至少 2 腿才能串</span>':'<span class="good-t">合规</span>';
+  $('#save').disabled=legs.length<2;
+}
+
+async function loadToday(force){
+  const t0=Date.now();
+  const tick=setInterval(()=>{
+    $('#meta').textContent=`加载中… ${Math.round((Date.now()-t0)/1000)}s（首次要回填赛果+拉国际盘，约 1-2 分钟；有缓存则秒开）`;
+  },1000);
+  try{
+    let r=await fetch('/api/today'+(force?'?force=1':''));
+    if(!r.ok) throw new Error('接口返回 '+r.status);
+    let j=await r.json(), tries=0;
+    while(j.building && tries++<120){
+      await new Promise(x=>setTimeout(x,2000));
+      r=await fetch('/api/today'); j=await r.json();
+    }
+    if(j.building) throw new Error(j.error||'后台构建超时');
+    DATA=j;
+    $('#meta').textContent=`业务日 ${DATA.business_date} · ${DATA.count} 场 · 国际盘匹配 ${DATA.intl_matched} 场 · ★可能错价 ${DATA.star_count} 个 · 更新 ${DATA.generated.slice(11,19)}`;
+    renderToday();
+  }catch(e){
+    $('#meta').innerHTML=`<span class="bad-t">加载失败：${e.message}</span> <button class="sec" onclick="loadToday(true)">重试</button>`;
+    $('#today').innerHTML=`<div class="banner">数据没拉下来：${e.message}<br>确认服务在跑：<code>cd /workspace/jc8 &amp;&amp; python3 app.py --port 8765</code>，然后点重试。</div>`;
+  }finally{ clearInterval(tick); }
+}
+
+async function loadPicks(){
+  const {picks}=await (await fetch('/api/picks')).json();
+  const box=$('#picks');
+  box.innerHTML=`<div class="card"><div class="row"><b>我的记录</b><button class="sec" id="settleAll">全部校对</button></div>${picks.length?'':'<div class="meta">还没有记录</div>'}</div>`;
+  picks.forEach(p=>{
+    const d=document.createElement('div'); d.className='card';
+    const st=p.settled?`<span class="tag ${p.hit?'hit':'miss'}">${p.hit?'命中':'未中'}</span>`:'<span class="tag">待校对</span>';
+    d.innerHTML=`<div class="row"><b>#${p.id}</b>${st}<span class="meta">${p.ts} · 业务日 ${p.bdate}</span></div>
+      ${p.legs.map(l=>`<div class="sel-leg"><b>${l.num}</b> ${l.home}vs${l.away} · ${l.label} · SP ${Number(l.sp).toFixed(2)}</div>`).join('')}
+      <div class="kv"><span>连乘SP</span><b>${Number(p.sp).toFixed(2)}</b></div>
+      <div class="kv"><span>成本 / 奖金 / 盈亏</span><b>${p.cost} 元 / ${p.settled?Number(p.payout).toFixed(0)+' 元':'?'} / ${p.settled?(p.profit>=0?'+':'')+Number(p.profit).toFixed(0)+' 元':'?'}</b></div>
+      ${p.settled?'':`<button class="sec" data-settle="${p.id}">校对这场</button>`}<div id="d${p.id}"></div>`;
+    box.appendChild(d);
+  });
+  box.querySelectorAll('[data-settle]').forEach(b=>b.onclick=()=>settle(Number(b.dataset.settle)));
+  const sa=$('#settleAll'); if(sa) sa.onclick=()=>settle(null);
+}
+
+async function settle(id){
+  const j=await (await fetch('/api/settle',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id})})).json();
+  (j.results||[]).forEach(x=>{
+    const el=$('#d'+x.id); if(!el) return;
+    el.innerHTML=x.settled?`<div class="meta" style="margin-top:8px">${x.detail.map(d=>`${d.num} ${d.label} → ${d.score||''} ${d.status}`).join('<br>')}</div>`
+      :`<div class="meta bad-t" style="margin-top:8px">未开奖：${x.detail.filter(d=>d.status==='未开奖').map(d=>d.num).join('、')}</div>`;
+  });
+  loadPicks();
+}
+
+$('#notes').oninput=renderAside;
+$('#save').onclick=async()=>{
+  const legs=Object.values(SEL);
+  const j=await (await fetch('/api/picks',{method:'POST',headers:{'Content-Type':'application/json'},
+    body:JSON.stringify({legs,bdate:DATA.business_date,notes:Math.max(1,parseInt($('#notes').value)||1)})})).json();
+  if(j.ok){SEL={};renderToday();alert('已记录 #'+j.id);document.querySelector('[data-t=picks]').click();}
+  else alert(j.error||'失败');
+};
+$('#reload').onclick=()=>loadToday(true);
+document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>{
+  document.querySelectorAll('.tab').forEach(x=>x.classList.remove('on'));t.classList.add('on');
+  const tab=t.dataset.t;
+  $('#today').parentElement.classList.toggle('hide',tab!=='today');
+  $('#picks').classList.toggle('hide',tab!=='picks');
+  if(tab==='picks') loadPicks();
+});
+loadToday(false);
+</script>
+</body>
+</html>
