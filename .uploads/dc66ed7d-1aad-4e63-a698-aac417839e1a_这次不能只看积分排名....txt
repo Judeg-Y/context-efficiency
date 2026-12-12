@@ -1,0 +1,984 @@
+这次不能只看积分排名和胜平负赔率了。我把这8场重新按球队状态、上一场比赛、赛后动态、伤停和战术对位来研究。
+
+我先说一个重要结论：**深入查完之后，我认为前一轮有几场判断需要调整，尤其是007、009、011和018。** 不能因为之前已经选了某个方向，就继续替原来的判断找理由。
+
+本轮分析以2026年12月12日赛前能够查到的资料为准。预测阵容不等于官方首发，伤停也要区分确定缺席和存疑。
+
+## **一、8场比赛的初步复核**
+
+## **复核后的单场方向**
+
+| 场次  | 对阵            | 重新判断 |
+| --- | ------------- | ---- |
+| 005 | 斯托克城 vs 西布朗   | 平    |
+| 006 | 莱万特 vs 阿拉维斯   | 负    |
+| 007 | 卡利亚里 vs 威尼斯   | 负/平  |
+| 009 | 帕德博恩 vs 埃尔沃斯堡 | 平/负  |
+| 011 | 富勒姆 vs 布伦特福德  | 负    |
+| 015 | 曼城 vs 切尔西     | 胜    |
+| 018 | 科莫 vs 博洛尼亚    | 胜/平  |
+| 012 | 利物浦 vs 利兹联    | 胜    |
+
+这里的斜杠表示尚未形成足够强的单一方向，后面会逐场解释。不是让你购买双选。
+
+我特别关注一个因素：**伤停对阵型的影响，而不是简单统计缺席人数。**
+
+比如一个边后卫缺阵，如果替补是同类型球员，影响可能有限；但如果导致中卫客串边后卫，整条防线的横向移动和边路保护就可能出现问题。
+
+# **二、逐场深入分析**
+
+## **005 斯托克城 vs 西布朗**
+
+暂定：平
+
+中等信心
+
+[Stoke City v Swansea City - Sky Bet Championship 2026/27](https://images.openai.com/static-rsc-4/Eq3gHEySSjkZwg4Q2nT-Pp38N1v3B0ttHFjCY_bYlIYkSBZk-d9V-K8pV7K6C43Kh5A7Y3qgDBjwo4AKqyKwZ6SMwmVw2zpIKXf0lsk7OpZmdbTWTz5MrqpYTY-SeEEtNMGpSBkhJVF8lsTlvj5rl-oFW7qoZk5WYBve8vXmf4iZ1iUsYKi6FR31n-5x0T6D?purpose=inline)
+
+[West Brom debrief: Hunger and desire in spades, right-sided raids and Price proves point | Express & Star](https://images.openai.com/static-rsc-4/OAJ7kHETtcrYApZRFIGTnHveNATJWt-hwh8INmLZNXoY3l9djyq_Ag2l_9baZ79MEq89H-Q-1lKl65Wv9HSSepU2z8LxWPshfbHD3qmlbMw2aVHMYutxleLg35hm7w6To6pHQhyhi6fzdCIaiTcg_HAeklRbo3FGK0qJz_9TBc8?purpose=inline)
+
+[Stoke City: 'It's a brilliant time to be a Potters fan again' - BBC Sport](https://images.openai.com/static-rsc-4/NSpsnlWWew_M-zbBh9kBBuQBBWGCHQJucmf_wvYwXsuFGYweQ9CVApSGQW2_6H_0Zpiq7kBTDMSj4gntImpJO3Rc2QxJpLSzrXoiGY9ilk4iRIL1evij_ywTb7cZOsfzwVKG4c1TvCZW1qrvrt0khSpekxswTQ3Tc7HNdxzjzHY?purpose=inline)
+
+11
+
+**1. 近期战绩**
+
+斯托克城最近六场联赛：
+
+- 胜、胜、胜、负、胜、负。
+- 上一场客场0:2输给林肯城。
+- 此前主场表现不错，最近四个主场全部获胜。
+
+西布朗最近六场：
+
+- 胜、平、胜、胜、胜、平。
+- 上一场主场1:1战平卡迪夫城。
+- 联赛已经连续11场不败，7胜4平。
+
+两队目前积分榜仅相差一分，西布朗排第三，斯托克城排第四。
+
+[image](https://www.google.com/s2/favicons?domain=https://www.sportsmole.co.uk\&sz=32)
+
+Sports Mole+1
+
+
+
+**2. 上一场后的重要新闻**
+
+斯托克城上一场输给林肯城，防守球员 Bosun Lawal 的表现受到质疑，主教练可能调整首发，让 Talovierov 顶替他。
+
+西布朗上一场虽然只拿到平局，但球队的不败走势没有中断。需要注意的是，他们的客场战绩非常出色，本赛季前10个客场取得6胜2平2负。
+
+这意味着斯托克城的主场优势，并没有表面上那么容易兑现。
+
+[image](https://www.google.com/s2/favicons?domain=https://www.sportsmole.co.uk\&sz=32)
+
+Sports Mole+1
+
+
+
+**3. 伤停情况**
+
+| 球队   | 主要缺席                                 |
+| ---- | ------------------------------------ |
+| 斯托克城 | Soumaré、Cissé、Ampah                  |
+| 西布朗  | Pereira、Collyer、Price、Diakité、Galves |
+
+西布朗的右后卫位置伤病尤其严重：
+
+- Galves缺席。
+- Pereira缺席。
+- Campbell可能继续客串右后卫。
+
+中场 Diakité 的缺席也影响防守覆盖。
+
+[image](https://www.google.com/s2/favicons?domain=https://football-fixtures.co.uk\&sz=32)
+
+Football Fixtures+1
+
+
+
+**4. 阵型和针对性**
+
+预计双方：
+
+- 斯托克城：3-4-2-1
+- 西布朗：4-4-2
+
+斯托克城的主要攻击路线是两个翼卫向前推进，Manhoef和McGlynn在前锋身后活动，George Hirst负责禁区终结。
+
+西布朗则可以利用两个前锋牵制三中卫，再通过边路球员寻找传中机会。
+
+这里有一个关键对位：
+
+斯托克城的翼卫前插，会给西布朗反击留下边路空间；但西布朗右后卫人员不整，斯托克城同样可以重点冲击这一侧。
+
+双方都有可以利用的弱点。
+
+**我的判断：**
+
+原来我给这场平局，现在反而更加认可平局。
+
+西布朗状态更好，但斯托克城主场有真实战斗力。两队都不是特别容易被打穿的类型。
+
+单场首选：**平**。
+
+参考比分：1:1。
+
+## **006 莱万特 vs 阿拉维斯**
+
+暂定：负
+
+中等信心
+
+[Levante UD v Deportivo Alaves - LaLiga EA Sports](https://images.openai.com/static-rsc-4/2l6o1UuhmvGBNlVQ3wMVP6cv6Ugz8rcfotkS1qe8Q5cLP6J5gyY4U-uQQk8xoYeQ3ZaWhl7f-BC3hDxyXxPgAKuNdS_qZ-d-zeh8H4wMbJBeJJYnNLknfIj1dwZQP_48mweJLfKWaOQAvQefinCQy5H376TMHsGCHMfLemaPfhq3Yp-B3v8ToSgwgTH7oOYb?purpose=inline)
+
+[Espí y Arriaga sacan al Levante del descenso y hunden al Mallorca | 			Plaza Deportiva](https://images.openai.com/static-rsc-4/l_m-JwOEaWnObjVe-pn2tLPf1IZgs3khSnEWPImYiAZtwM_nqmqDTlYoiEjCQLojkpM_z8kseuGIRSAvvkSjaUETOnYOPZ_T0weMw2LD9HwqCm5zGS-dR-YwBl2lI2EBtPVXD1EdpJJLXGXqlR1zUlK26qP4Pm2sjcJAjgY5UK4?purpose=inline)
+
+[Deportivo Alaves v CA Osasuna - LaLiga EA Sports 2026/27](https://images.openai.com/static-rsc-4/HQR88mzOxIQ-qw5HdA_9PvRa4pdTecK3LWZ1jkCeudPPgDhxERNbBH9MQ3HNFSz7WeNtcA1S6CXJcTrHTyO74JawQ0pn8cCjAZ0cC_Rdrv4Ii-NnrKKYPWam9IixIdYtQxAdJJ6qm6D7j8Mrl-CEf-28nbqFNFYkSni5TXH-dCYLGB3vZEFyFu0h-q9P1nLE?purpose=inline)
+
+8
+
+**1. 近期战绩**
+
+莱万特：
+
+- 最近五场：负、平、平、负、负。
+- 上一场12月5日，客场1:2输给巴列卡诺。
+- 最近八场仅有一场胜利。
+- 连续多场比赛无法保持零封。
+
+阿拉维斯：
+
+- 最近五场：胜、平、胜、平、负。
+- 上一场12月4日，主场2:2战平西班牙人。
+- 最近八场只有一场失利。
+- 客场连续多场保持不败。
+
+两队排名差距也比较明显：莱万特第18，阿拉维斯第9。
+
+[image](https://www.google.com/s2/favicons?domain=https://sports.yahoo.com\&sz=32)
+
+Yahoo Sports+2
+
+
+
+**2. 上一场后的重要新闻**
+
+莱万特最值得注意的并不是普通伤停，而是主教练 Luís Castro 面临的压力。
+
+12月11日，他公开表示仍然得到俱乐部管理层支持，并呼吁球迷支持球队。
+
+他还专门评价了阿拉维斯的特点：球队非常积极、纵向进攻速度快，前锋能够通过两三次传球形成威胁。
+
+这实际上也反映了莱万特教练组对本场的担忧。
+
+[image](https://www.google.com/s2/favicons?domain=https://www.tufutbolero.com\&sz=32)
+
+TuFutbolero
+
+
+
+**3. 伤停**
+
+莱万特：
+
+- Toljan：腿筋伤。
+- Manu Sánchez：膝伤。
+- Oriol Rey：腹股沟伤。
+
+阿拉维斯：
+
+- Facundo Garcés：十字韧带伤。
+- Mikel Rodríguez：十字韧带伤。
+- Toni Martínez及其他人员还需要结合最终名单确认。
+
+莱万特的问题主要在后防边路和中场人员完整性。
+
+**4. 阵型和针对性**
+
+根据最近首发，莱万特大致以4后卫体系为基础，阿拉维斯同样具备4后卫阵型的使用基础。具体首发阵型还需等待官方名单。
+
+战术关键：
+
+- 莱万特需要通过中场传控建立进攻。
+- 阿拉维斯更适合抢断后快速向前。
+- 莱万特边后卫缺席，会影响边路保护。
+- 阿拉维斯如果让前锋直接攻击中卫与边后卫之间的空间，可能取得优势。
+
+这里最危险的情况是莱万特急于赢球，主动压上，反而给阿拉维斯反击空间。
+
+**我的判断：负。**
+
+这场我比之前更坚定客胜，但要注意阿拉维斯客场取胜不等于没有平局风险。
+
+参考比分：0:1、1:2。
+
+## **007 卡利亚里 vs 威尼斯**
+
+暂定：负
+
+高风险
+
+[Cagliari Calcio v Atalanta BC - Serie A](https://images.openai.com/static-rsc-4/C_iBEcOlV_ue-V_vq1YLEcexWT6tFyKU8CeQh53dLg7Jo4aZjAYwm8CIzLqvEWAMJNQduqffQeutexv-p-z6wTcB45Sb2w9uPE930YLt27GmI01xXEpyXuscYm_EOJZUqCzhE6IKmdjIUsFhAk_pidPh-eTGWFO_BDhu9i7M-XSDI1lOuIEmv5f5PxOI8vBN?purpose=inline)
+
+[Venezia FC v US Sassuolo - Serie A 2026/27](https://images.openai.com/static-rsc-4/HfbQOSI-yUWqYz3SkkTk6u-H75gTYI1RA_2paUB7PDXfLjSTB-UB2s3qkLK3rcrg8Yg87OCl7dOsAKkymKW9KCPU7G0U_EriurgXqXyGVbFWgVYWJM0nYF0qaVYbiPNcksS5Z9UCKb2yPN_-c-0AMWRSQIOK3ADFcza9cKY_KQJCU7pySY2SmMRdp2V3Yc-c?purpose=inline)
+
+[Cagliari-Lazio, tanti errori e poca qualità: finisce 0-0 - Calcio - La Repubblica](https://images.openai.com/static-rsc-4/ZGBcmwEJppq-bivPf6ITfPyuKQODsPOSC9R9DalpfcMQHlhMBNEMoCfIJHm_3axeDd2V_pHpDAttQEPPcxSgq_fAafgDUTEhzMkEo4cj8I6CMTZKDeiCKh3Am3UWmmdzEwa2TouB_3s7TwPO7sVyKm0WvodFO0fkTZ_t-tY2YAA?purpose=inline)
+
+10
+
+这场是我认为最值得重新审视的一场。
+
+**1. 近期战绩**
+
+卡利亚里最近五场：
+
+- 负、胜、负、负、负。
+- 上一场客场1:3输给佛罗伦萨。
+- 过去八场联赛输了七场。
+
+威尼斯最近五场：
+
+- 胜、平、负、胜、负。
+- 上一场主场2:1战胜萨索洛。
+- 最近两场取得一胜一平。
+
+从最近状态看，威尼斯反而更好。
+
+[image](https://www.google.com/s2/favicons?domain=https://football-fixtures.co.uk\&sz=32)
+
+Football Fixtures+1
+
+
+
+**2. 上一场后的重大新闻**
+
+这里有一个非常重要的新闻。
+
+意大利通讯社 ANSA 在12月10日报道：
+
+卡利亚里主教练 Pisacane 决定让球队集中封闭训练，以应对近期持续低迷。
+
+这不是普通的赛前集训，而是球队连续遭遇糟糕成绩之后的管理措施。
+
+与此同时，教练还在考虑调整后防线和锋线。
+
+- Mina大概率无法出场。
+- Kofler恢复情况不理想。
+- Mendy停赛。
+- Nzola有望重新获得首发机会。
+
+这几个变化会直接影响卡利亚里的中后场稳定性和前场支点。
+
+[image](https://www.google.com/s2/favicons?domain=https://www.ansa.it\&sz=32)
+
+ANSA.it
+
+
+
+**3. 伤停**
+
+卡利亚里：
+
+- Mina：膝伤。
+- Kofler：膝伤，恢复状态待定。
+- Deiola：累积黄牌停赛。
+- Mendy：红牌停赛。
+- Felici：十字韧带伤。
+
+威尼斯：
+
+- Franjić：肩部伤。
+- 其他个别伤员需要以最终名单为准。
+
+卡利亚里伤停的严重程度明显高于威尼斯，尤其是后防中路和中场防守覆盖。
+
+**4. 阵型对位**
+
+预计：
+
+- 卡利亚里：4-3-2-1
+- 威尼斯：3-5-2
+
+这是一个很有意思的战术对位。
+
+**卡利亚里的进攻结构**
+
+4-3-2-1
+
+**单前锋**
+
+Nzola / Maldini
+
+**双前腰**
+
+两个内收攻击手
+
+**三中场**
+
+控制中路、组织推进
+
+**威尼斯的防守结构**
+
+**双前锋**
+
+**五中场**
+
+翼卫提供宽度，三中场保护中路
+
+**三中卫**
+
+阵型依据赛前预测名单整理，非官方确认。
+
+威尼斯的三中卫体系能够压缩卡利亚里双前腰的活动空间。
+
+卡利亚里想打穿威尼斯，必须通过边路拉开防守，再寻找中路空当。
+
+但卡利亚里的边路推进和中路保护都可能受到伤停影响。
+
+反过来，威尼斯的双前锋可以直接攻击卡利亚里中卫之间的空隙。
+
+**我的判断发生变化：原来选平，现在倾向负。**
+
+不过这场有一个反向因素：卡利亚里封闭训练，球队可能出现明显的反弹。
+
+因此我不会给客胜很高信心。
+
+参考比分：0:1、1:1。
+
+## **009 帕德博恩 vs 埃尔沃斯堡**
+
+暂定：平
+
+高风险
+
+[SC Paderborn 07 v Hamburger SV - Bundesliga 2026/27](https://images.openai.com/static-rsc-4/x1Ihk1XGqxwXXnaCib9e6epRDXi0b1-ruI46dlg9eb29xTUMqnYOrNm3jjL9tCuQ-SskfpMpqD3kZthn0WZbK0HCECY5UfOEn7yE4cKfOTn-UE_XhqNL0IQqrI5m88lbEh7dkp37Lwne5ILe3v27P_LRIaogq2Epion_imAME7v39jyLeg6tlwcRKFbtBtO6?purpose=inline)
+
+[2. Bundesliga: Elversberg springt auf Rang zwei](https://images.openai.com/static-rsc-4/dk01gtdyva2eYpmcUuepULrONyxQMccZWFqkUHrTL8YhRJWqzEaSwZLb7xzwm9jXSTmgqCza8QTTUn_PlSK8vrj94LLqpVceiRRdJtOTYhbnZx2z7WKlpb07zBkw8U9HPF4r4RsrmE2s1fXWdTCoTN22XHpAvgZdEDGFGSUCE-k?purpose=inline)
+
+[SV Darmstadt 98 v SC Paderborn 07 - 2. Bundesliga](https://images.openai.com/static-rsc-4/Arly4e_Ei-8MfZTgyOrWQtTsIeNokKgvmGp5WmUERPevyN9StgWzuW8W5e2Xbiy5JOrrdeef2nSgniaLjD3d3P7zZnlSy5e1Cvj9VTZgB4gzUgqHH9k9qNb2NcTx6pOuyymWa14vAdqXeFUipwLSeLcLhBPZbSo2_JoHyapaulGdWejL7EaMPc9ywl7hqwis?purpose=inline)
+
+5
+
+这场我需要纠正上一轮的判断：我之前选帕德博恩主胜，依据不足。
+
+**1. 近期战绩**
+
+帕德博恩最近五场：
+
+| 对手    | 结果   |
+| ----- | ---- |
+| 拜仁    | 0:1负 |
+| 沙尔克04 | 8:1胜 |
+| 勒沃库森  | 0:4负 |
+| 法兰克福  | 2:2平 |
+| 门兴    | 0:0平 |
+
+埃尔沃斯堡最近五场：
+
+| 对手   | 结果   |
+| ---- | ---- |
+| 斯图加特 | 5:2胜 |
+| 科隆   | 0:5负 |
+| 弗赖堡  | 0:1负 |
+| 多特蒙德 | 1:2负 |
+| 美因茨  | 4:1胜 |
+
+这里有两个值得注意的现象：
+
+- 帕德博恩的8:1大胜沙尔克，说明进攻上限很高，但面对强队也会暴露防守问题。
+- 埃尔沃斯堡5:2击败斯图加特，进攻能力同样不能小看。
+
+两队最近表现都不够稳定。
+
+[image](https://www.google.com/s2/favicons?domain=https://football-fixtures.co.uk\&sz=32)
+
+Football Fixtures+1
+
+
+
+**2. 上一场后的新闻**
+
+帕德博恩上一场客场0:1输给拜仁，比分不算难看，但球队连续比赛的稳定性存在问题。
+
+埃尔沃斯堡上一场5:2击败斯图加特，士气明显提升。
+
+这场比赛不能简单用排名和主客场优势判断。
+
+**3. 伤停**
+
+帕德博恩：
+
+- G. Vidović：状态未知。
+- L. Curda：腿部骨折。
+- R. Obermair：肌肉伤。
+
+埃尔沃斯堡：
+
+- C. Campbell：脚踝伤。
+- N. Mickelson：膝内侧副韧带伤。
+
+帕德博恩的边路和防守人员完整性受到影响，埃尔沃斯堡也有防线人员缺失。
+
+[image](https://www.google.com/s2/favicons?domain=https://football-fixtures.co.uk\&sz=32)
+
+Football Fixtures
+
+
+
+**4. 阵型对位**
+
+预计：
+
+- 帕德博恩：3-4-2-1
+- 埃尔沃斯堡：4-2-3-1
+
+这是这场最重要的地方。
+
+帕德博恩三中卫加双翼卫，进攻时可以把边路宽度拉得很开。
+
+埃尔沃斯堡的4-2-3-1则能够通过双后腰保护中路，让前腰在两线之间活动。
+
+关键对位：
+
+1. 埃尔沃斯堡前腰能否利用帕德博恩三中卫身前的空间。
+2. 帕德博恩两个翼卫前插之后，身后是否容易被打穿。
+3. 埃尔沃斯堡双后腰能否限制帕德博恩两个攻击型中场。
+
+另外，两队之前的交锋也值得注意：2026年5月埃尔沃斯堡曾以5:1击败帕德博恩。
+
+[image](https://www.google.com/s2/favicons?domain=https://football-fixtures.co.uk\&sz=32)
+
+Football Fixtures
+
+
+
+**我的判断：**
+
+我不再支持直接主胜。
+
+帕德博恩主场有能力进球，但埃尔沃斯堡的反击和前场进攻更值得警惕。
+
+单场倾向：平。
+
+次选方向：负。
+
+参考比分：1:1、1:2。
+
+## **011 富勒姆 vs 布伦特福德**
+
+暂定：负
+
+中等信心
+
+[Fulham v Brentford - Premier League](https://images.openai.com/static-rsc-4/-NfN5gCLahl72aghbSKeepn4IHQPuQoG3OK-B_0ZqZc1EMHIFBUdJZv1ee3_FBF0THwuiU75inKEQa5Q98WWf0Tft4KLh_NuVLr7HHtgXeHQ1D2Gq8TfaLPcDIBmfzNEfyPM3T8d_6_0roJl1jcnAlvqtoz-SStFlqaSdq6CAhrE0Eg91RwHflwefJIvW93t?purpose=inline)
+
+[Iwobi shines as Fulham recover to secure derby win over Brentford](https://images.openai.com/static-rsc-4/_qcKnRm9galYRl1d8QX0LXcrHUUEKZBZRKp3tg-kHJGLeJ5PktMWNo8bXHa4tsv2LkyjQD8vTqKoSes6Xpvb3FaDcXB07QnVKD-DDO5eeRk6n4SKScy2WIDKpzDZ_hG5BM8ufwXq4QzXvifMIgMBy0OGJ4yjo5lbtXgekRrjYW0?purpose=inline)
+
+[Igor Thiago breaks Premier League scoring record for Brazilian players | Transfermarkt](https://images.openai.com/static-rsc-4/vBjnps964idsV4WH8HVyC1RFwTamCevsAr2TC0H7nmRisY7_KL9-kBbX9i5ZKzlaex6j6tFO3tGjt1_BpFIoRZ9uhZhhsZiaRr3o0_lg41GAd69XhWz6ujc6Saw60MQXlNjiUgaYZnSX4tnnUarHP3BnETFAvp16qZUYFrhCen8?purpose=inline)
+
+8
+
+这场有一个容易忽视的情况：富勒姆虽然是主队，但伤停和近期表现都不太理想。
+
+**1. 近期战绩**
+
+富勒姆最近六场联赛：
+
+- 平、平、平、负、平、平。
+- 上一场客场2:2战平埃弗顿。
+- 连续六场未能取胜，整体状态低迷。
+
+布伦特福德最近六场：
+
+- 胜、负、胜、胜、平、平。
+- 最近先后战平阿森纳和曼城。
+- 在强队面前表现出一定的抗压能力。
+
+布伦特福德已经连续多场保持不败的竞争力，排名也处在欧战区附近。
+
+[image](https://www.google.com/s2/favicons?domain=https://www.sportsmole.co.uk\&sz=32)
+
+Sports Mole+1
+
+
+
+**2. 上一场后的重大新闻**
+
+富勒姆上一场对埃弗顿，出现了比较严重的人员问题。
+
+- Sessegnon受伤。
+- Larsson受伤。
+- Josh King受伤。
+- Bassey累积黄牌停赛。
+
+其中Bassey的停赛非常重要，因为他是富勒姆后防线的重要组成部分。
+
+布伦特福德上一场1:1战平曼城，Igor Thiago在比赛末段帮助球队扳平比分。
+
+这场之后，布伦特福德的进攻信心应该得到提升。
+
+[image](https://www.google.com/s2/favicons?domain=https://www.sportsmole.co.uk\&sz=32)
+
+Sports Mole+1
+
+
+
+**3. 伤停情况**
+
+富勒姆：
+
+- Bassey：停赛。
+- Sessegnon：受伤。
+- Larsson：受伤。
+- Josh King：受伤。
+- Smith Rowe：伤病。
+- Oscar Bobb：伤病。
+- Benjamin Lecomte：伤病。
+
+布伦特福德：
+
+- Collins：膝伤。
+- Hickey：腿筋伤。
+- Henry：伤病。
+- Milambo：伤病。
+- Wilson：伤病。
+- Furo：伤病。
+
+两队都有伤员，但富勒姆的中后场和边路调整压力更大。
+
+[image](https://www.google.com/s2/favicons?domain=https://www.theguardian.com\&sz=32)
+
+The Guardian+1
+
+
+
+**4. 阵型和针对性**
+
+预计：
+
+- 富勒姆：4-2-3-1
+- 布伦特福德：4-2-3-1
+
+双方阵型相似，但打法不同。
+
+富勒姆希望通过中场组织，把球输送给Iwobi和Muniz。
+
+布伦特福德则更强调：
+
+- 边路推进。
+- 前场快速转换。
+- 利用Thiago的身体对抗和禁区终结能力。
+
+特别需要注意的是，富勒姆中后场人员不整，如果布伦特福德通过高位逼抢迫使富勒姆后场出球失误，就容易形成危险进攻。
+
+另外，布伦特福德最近在客场也有一定进步，之前曾经4:0击败曼联。
+
+**我的判断：负。**
+
+之前的客胜选择得到了更多基本面支持。
+
+但布伦特福德客场表现仍有波动，不能将其看成特别稳的客胜。
+
+参考比分：1:2。
+
+[image](https://www.google.com/s2/favicons?domain=https://www.sportsmole.co.uk\&sz=32)
+
+Sports Mole+1
+
+## **015 曼城 vs 切尔西**
+
+暂定：胜
+
+中等偏高
+
+[Manchester City v Chelsea - Premier League](https://images.openai.com/static-rsc-4/uubTAcXO3RMAOtQ3mcK3VN3i5FpSo-x2BWdc9hiNlu6EcqyM0SfKD5uf3BD0sitkJEZmSkcMM43iBxWwGgNTwdksc7R4p5bPy3EilnLDxL-ZgQqARWkvF9bvYKqKfHKFeoPOOl60BTXBquw6I6ZchLxTc76uIWuX-CxQy6mmC467ozlEc8uZtT1fuvUTZ5Yl?purpose=inline)
+
+[Manchester City v Chelsea - Premier League](https://images.openai.com/static-rsc-4/n2WSt7tfnb7XMmwEpIiczd9TKZcsIQr-rW8K59-mKCdrQFdSH_7b5du4HaGkmAWfOtUMF5SOtRNAs0A-u0Bq36v1CJV4xoYueMJS5Y8a__w2R_P1nbrg2QrTpkoUhx9CpV0DCNkGlPb_ZmByq82e-NDB4kuJGvTBk-UX2sqpC0YkzDEKL_fIuwgUy0ft6fxh?purpose=inline)
+
+[Chelsea v West Ham United - Premier League](https://images.openai.com/static-rsc-4/nPjeQ7diG8WSWufLwUtd4vpwSbtkTdLPajAd_cq4OWXhKzcKb7gH48EfpOVo4rty3kpnvyjGKAkApbx6QUivuk47UrP5sWoQrccOlMogawlWLZPtBJTc3JCVnl6l8l7s2Hm4ZDp1twTThBwqwrRrWLNiV4k6cU9OYDHni8N9oJepdPOrWsRxrGJyTzppSAIP?purpose=inline)
+
+7
+
+这场不能只看球队名气，需要关注两队最近状态的反差，以及切尔西的防线人员。
+
+**1. 近期战绩**
+
+曼城最近六场联赛：
+
+\- 负、负、平、平、负、胜。
+
+这个走势并不理想。
+
+切尔西最近六场：
+
+\- 胜、负、负、负、胜、胜。
+
+切尔西最近两场分别战胜利物浦和水晶宫，状态有明显回升。
+
+所以，虽然曼城赔率更低，但两队近期状态并没有表现出非常悬殊的差距。
+
+[image](https://www.google.com/s2/favicons?domain=https://www.theguardian.com\&sz=32)
+
+The Guardian+1
+
+
+
+**2. 上一场后的重大新闻**
+
+曼城上一场1:1战平布伦特福德，比赛末段丢球。
+
+这说明曼城目前的防守并不是完全没有问题。
+
+切尔西则连续击败利物浦和水晶宫，球队信心正在恢复。
+
+另外，切尔西的主要新闻是防线人员伤缺：
+
+- Reece James缺阵。
+- Anselmino缺阵。
+- Hato缺阵。
+- Lacroix缺阵。
+- João Pedro有伤情疑问。
+
+曼城方面没有确定的伤员，Kovacic有身体状况疑问。
+
+[image](https://www.google.com/s2/favicons?domain=https://www.squawka.com\&sz=32)
+
+Squawka | EN+1
+
+
+
+**3. 阵型和针对性**
+
+预计双方都可能使用4-2-3-1或由4-3-3变化而来的结构。
+
+曼城：
+
+- Haaland负责禁区终结。
+- Foden和Cherki提供前场创造力。
+- 中场通过控球压缩切尔西的防守空间。
+
+切尔西：
+
+- Palmer负责组织和最后一传。
+- Morgan Rogers具备纵向突破能力。
+- 可以利用曼城边后卫前插后的空间进行反击。
+
+这场最关键的不是中场，而是切尔西的防线能否承受曼城持续的进攻压力。
+
+切尔西边后卫和中卫位置的人员缺席，会导致防守轮转和替补深度受到影响。
+
+如果曼城能够把比赛压在切尔西半场，切尔西的防线可能会持续承受压力。
+
+**我的判断：胜。**
+
+尽管曼城最近六场联赛表现不佳，但阵容完整性和主场条件仍然占优。
+
+不过这场我不会给到非常高的信心，因为切尔西最近两场确实有反弹。
+
+参考比分：2:1、2:0。
+
+[image](https://www.google.com/s2/favicons?domain=https://www.squawka.com\&sz=32)
+
+Squawka | EN+1
+
+
+
+## **018 科莫 vs 博洛尼亚**
+
+暂定：胜
+
+中等信心
+
+[Como 1907 v Bologna FC 1909 - Serie A](https://images.openai.com/static-rsc-4/a1hQHMdqxFcBdWxbZB20oqaF4f048b6D2Tw0FOQRyAWlhF-yzRAQjF5nekPdDTxslCxKPC3Wk6XfAW1pFZk_z2BmWVzPrS6dvk1EetOJnwXeB1hz3Q8pV47sFP4xbNiX-sLk-nlb1xkTP_cMmb0Q7phrNxuruVmsQeEXZ66fO10mawvV2ZjWie2Ati5lbS8v?purpose=inline)
+
+[Como 1907 v Torino FC - Serie A](https://images.openai.com/static-rsc-4/jZwqnoTvTlQPH5mPFUMcMhJkdRNXODeUf76PQqLogE-UHpjH-c2ucjXM0qSt-iDvIOXSEP1l-svQl3IWyUQJHvff3fYfKaRCDIOvAolCucrHAJKIL1iHTn7bBWepiBCJ56CRnuAet6scOVzcpxLQPESJ_rWtLO4QL__UGPgpWiC2eGAeM6tli00xA781hei6?purpose=inline)
+
+[Bologna FC v AS Roma - Serie A 2026/27](https://images.openai.com/static-rsc-4/dGQd0cJqfXj4P6C3gd8gdzD64BjNpz6cpBjHmRgAOEa9GTf3N5YAeModnIJPKONwtK1gKwAufV3BD3_51vhAwG4ORKp57suwEr7rR_XcOaKlGdMQEZSkS3r6lqftJlvo7OCoxMl4r5tPfKM2vrySdnuvSiO1lsavV7yA86ccKR8L6RsswyhRW-MjSeJYzrWe?purpose=inline)
+
+7
+
+这场是今天很有价值的一场战术研究。两队的实际实力差距没有赔率看起来那么大。
+
+**1. 近期战绩**
+
+科莫：
+
+- 最近三场各项赛事未能获胜。
+- 上一场欧冠0:0战平皇家贝蒂斯。
+- 目前联赛排名第五，14轮拿到29分。
+- 主场表现非常好。
+
+博洛尼亚：
+
+- 上一场12月4日，主场1:0击败罗马。
+- 各项赛事连续七场不败，5胜2平。
+- 客场连续五场不败。
+
+两队状态都不错，只是科莫最近略有降温，博洛尼亚则保持稳定。
+
+[image](https://www.google.com/s2/favicons?domain=https://sports.yahoo.com\&sz=32)
+
+Yahoo Sports+1
+
+
+
+**2. 上一场后的重大新闻**
+
+科莫的主要问题是进攻人员缺席：
+
+- Moise Kean受伤。
+- Luis Milla受伤。
+- Jesús Rodríguez受伤。
+
+科莫虽然防守非常出色，但进攻端的选择受到影响。
+
+博洛尼亚上一场击败罗马，球队的防守表现值得肯定，已经连续两场比赛零封对手。
+
+另外，博洛尼亚的客场表现也不能忽视：最近五个客场保持不败。
+
+[image](https://www.google.com/s2/favicons?domain=https://sports.yahoo.com\&sz=32)
+
+Yahoo Sports+1
+
+
+
+**3. 伤停**
+
+| 球队   | 缺席人员                 |
+| ---- | -------------------- |
+| 科莫   | Kean、Milla、Rodríguez |
+| 博洛尼亚 | Holm、Enem、Vitík      |
+
+这意味着科莫前场的攻击配置可能需要调整。
+
+博洛尼亚的边路和中卫位置也有伤停，但整体阵型框架仍然可以维持。
+
+**4. 阵型和针对性**
+
+预计：
+
+- 科莫：4-2-3-1
+- 博洛尼亚：3-4-3
+
+**科莫：4-2-3-1**
+
+Douvikas
+
+Diao — Paz — Baturina
+
+Perrone — da Cunha
+
+**博洛尼亚：3-4-3**
+
+Orsolini — Piccoli — Cambiaghi
+
+Zortea — 中场双人组 — Miranda
+
+三中卫
+
+根据赛前预测阵容整理。
+
+这里存在两个值得关注的战术问题：
+
+**第一，科莫如何突破博洛尼亚的三中卫？**
+
+科莫的Paz可以在中路组织进攻，Diao和Baturina负责拉开宽度。
+
+但博洛尼亚的三中卫可以通过横向移动压缩禁区空间。
+
+如果科莫无法通过边路制造传中质量，比赛容易陷入阵地战。
+
+**第二，博洛尼亚能否利用翼卫反击？**
+
+博洛尼亚的3-4-3在攻守转换时可以快速利用两侧空间。
+
+但科莫的主场防守非常出色，赛前资料显示，他们已经连续五个主场零封对手，本赛季前六个联赛主场仅失一球。
+
+这对博洛尼亚是很大的挑战。
+
+[image](https://www.google.com/s2/favicons?domain=https://www.thestatszone.com\&sz=32)
+
+The Stats Zone
+
+
+
+**我的判断：**
+
+原来选科莫胜，现在仍然保留主胜，但信心应该下调。
+
+科莫主场防守优势很强，博洛尼亚近期稳定性也很强。
+
+这场最大的风险是博洛尼亚的防守组织让科莫无法打开局面。
+
+单场首选：胜。
+
+参考比分：1:0、1:1。
+
+## **012 利物浦 vs 利兹联**
+
+暂定：胜
+
+中等信心
+
+[Liverpool 0-0 Leeds: Reds begin new year with frustrating draw as Dominic Calvert-Lewin is denied late winner - Yahoo Sports](https://images.openai.com/static-rsc-4/ICQm0CvSjYCihzEA4lAq0msrP3Skk5w_OasKr4VJlP15J-_oYOoGfL1yTkMPrxS4ZaYWqc4uGmMYOEw16ryrH1Znl1z9_w9_FluD4s-6EBB13sOqSgZ0xK6u1JjQLvPG58f8DWbwEVLM3CckF_-1VNC24raqXiTiWLWmbs1nlPQ?purpose=inline)
+
+这场有一个非常重要的赛前信息：利物浦连续两场比赛失利，而且人员损失集中在中场和进攻组织位置。
+
+**1. 近期战绩**
+
+利物浦最近六场联赛：
+
+\- 负、胜、胜、平、负、胜。
+
+不过更需要关注最近两场：
+
+- 12月6日，英超0:3输给切尔西。
+- 12月9日，欧冠1:2输给波尔图。
+
+利兹联：
+
+- 最近六场联赛：平、负、胜、胜、负、胜。
+- 上一场12月5日，主场2:1击败伊普斯维奇。
+
+两队的近期状态并没有赔率体现得那么悬殊。
+
+[image](https://www.google.com/s2/favicons?domain=https://www.theguardian.com\&sz=32)
+
+The Guardian+1
+
+
+
+**2. 上一场后的重大新闻**
+
+利物浦最重要的新闻是Van Dijk的膝盖问题。
+
+主教练表示，他没有参加之前的训练，是否出场需要观察身体情况。
+
+此外：
+
+- Gravenberch因脚跟问题缺阵。
+- Barcola停赛。
+- Mac Allister停赛。
+- Bradley长期缺席。
+- Ekitike长期缺席。
+
+这里尤其值得关注的是Barcola和Mac Allister同时停赛。
+
+这两个人分别涉及前场冲击力和中场组织能力，缺席对利物浦进攻的影响不小。
+
+利兹联方面：
+
+- Noah Okafor因内收肌问题缺阵。
+- Brenden Aaronson训练中出现足部骨折，需要手术，预计缺阵数月。
+- Daniel James有机会回归比赛名单，但不太可能直接首发。
+
+这些都是12月11日赛前公布的消息。
+
+[image](https://www.google.com/s2/favicons?domain=https://www.liverpoolfc.com\&sz=32)
+
+Liverpool FC+1
+
+
+
+**3. 伤停对阵容的影响**
+
+利物浦最大的问题不是前锋数量，而是中场与前场的连接。
+
+如果Van Dijk不能出场，后防线也需要调整。
+
+预计中后场可能由：
+
+- Alisson把守球门。
+- Gomez、Araujo、Jacquet、Kerkez组成防线。
+- Szoboszlai、Nyoni承担中场职责。
+- Wirtz负责前场组织。
+
+利兹联则可能采用三中卫体系，利用边翼卫向前推进。
+
+**4. 阵型针对性**
+
+预计：
+
+- 利物浦：4-2-3-1
+- 利兹联：3-4-2-1或3-4-3
+
+利物浦最重要的是利用主场压迫，将比赛控制在利兹联半场。
+
+利兹联的机会在于：
+
+1. 三中卫压缩利物浦中锋周围的空间。
+2. 边翼卫利用利物浦边后卫前插后的空当。
+3. 通过反击直接找Calvert-Lewin。
+
+但利兹联也有问题：Okafor缺席，Aaronson缺席，前场反击的速度和衔接会受到影响。
+
+**我的判断：胜。**
+
+我仍然支持利物浦主胜，但要比原来更加谨慎。
+
+原因是利物浦的中场缺席和Van Dijk的不确定性，可能导致比赛控制力下降。
+
+如果Van Dijk最终缺阵，我会进一步降低主胜信心。
+
+参考比分：2:1、1:0。
+
+[image](https://www.google.com/s2/favicons?domain=https://www.liverpoolfc.com\&sz=32)
+
+Liverpool FC+1
+
+
+
+# **三、8场比赛的最终比较**
+
+现在把近期状态、人员缺失和战术对位放在一起，我的判断如下。
+
+| 场次  | 最终单选倾向 | 主要依据                    | 风险 |
+| --- | ------ | ----------------------- | -- |
+| 005 | 平      | 西布朗稳定，斯托克主场强            | 中  |
+| 006 | 负      | 阿拉维斯状态、排名和反击优势          | 中  |
+| 007 | 负      | 卡利亚里防线和中场缺员、状态低迷        | 高  |
+| 009 | 平      | 两队进攻都有威胁，防线均有问题         | 高  |
+| 011 | 负      | 富勒姆人员损失严重，布伦特福德近期抗强队能力好 | 中  |
+| 015 | 胜      | 曼城阵容完整，切尔西防线缺员          | 中  |
+| 018 | 胜      | 科莫主场防守优势突出              | 中  |
+| 012 | 胜      | 利物浦主场和整体实力优势            | 中  |
+
+## **四、我认为最值得继续关注的四场**
+
+**006 莱万特 vs 阿拉维斯**
+
+负
+
+阿拉维斯整体状态和战术针对性更好，莱万特后场人员不整。
+
+**011 富勒姆 vs 布伦特福德**
+
+负
+
+富勒姆伤停对中后场结构影响比较明显，布伦特福德有机会利用这一点。
+
+**015 曼城 vs 切尔西**
+
+胜
+
+曼城人员完整性占优，切尔西防线的缺员是实质性问题。
+
+**018 科莫 vs 博洛尼亚**
+
+胜
+
+科莫主场防守数据出色，但博洛尼亚近期不败，必须防范平局。
+
+## **五、这轮分析还有三个数据问题需要特别说明**
+
+1. 007卡利亚里伤停名单在不同数据源中存在差异，尤其是Kofler的恢复状态，不能把预计缺席当成官方确认。
+2. 018科莫的伤停资料存在球员归属冲突：部分预览把Kean列入科莫伤员，但另一条同期意大利新闻将Kean与佛罗伦萨联系起来。因此不能把Kean的缺席作为可靠判断依据。
+3. 009的联赛分类和部分球队数据存在数据库口径不一致，应该优先以正式赛事和最终名单为准。
+
+此外，上面采用的是赛前预测阵容，而不是已经核实的官方首发。特别是005、007、009、012，需要临场名单再核对。
+
+**我的最终看法：** 这8场里，006、011、015的方向相对有逻辑支撑；007、009是最容易发生判断偏差的两场；018和012虽然倾向主胜，但都不能忽略平局。
+
+我建议在正式确定单场选项之前，再做一次临场首发核验，尤其检查中卫、后腰和中锋三个位置。这样比继续增加一堆外围统计指标更有价值。
