@@ -140,9 +140,15 @@ button { cursor: pointer; border: 0; background: none; padding: 0; }
 .panel h2::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 3px rgba(58, 42, 26, 0.07); }
 
 .order { position: relative; border: 1px dashed rgba(58, 42, 26, 0.26); border-radius: 4px; padding: 8px 10px 9px; margin-bottom: 8px; background: #fff; }
-.order header { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.order header { display: flex; align-items: center; gap: 9px; margin-bottom: 3px; }
+.order .who { flex: 1; min-width: 0; display: flex; flex-direction: column; }
 .order header b { font: 700 15px/1.3 var(--serif); }
 .order header small { font-size: 12px; color: var(--soft); white-space: nowrap; }
+.face {
+  width: 40px; height: 40px; flex: none;
+  border-radius: 50%; object-fit: cover;
+  box-shadow: 0 0 0 2px #fff, 0 0 0 3px rgba(58, 42, 26, 0.22), 0 3px 6px rgba(58, 42, 26, 0.18);
+}
 .needs { display: flex; flex-wrap: wrap; gap: 4px 12px; margin: 3px 0 6px; }
 .need { display: inline-flex; align-items: center; gap: 3px; font-size: 13px; color: var(--soft); }
 .need .ico { width: 30px; height: 32px; }
@@ -196,6 +202,7 @@ button { cursor: pointer; border: 0; background: none; padding: 0; }
 
 /* ---------- 场景内的纸片元素 ---------- */
 .ly { filter: drop-shadow(1.6px 2.4px 0 rgba(58, 42, 26, 0.2)); }
+.crop .art { filter: drop-shadow(1px 3px 1.5px rgba(58, 42, 26, 0.32)); }
 .bob, .fold { transform-box: fill-box; transform-origin: 50% 100%; }
 .crop.ripe .bob { animation: bob 1.5s ease-in-out infinite; }
 .crop.pop .bob { animation: pop 0.5s cubic-bezier(0.3, 1.5, 0.5, 1); }
@@ -300,6 +307,8 @@ button { cursor: pointer; border: 0; background: none; padding: 0; }
 .sheet h3 { margin: 18px 0 8px; font: 700 16px/1.2 var(--serif); letter-spacing: 2px; }
 .sheet p { margin: 0 0 12px; }
 .sheet .sub { color: var(--soft); letter-spacing: 3px; margin-bottom: 16px; }
+.sheet .cover { display: block; width: calc(100% + 60px); height: 176px; margin: -26px -30px 14px; object-fit: cover; border-radius: 6px 6px 0 0; }
+.sheet .fine { margin: 14px 0 0; font-size: 12px; color: var(--soft); text-align: center; }
 .how { margin: 0 0 20px; padding: 0; list-style: none; }
 .how li { position: relative; padding: 3px 0 3px 20px; }
 .how li::before { content: ""; position: absolute; left: 3px; top: 12px; width: 8px; height: 8px; border-radius: 50%; background: var(--leaf); }

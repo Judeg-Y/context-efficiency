@@ -71,7 +71,7 @@
   function tileGroup(i, p, kind, obstacle) {
     return (
       '<g class="tile ' + kind + '" data-i="' + i + '" transform="translate(' + p[0] + ' ' + p[1] + ')">' +
-      '<g class="ly">' + A.tile(kind, obstacle) + '</g></g>'
+      '<g class="ly">' + A.tile(kind, obstacle, i) + '</g></g>'
     );
   }
 
@@ -208,7 +208,8 @@
       var ready = !o.done && G.canDeliver(o);
       html +=
         '<article class="order' + (o.done ? ' done' : '') + '">' +
-        '<header><b>' + v.name + '</b><small>' + ZT.HEART_TITLES[G.heartLevel(v.id)] + ' ♥ ' + (s.hearts[v.id] || 0) + '</small></header>' +
+        '<header><img class="face" src="assets/villagers/' + v.id + '.jpg" alt=""><div class="who"><b>' + v.name + '</b><small>' +
+        ZT.HEART_TITLES[G.heartLevel(v.id)] + ' ♥ ' + (s.hearts[v.id] || 0) + '</small></div></header>' +
         '<div class="needs">' + needs + '</div>' +
         '<footer><span class="reward">' + U.fmtNum(o.reward) + ' 金</span>' +
         '<button class="btn small" data-deliver="' + k + '"' + (ready ? '' : ' disabled') + '>' + (o.done ? '已交付' : '交付') + '</button></footer>' +
@@ -772,6 +773,7 @@
       el[id] = $(id);
     });
     makeGrain();
+    A.preload();
     ZT.audio.sfxOn = S().settings.sfx;
     ZT.audio.musicOn = S().settings.music;
     // 鼠标悬停时标出当前指向的田块
