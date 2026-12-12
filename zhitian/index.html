@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#F6EFE2">
+  <title>纸田 · 二十四节气立体书农场</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app" id="app">
+    <header class="hud">
+      <div class="tag coins" id="coins" title="金币">
+        <svg class="coin" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10.5" fill="#E3B23C"/><rect x="8.6" y="8.6" width="6.8" height="6.8" rx="1.2" fill="#C4912A"/></svg>
+        <b id="coinNum">0</b>
+      </div>
+      <div class="tag jieqi" id="jieqi">
+        <div class="jq-main">
+          <span class="jq-name" id="jqName">立春</span>
+          <span class="jq-sub" id="jqSub"></span>
+        </div>
+        <div class="jq-prog">
+          <div class="jq-bar"><i id="jqBar"></i></div>
+          <span class="jq-next" id="jqNext"></span>
+        </div>
+        <span class="weather" id="weather">晴</span>
+      </div>
+      <div class="hud-btns">
+        <button class="btn" id="btnWater" title="给所有缺水的田浇水（W）">浇水</button>
+        <button class="btn" id="btnHarvest" title="收获所有成熟的作物（H）">收获</button>
+        <button class="btn" id="btnShovel" title="铲除模式：点作物把它铲掉（S）">铲除</button>
+        <button class="btn" id="btnSettings" title="设置与存档">设置</button>
+      </div>
+    </header>
+
+    <main class="stage">
+      <div class="scene-wrap">
+      <div class="scene" id="scene">
+        <svg id="svgBg" viewBox="0 0 1100 706" preserveAspectRatio="xMidYMid meet" aria-hidden="true"></svg>
+        <svg id="svgField" viewBox="0 0 1100 706" preserveAspectRatio="xMidYMid meet" role="application" aria-label="农场"></svg>
+        <svg id="svgFx" viewBox="0 0 1100 706" preserveAspectRatio="xMidYMid meet" aria-hidden="true"></svg>
+        <div class="note hide" id="note"></div>
+        <div class="tip" id="tip"></div>
+      </div>
+      </div>
+      <div class="seedbar" id="seedbar" role="listbox" aria-label="种子"></div>
+    </main>
+
+    <aside class="side">
+      <section class="panel">
+        <h2>订单板</h2>
+        <div id="orders"></div>
+      </section>
+      <section class="panel">
+        <h2>仓库</h2>
+        <div id="inv"></div>
+      </section>
+    </aside>
+  </div>
+
+  <div id="grain" aria-hidden="true"></div>
+  <div class="turn" id="turn" aria-hidden="true"></div>
+  <div class="toast" id="toast" role="status"></div>
+
+  <div class="modal" id="intro">
+    <div class="sheet intro">
+      <h1>纸田</h1>
+      <p class="sub">二十四节气 · 立体书农场</p>
+      <p>祖父留下一本摊开的纸书，书里的田荒了很久。<br>翻一页是一个节气，种一茬是一年。</p>
+      <ul class="how">
+        <li>选一包种子，点空田播种，再点一下浇水</li>
+        <li>作物按真实时间生长，关掉页面也在长</li>
+        <li>收获后交付订单，比直接卖出更值钱</li>
+      </ul>
+      <button class="btn primary" id="btnStart">开始耕种</button>
+    </div>
+  </div>
+
+  <div class="modal" id="settings">
+    <div class="sheet">
+      <h2>设置</h2>
+      <div class="row"><span>音效</span><button class="switch" id="swSfx" aria-pressed="true"></button></div>
+      <div class="row"><span>音乐</span><button class="switch" id="swMusic" aria-pressed="true"></button></div>
+      <h3>存档</h3>
+      <textarea id="saveCode" rows="3" placeholder="导出后会出现在这里；也可以把存档码粘贴到这里再点导入" spellcheck="false"></textarea>
+      <div class="row wrap">
+        <button class="btn" id="btnExport">导出存档码</button>
+        <button class="btn" id="btnImport">导入存档码</button>
+      </div>
+      <div class="row wrap end">
+        <button class="btn danger" id="btnReset">重新开始</button>
+        <button class="btn primary" id="btnClose">关闭</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/util.js"></script>
+  <script src="js/state.js"></script>
+  <script src="js/art.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/game.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
