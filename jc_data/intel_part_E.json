@@ -1,0 +1,75 @@
+[
+  {
+    "num": "周日009",
+    "direction": "客胜",
+    "confidence": "中",
+    "basis": "桑德兰的双后腰是被整条清空而不是少一个人：Xhaka(小腿)、Le Fee 确定缺阵，Sadiki 周四欧联开场几分钟就伤退（小腿缠绷带离场，勒布里斯承认这个伤已带了两三场、周四撑不住了），媒体预测的中路组合只剩 Ahouka + 刚恢复合练、久未比赛的 Diarra，替补席没有同位置替补——中路失去唯一能护球出球的人。阵型对位上桑德兰 4-2-3-1 的两个边后卫（Mukiele 顶替红牌停赛至 12-20 的 Meunier、Reinildo）会被森林 3-4-2-1 的翼卫 Muñoz/Williams 压住，Gibbs-White 正好落在后腰身后的肋部，而桑德兰 14 轮只进 10 球（英超最少）、6 个主场只进 2 球、3 场胜利全是 1-0，本季因失误直接导致的丢球有 9 个（英超并列最多）。赛程与动机是森林的硬优势：森林 12-05 踢完布莱顿后休整 8 天，桑德兰周四飞米兰 0-3（队史欧战最大比分失利）后 3 天即战、且有 7 人连续首发，勒布里斯自己说“我们赛前就知道可选的人更少，几乎必须踢得完美”。格拉斯纳发布会表态是“光明球场很难打，他们有机会在积分上超过我们，但我们有机会把和降级区的差距拉开”，德拉普解禁复出回到恩多耶和吉布斯-怀特身前，穆里略进入三中卫，McAtee 的位置由 Schlager + Yates 顶。",
+    "risk": "森林的客场是硬伤：7 个客场 1 胜 3 平 3 负、本季客场零封为 0、已连续 9 个客场失球，近 5 个联赛客场 2 平 3 负。两队都是低进球队（10 球对 13 球，森林 14 轮有 7 场没进球），最可能的死法是 0-0 或 1-1，Sports Mole 给的预测比分就是 1-1——即森林赢不了但也输不掉，客胜被平局吃掉。",
+    "verify": "桑德兰后腰是不是 Ahouka + Diarra（Sadiki 能否进名单、Diarra 能不能踢满）；森林三中卫是否 Murillo-Cunha-Diomande、Delap 是否首发；桑德兰右后卫是否 Mukiele 顶 Meunier、Reinildo 是否如勒布里斯所说复出。",
+    "logit_adj": {"H": -0.05, "D": -0.03, "A": 0.08},
+    "conflict": "api-football 把 Le Fee 记为肌肉伤，sunderlandecho/thefalse9 记为膝伤；api-football 未列 Reinildo（小伤，勒布里斯称本场可回）与 Sadiki 的伤情程度（当地媒体称小腿缠绷带、诊断待定，属重大存疑）。",
+    "sources": [
+      {"title": "Preview: Sunderland host Nottingham Forest (英超官网赛前预览)", "url": "https://www.premierleague.com/en/news/4790727/preview-sunderland-host-nottingham-forest"},
+      {"title": "Preview: Sunderland vs Nottingham Forest - prediction, team news, lineups (Sports Mole)", "url": "https://www.sportsmole.co.uk/football/sunderland/relegation-battle/preview/sunderland-vs-nottm-forest-prediction-team-news-lineups_611037.html"},
+      {"title": "Two return, four doubts and eight ruled out: The Sunderland and Nottingham Forest team news (Sunderland Echo)", "url": "https://www.sunderlandecho.com/sport/football/sunderland-afc/sunderland-team-news-nottingham-forest-team-news-9502127"},
+      {"title": "Sunderland News Today (12 December): Brobbey Return, Sadiki Doubt and Forest Team News (The False 9)", "url": "https://thefalse9.com/2026/12/sunderland-news-today-12-december-2026.html"},
+      {"title": "格拉斯纳：伊戈尔-热苏斯发烧缺席训练，能否出战桑德兰待定（腾讯新闻/BBC）", "url": "http://news.qq.com/rain/a/20261212A00KFS00"},
+      {"title": "[小炮APP]竞彩情报：桑德兰中场两大核缺阵（新浪彩票）", "url": "http://sports.sina.com.cn/l/2026-12-13/doc-inkcycfn4730727.shtml"},
+      {"title": "英超前瞻：桑德兰主场迎战诺丁汉森林（懂球帝，编译自 Sports Mole）", "url": "https://m.dongqiudi.com/xinwen/403109"}
+    ]
+  },
+  {
+    "num": "周日010",
+    "direction": "平",
+    "confidence": "低",
+    "basis": "两队是同一类低比分球队：洛里昂 13 轮进 12 球（法甲并列最少）失 11 球，里尔 13 轮进 16 球失 11 球（法甲失球最少）；洛里昂主场 6 战 2 胜 2 平 2 负仅进 6 球、近两个主场 1 平 1 负只进 1 球，里尔客场 6 战 3 胜 1 平 2 负但近 3 个客场两场胜利都只赢 1 球、3 场共进 4 球，且联赛已 3 轮不胜（0-1 里昂、1-2 勒芒、1-1 欧塞尔），周三刚踢完欧冠客场 1-0 斯图加特，4 天后又要飞布列塔尼。阵型对位是洛里昂 3-4-2-1（Mvogo；Kuzmić-Talbi-Touré；Sylla-Cadiou-Avom-Kouassi；Makengo-Faye；Koné）对里尔 4-3-3（Özer；Ngoy-Alexsandro-Cossier-Verdonk；Mukau-Bentaleb-André；Mbappé-Ueda-Diaoune），里尔因 Nianzou、Santos 长期缺阵只能让中卫客串右路边卫（Ngoy/Cossier/Goffi），洛里昂的翼卫正好打这一侧的横向移动，而穆瓦图瓦球场还是人工草皮（FootMercato 标注 gazon synthétique）。但平局倾向已经被价格吸收：市场给的 0.303 高于两队实际平局率（洛里昂 4/13、里尔 4/13，主客场分别是 2/6 和 1/6），按场均进失球做的简单模型也落在 0.28-0.30，所以只给方向不给修正。",
+    "risk": "里尔最近一次客场打洛里昂是 2025-08-30 的 0-7（半场 0-0，下半场崩盘），近 3 次交手 2 胜 1 平且上半场全部零封洛里昂；一旦里尔先入球，洛里昂场均 0.92 球的火力追不动，最可能的死法是 0-1 或 1-2，平局被吃掉。",
+    "verify": "Haraldsson 是否首发（Le Petit Lillois 赛前 08:16 标题写 sans Haraldsson，但 20 Minutes、ogol、bongdaplus 都把他排进首发，而 Sahraoui 伤缺）；里尔右后卫是 Ngoy 还是 Goffi/Cossier 客串；洛里昂门将 Mvogo（FootMercato 列手部伤）与 Avom（膝伤）是否如 L'Équipe 预计那样照常首发。",
+    "logit_adj": {"H": 0.0, "D": 0.0, "A": 0.0},
+    "conflict": "api-football 只列洛里昂 Adjei(脚)，FootMercato 却另列 Avom(膝)、Bingourou Kamara(膝)、Mvogo(手)、Makengo(病)、Le Bris(膝)、Mbamba(肌肉)，而 L'Équipe/20 Minutes 的预计首发里 Avom、Mvogo、Makengo、Le Bris 全部在列——伤停名单与预计首发互相矛盾；里尔方面 api-football 未列 Sahraoui(腿)。",
+    "sources": [
+      {"title": "Lorient-Lille : Sur quelle chaîne TV et à quelle heure voir le match de la 14e journée ? (20 Minutes，含预计首发)", "url": "https://www.20minutes.fr/sport/football/4269624-20261213-lorient-lille-chaine-tv-heure-voir-match-14e-journee"},
+      {"title": "Le retour du 4-3-3 mais sans Haraldsson ? Les compositions probables de FC Lorient – LOSC (Le Petit Lillois)", "url": "https://lepetitlillois.com/2026/12/13/sans-haraldsson-compositions-probables-lorient-losc/"},
+      {"title": "Ligue 1 Preview: FC Lorient VS Lille OSC - prediction, team news, lineups (7M Sport，含主客场进失球)", "url": "https://news.7msport.com/news/newsdata/20261213/277512.shtml"},
+      {"title": "Live Lorient - Lille la 14e journée de Ligue 1 (FootMercato，伤停与人工草皮球场信息)", "url": "https://www.footmercato.net/live/8874692652221719009-lorient-vs-lille"},
+      {"title": "法甲彩经：洛里昂捍卫主场 雷恩激战摩纳哥（直播吧）", "url": "https://news.zhibo8.com/zuqiu/2026-12-13/6b1c17210ff1enative.htm"},
+      {"title": "Lorient – Lille : Hamza Igamane, Tanguy Nianzou et Tiago Santos toujours absents (losclive)", "url": "https://www.losclive.com/actualite.php?p=1"}
+    ]
+  },
+  {
+    "num": "周日011",
+    "direction": "不确定",
+    "confidence": "低",
+    "basis": "弗赖堡确实刚踢完欧战：12-10 欧协联主场 2-1 逆转帕纳辛奈科斯（上半场被全面压制、中场休息连换两人），本季已踢 22 场正式比赛，周日 15:30 客战美因茨只有两天半，12-18 还要飞立陶宛打欧协联末轮且直接晋级 16 强的主动权在握；但他们周中已经预轮休了主力——Treu(右后卫)、Engelhardt(后腰)被轮换，周日预计回到首发（Backhaus；Treu-Ginter-Lienhart-Makengo；Eggestein-Engelhardt；Beste-Suzuki-Grifo；Matanović）。美因茨这边费舍尔发布会明确表态“我们不能缩在后面，在这联赛想拿分就必须主动、投入、冒险”，球队一半进球（12 球）来自 75 分钟后、替补已进 9 球；Potulski 重伤长期缺阵且俱乐部决定不引援，三中卫预计由 da Costa-Gruber-Posch 组成，年轻的 Gruber 要去对位 Matanović 这个能停球做支点的中锋。问题在于基本面与市场定价方向相反：美因茨联赛主场 6 战 1 胜 1 平 4 负（近 10 个主场 2 胜 1 平 7 负），弗赖堡客场 5 战 3 胜 1 平 1 负、24:13 净胜球、联赛近 10 次对美因茨 4 胜 6 平不败（今年 4 月在 MEWA 就是 0-1）——市场显然已经把弗赖堡的欧战疲劳打进了价格（排名第 4 的球队客场只被给到 0.340），我没找到未定价的增量信息，因此不给修正、方向存疑。",
+    "risk": "费舍尔的“主动+冒险”碰上美因茨场均失 2.3 球的防线，而弗赖堡已连续 15 轮联赛进球，最可能的死法是被定位球先下一城（双方各 6 个头球进球，仅次于勒沃库森）；反过来美因茨后段进球的习惯也让他们在 75 分钟后随时可能偷走比赛——押主胜等于押一个低比分主队，而历史交锋是 4 胜 6 平。",
+    "verify": "弗赖堡是否真的把 Treu、Engelhardt 放回首发（还是继续用 Kübler 与山本）；美因茨三中卫是否 da Costa-Gruber-Posch、Kohr 是否进名单；Scherhant(脚趾)缺阵后右路是 Beste 还是 Grifo 拉边。",
+    "logit_adj": {"H": 0.0, "D": 0.0, "A": 0.0},
+    "conflict": "api-football 未列弗赖堡 Muslija(膝)；api-football 把 Silas 记为胫骨骨折，bundesliga.com 记为“比赛状态不足”；api-football 列 Kohr(脚)、Potulski(腿筋)缺阵，但费舍尔周五称“所有人都健康，Kohr 重新是名单候选”，Sportschau 也报 Kohr 伤愈有望复出。",
+    "sources": [
+      {"title": "Aktiv werden, investieren und riskieren（美因茨官网赛前发布会实录）", "url": "https://www.mainz05.de/news/vorbericht-freiburg-aktiv-werden-investieren-und-riskieren-hinrunde-2627"},
+      {"title": "A question of energy（弗赖堡官网赛前预览，含体能与定位球）", "url": "https://www.scfreiburg.com/en/latest/first-team/match-previews/2026-27/a-question-of-energy/"},
+      {"title": "Nach Durststrecke wieder im Aufwind（弗赖堡官网对手分析，含伤停与末段进球数据）", "url": "https://www.scfreiburg.com/aktuell/nachrichten/profis/news/2026/27/nach-durststrecke-wieder-im-aufwind/"},
+      {"title": "Bundesliga Matchday 13 teams（德甲官网预计首发与缺阵名单）", "url": "https://www.bundesliga.com/en/bundesliga/news/team-news-line-ups-2026-27-bayern-dortmund-fantasy-20707"},
+      {"title": "周日011 德甲第13轮美因茨主场迎战弗赖堡（懂球帝数据，含主客场战绩与交锋）", "url": "https://m.dongqiudi.com/xinwen/402414"},
+      {"title": "弗赖堡2比1逆转帕纳辛奈科斯，末轮握出线主动（懂球帝，含轮换细节）", "url": "https://m.dongqiudi.com/xinwen/394628"}
+    ]
+  },
+  {
+    "num": "周日015",
+    "direction": "客胜",
+    "confidence": "中",
+    "basis": "维拉阵容齐整（埃梅里确认只有 Onana 一人缺阵，Ruggeri 伤愈但“会逐步给他时间”），火力靠 Jackson(6 球)+Alysson(4 球)+Madjo(近两场替补登场都进球)，而考文垂近 6 轮只有 1 场零封、共丢 12 球、14 轮丢 27 球，理论上防不住；但用户押的 +1 主负要求维拉净胜 2 球以上，市场并不支持——澳门亚盘只给维拉让半球（赢 1 球即全赢），比分赔率最低的三个是 1-2(6.50)、1-1(7.00)、0-1(9.00)，竞彩 +1 让负的历史基准（285 场）只有 25.6%。考文垂的主场是最硬的反证：7 个主场 4 胜 0 平 3 负、15 分里有 12 分来自主场、近 3 个主场全胜、主场 7 场进 12 球，且是全英超唯一还没平过球的球队（14 战 5 胜 0 平 9 负）；维拉则是全英超平局最多的球队（14 战 4 胜 7 平 3 负，客场 6 战 2 胜 3 平 1 负），10 场不败但只赢了 4 场。唯一支持净胜 2 球的证据是 9 月 16 日英联杯同一场地考文垂 1-3 维拉，但那场是杯赛阵容；埃梅里自己也说“我知道这是德比，在他们的球场很难赢”。",
+    "risk": "维拉后防同样不干净（14 轮丢 23 球、近 5 场正赛连续失球场均 1.6 球、27% 的失球出现在 75-90 分钟），考文垂近 5 场有 4 场总进球超过 2.5 球、鲁多尼 4 球 3 助且近 3 个主场都有直接参与进球——最可能的死法是维拉只赢 1 球（+1 打出让平）或被 1-1/2-2 逼平，净胜 2 球打不出来。",
+    "verify": "维拉双后腰是 Kamara + Goretzka 还是 João Gomes、是否沿用对巴黎的首发（埃梅里称“今天有 24 名球员，选首发很难”）；维拉右后卫是 Cash 还是其他人、左路是 Maatsen 还是 Ruggeri；考文垂左后卫是 Mfuni 还是 Dasilva（两套预测首发不一致）、中锋是否仍是 Thomas-Asante。",
+    "logit_adj": {"H": 0.0, "D": 0.0, "A": 0.0},
+    "conflict": "api-football 只列考文垂 Awoniyi(踝)、Eccles(踝)、Wright(肌肉)，但当地媒体另列 Woolfenden(膝)、Amenda(小腿)恢复中、Yirenkyi(踝)可能进名单，Ruggeri 已伤愈却不在 api-football 名单；维拉预计首发两套不一致（Sports Mole 排 João Gomes，football365 排 Goretzka）。",
+    "sources": [
+      {"title": "Coventry vs Aston Villa prediction: Points to be shared in the West Midlands derby (Football365，含预计首发与数据)", "url": "https://www.football365.com/match-preview/coventry-vs-aston-villa-prediction-points-to-be-shared-in-the-west-midlands-derby"},
+      {"title": "埃梅里确认鲁杰里伤愈复出 维拉客战考文垂（懂球帝，编译自 Coventry Telegraph）", "url": "https://m.dongqiudi.com/xinwen/408505"},
+      {"title": "[小炮APP]竞彩情报：维拉近5场正赛连续失球（新浪彩票）", "url": "http://sports.sina.com.cn/l/2026-12-13/doc-inkcycfi2318601.shtml"},
+      {"title": "周日015 英超 考文垂vs阿斯顿维拉：赔率、同赔、交锋、近况数据分析（懂球帝数据，含亚盘/比分赔率/+1基准）", "url": "https://m.dongqiudi.com/jingcai/54483723"},
+      {"title": "Coventry City vs Aston Villa Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats (footby.one)", "url": "https://footby.one/en/news/post/2026-12-12-coventry-city-vs-aston-villa-preview-prediction-probable-lineups-tactics-team-news--key-stats"},
+      {"title": "考文垂主场迎战维拉，阿沃尼伊等多人伤缺（懂球帝，编译自 Sports Mole）", "url": "https://m.dongqiudi.com/xinwen/408519"}
+    ]
+  }
+]

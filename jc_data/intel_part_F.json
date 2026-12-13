@@ -1,0 +1,88 @@
+[
+  {
+    "num": "周日016",
+    "direction": "不确定",
+    "confidence": "低",
+    "basis": "拜仁中轴三处同时被掏空：门将=38岁乌尔赖希（Sky/kicker/Bild 12-13 日确认乌尔比希脑震荡不冒险出场，乌尔赖希本季仅4次出场、欧冠对布拉格斯拉维亚5次射正0扑救）、拖后后腰=帕夫洛维奇+比绍夫（基米希三场停赛，两人都是组织/推进型，无扫荡拦截型后腰）、中锋=19岁地区联赛出身的科乔-埃沃拉（凯恩缺阵），霍芬海姆 3-4-3 的中场三人（阿夫杜拉胡/普拉斯/维默尔）对拜仁双后腰是 3 打 2，孔帕尼自己在发布会上点名对手“跑动多、纵深跑动多、早传中、禁区人多、不要看积分榜”。反向的结构弱点同样真实：霍芬海姆因卡巴克停赛+贝尔纳多/哈伊达里/让德雷伤缺，被迫把两名边后卫库法尔、罗茨推成三中卫，两侧翼卫是攻击型中场达吉姆和维默尔，防线是拼凑的；但拜仁没有禁区支点，这个错位打不出来。给小幅正向修正的理由是定价时点：门将决定 12-13 日才落地，而 10 家机构主胜从 3.30（Wplay）到 3.97（Fortuna）、客胜 1.80-1.95 分歧极大，说明“拜仁B队 vs 霍芬海姆拼凑后防”各家砍的幅度完全不同（Forebet 模型仍给拜仁 56%、竞彩官方去水后 53.8%），平均价里门将这一刀砍得不够。",
+    "risk": "霍芬海姆锋线（阿斯拉尼、赫洛热克、孔泰）周四刚在比利时踢完欧联杯客场 4-1 安德莱赫特（阿斯拉尼帽子戏法），只有 3 天恢复且有旅途消耗，拜仁则是周中主场、5 天恢复；一旦拜仁靠边路（迪亚斯、卡尔、布朗、回归的格纳布里）打穿霍芬海姆由边后卫客串的三中卫，主胜会直接死。",
+    "verify": "拜仁门将是否确为乌尔赖希；拜仁双后腰是否帕夫洛维奇+比绍夫（确认无拦截型后腰）；霍芬海姆后场是否库法尔/町田/罗茨三中卫 + 达吉姆/维默尔两翼卫（卡巴克停赛后的变阵）。",
+    "logit_adj": {"H": 0.06, "D": -0.01, "A": -0.05},
+    "conflict": "api-football 把克拉马里奇记为伤缺，bundesliga.com 记为“出战成疑（knock）”，dailysports/tufutbolero 直接列为缺阵（他生涯对拜仁德甲进 9 球，是主队最针对性的破门点）；api-football 把让德雷记为踝伤，bundesliga.com 记为骨折（broken leg）；api-football 未列乌尔比希的脑震荡是 12-04 德国杯对赫塔 6-1 时留下的、也未反映“原定比赛日才决定、提前确认”这一时点。拜仁 8 人名单（凯恩、基米希、莱默尔、穆西亚拉、诺伊尔、萨伊巴里确定缺阵，奥利塞、乌尔比希由存疑转为确定缺阵）经 bundesliga.com、孔帕尼发布会、tufutbolero“八人缺阵”三方交叉，核实为真。",
+    "sources": [
+      {"title": "Bundesliga Matchday 13 teams（含霍芬海姆/拜仁预计首发与伤停）", "url": "https://www.bundesliga.com/en/bundesliga/news/team-news-line-ups-2026-27-bayern-dortmund-fantasy-20707"},
+      {"title": "FC Bayern: Jonas Urbig fehlt gegen Hoffenheim! Sven Ulreich steht im Tor（Sky Sport）", "url": "https://sport.sky.de/fussball/artikel/fc-bayern-jonas-urbig-fehlt-gegen-hoffenheim-sven-ulreich-steht-im-tor/13623023/34130"},
+      {"title": "拜仁客战霍芬海姆前，孔帕尼警告勿看积分榜，奥利塞恐缺阵（懂球帝，编译自 FCBinside 发布会）", "url": "https://m.dongqiudi.com/xinwen/413020"},
+      {"title": "Bayern Munich suffer shock UEFA Champions League defeat to Slavia Prague（Bundesliga 官网战报，3-5）", "url": "https://www.bundesliga.com/en/bundesliga/news/bayern-munich-sk-slavia-prague-match-report-highlights-matchday-6-40339"},
+      {"title": "Noah Codjo-Evora: Who is the Bayern Munich striker replacing Harry Kane?（Bundesliga 官网）", "url": "https://www.bundesliga.com/en/bundesliga/news/noah-codjo-evora-bayern-munich-striker-harry-kane-replacement-40179"},
+      {"title": "Hoffenheim-Bayern am Sonntag: Bayern reist mit acht Ausfällen an（tufutbolero）", "url": "https://www.tufutbolero.com/de/nachrichten/hoffenheim-bayern-am-sonntag-bayern-reist-mit-acht-ausfallen-09782a"},
+      {"title": "Anderlecht vs Hoffenheim (1-4) Dec 10, 2026 Match Stats（含霍芬海姆首发阵型 4-1-3-2）", "url": "https://www.footballcritic.com/uefa-europa-league-rsc-anderlecht-tsg-1899-hoffenheim/match-stats/4505532"},
+      {"title": "Hoffenheim vs Bayern Munich prediction and betting tips 13 December 2026（dailysports，克拉马里奇对拜仁9球）", "url": "https://dailysports.net/predictions/can-injury-hit-bayern-bounce-back-after-their-european-humiliation-hoffenheim-vs-bayern-munich-prediction-13122026/"},
+      {"title": "霍芬海姆对阵拜仁慕尼黑：客胜偏热，谨防追高（腾讯新闻/竞彩官方数据，客胜支持率偏差 +12%）", "url": "http://news.qq.com/rain/a/20261213A09OML00"},
+      {"title": "Quotenvergleich Hoffenheim - FC Bayern 13.12.2026（wettformat 多家机构赔率对比）", "url": "https://wettformat.com/at/quotenvergleich/tsg-1899-hoffenheim-fc-bayern-muenchen-2026-12-13-277749"},
+      {"title": "Hoffenheim – Bayern Munich, 13.12.2026: prediction and match stats（AlexBetting，主胜赔率 3.80 下行、客胜 1.82 上行）", "url": "https://en.alexbetting.com/match/1179-72/20261213/"}
+    ]
+  },
+  {
+    "num": "周日018",
+    "direction": "不确定",
+    "confidence": "低",
+    "basis": "水晶宫周中欧联客场 2-2 雅盖隆尼亚时轮换 8 人，镰田大地、马特塔、沃顿全部坐替补、坎沃未出场，曼联官网自己写“让主力得到休息”；曼联周中欧冠主场 1-1 莱比锡是全主力且被对手射了 28 脚——体能差方向对水晶宫有利，但这一点 10 家机构离散仅 0.006，说明已被完全吸收。阵型对位上媒体预测水晶宫 3-4-2-1（亨德森；理查兹、迪萨西、坎沃；明格萨、沃顿、镰田、奇尔韦尔；奥索里奥、皮诺；马特塔），弗兰克还暗示在波兰改打 3-5-2 效果不错、可能再用；曼联 4-2-3-1（拉门斯；达洛特、德利赫特、马奎尔、卢克·肖；蒂勒曼斯、桑托斯；姆贝乌莫、B费、芒特；库尼亚）。位置含义在两队身上都成立：曼联中卫是德里赫特+马奎尔这对双右脚、转身慢的组合（利马确定缺阵、约罗伤缺），而中锋库尼亚是游走型不是支点，反过来水晶宫的马特塔正是禁区支点；曼联后腰因乌加特、巴莱巴伤缺、梅努因病待查只剩蒂勒曼斯+桑托斯，没有扫荡型后腰保护这对中卫。但水晶宫近 6 个主场只拿 3 分（0 胜）、曼联是英超唯一客场未胜的球队，两队又分别是失球最多（35）和第二多（30），全是公开信息，没有可用的未定价信息，故全 0。",
+    "risk": "水晶宫左翼卫奇尔韦尔因病成疑，若他不上，左翼卫只能由右脚边后卫哈利利客串，正对曼联右路达洛特+姆贝乌莫；叠加水晶宫已丢 35 球为英超最多，一旦被打成开放局（两队防守都是英超最差两档），主胜很难成立。",
+    "verify": "水晶宫左翼卫是奇尔韦尔还是哈利利客串；曼联后腰搭档是蒂勒曼斯+桑托斯还是梅努（梅努因病需赛前检查）；曼联右中卫是德里赫特还是马兹拉维（曼晚预测德里赫特+马奎尔，betfootball 预测马兹拉维）。",
+    "logit_adj": {"H": 0.0, "D": 0.0, "A": 0.0},
+    "conflict": "api-football 把水晶宫的奇尔韦尔、拉森、米切尔、萨尔四人都记为缺阵，但曼联官网与水晶宫官网的措辞是“may still be missing / 出战成疑”，只有里亚德（十字韧带）是确定缺阵；api-football 把拉什福德记为髋伤缺阵，波切蒂诺 12-13 日发布会明确说“could feature / we need to assess him”，他自 10-13 起休战 11 场、已回到一线队合练，本场大概率替补但存在出场可能。曼联 7 人名单（巴莱巴、迈努、利桑德罗、塞斯科、乌加特、约罗、拉什福德）主体核实为真，差异在拉什福德与迈努应记为“成疑”而非“缺阵”。",
+    "sources": [
+      {"title": "Team news for United's Palace clash（曼联官网，含水晶宫轮换与弗兰克 3-5-2 表态）", "url": "https://www.manutd.com/en/news/team-news-crystal-palace-v-man-united-13-dec-2027"},
+      {"title": "The Opposite View: Pochettino prepares for Palace（水晶宫官网，波切蒂诺发布会原话与拉什福德/利马伤情）", "url": "https://www.cpfc.co.uk/news/match-previews/the-opposite-view-palace-manchester-united-pochettino-frank/"},
+      {"title": "Palace have taken three points from six home games, and United are the only side yet to win away（SportsAdda，12-13 日）", "url": "https://www.sportsadda.asia/football/news-football/palace-have-taken-three-points-from-six-home-games-and-united-are-the-only-side-yet-to-win-away/"},
+      {"title": "Mauricio Pochettino Explains Marcus Rashford Situation After Missing Last 11 Matches（SI）", "url": "https://www.si.com/soccer/mauricio-pochettino-explains-marcus-rashford-situation-missing-last-11-matches"},
+      {"title": "水晶宫主场迎战曼联，两队伤兵满营（懂球帝，编译自 VietnamNet，含两队预计首发与失球数据）", "url": "https://m.dongqiudi.com/xinwen/411608"},
+      {"title": "水晶宫主场迎战曼联，拉什福德伤愈有望复出（懂球帝，含曼联缺阵 5 人+梅努待查明细）", "url": "https://m.dongqiudi.com/xinwen/412165"},
+      {"title": "曼晚：战水晶宫达洛特或重回首发，马奎尔德里赫特搭档中卫（腾讯新闻/虎扑）", "url": "https://news.qq.com/rain/a/20261213A09T7800"},
+      {"title": "Team news: Frank makes eight changes as Palace return to European action（水晶宫官网，欧联轮换明细）", "url": "https://www.cpfc.co.uk/news/first-team/team-news-frank-makes-changes-as-palace-return-to-european-action-jagiellonia/"},
+      {"title": "英超最新积分榜：阿森纳积31分领跑（懂球帝，曼联19名11分、水晶宫20名8分）", "url": "https://m.dongqiudi.com/xinwen/408493"}
+    ]
+  },
+  {
+    "num": "周日019",
+    "direction": "主胜",
+    "confidence": "低",
+    "basis": "那不勒斯预计 4-3-3（米林科维奇-萨维奇；迪洛伦佐、拉赫马尼、巴迪亚西勒、奥利韦拉；德布劳内、吉尔莫、麦克托米奈；波利塔诺、霍伊伦、朗），洛博特卡与阿利松虽伤愈但《罗马体育报》明确只进替补席，单后腰仍是吉尔莫——技术型、非对抗型后腰，要面对莫德里奇+穆萨+贾沙里。米兰确认打阿莫林本季固定的 3-4-3/3-4-2-1，但两翼卫全是非专职：埃斯图皮南在最后一次训练中膝伤、左路只剩 20 岁的巴特萨吉或中场的迪亚瓦拉，右路是边锋哈钦森/莫雷拉，而拉比奥（比目鱼肌撕裂、2026 年报销）对米兰左路的保护一并消失——areaNapoli 给的硬数据是米兰有拉比奥时意甲胜率 63%、场均 2.1 分，无拉比奥时掉到 33%、场均 1.4 分，正好撞上那不勒斯右路波利塔诺+迪洛伦佐。基本面另一面是米兰 5 连胜、33 分第 4、30 球 14 失球、本季意甲领先时间最长（671 分钟）；那不勒斯第 9 仅 19 分、近 5 轮 1 胜 1 平 3 负、霍伊伦 31 脚射门只进 3 球（转化率 9.7%），但近 4 次交锋那不勒斯赢 3 次、含马拉多纳球场两连胜。修正只给在“翼卫拼凑 + 拉比奥缺阵”这一条上，且是往主胜方向，不是往用户押的客胜方向。",
+    "risk": "米兰即使翼卫是拼凑的，前场普利西奇+拉莫斯+贾沙里/哈钦森的个人能力仍在，且米兰是本季意甲领先时间最长的球队，一旦先破门，阿莫林的低位 3-4-2-1 会把比赛拖进主胜最难受的节奏；那不勒斯刚在欧冠赢下布鲁日、士气回升，主胜也可能被 1-1 吃掉。",
+    "verify": "米兰左翼卫是巴特萨吉还是迪亚瓦拉；米兰三中卫是否吉拉首发（他刚从膝伤恢复、已进大名单）；那不勒斯单后腰是吉尔莫还是洛博特卡（洛博特卡已进替补席）。",
+    "logit_adj": {"H": 0.05, "D": 0.0, "A": -0.05},
+    "conflict": "无实质冲突：api-football 的米兰 7 人（丘库埃泽、埃斯图皮南、加比亚、洛夫图斯-奇克、拉比奥、萨勒马克尔斯、特拉恰诺）与那不勒斯 4 人（布翁焦尔诺、内雷斯、梅雷特、贝尔加拉）全部被 areaNapoli/Sky Sport/《罗马体育报》逐条对应确认；唯一补充是 api-football 未列的吉拉（膝伤已痊愈、可首发）与那不勒斯替补席上的洛博特卡、阿利松、恩贡戈。",
+    "sources": [
+      {"title": "Napoli-Milan: probabili formazioni. De Bruyne titolare, ballottaggio a sinistra（areaNapoli，含两队预计首发、伤停与拉比奥胜率数据）", "url": "https://www.areanapoli.it/campionato/napoli-milan-probabili-formazioni_643832.html"},
+      {"title": "Így kezdhet a Milan a Napoli ellen（acmilan.hu，米兰 3-4-3 预计首发与吉拉复出）", "url": "https://www.acmilan.hu/2026/12/13/igy-kezdhet-a-milan-a-napoli-ellen-2/"},
+      {"title": "Milan Top News: torna Gila, la verità su De Winter e la formazione contro il Napoli（Pianeta Milan）", "url": "https://www.pianetamilan.it/news-milan/ultime-notizie/milan-top-news-come-stanno-estupinan-e-gila-la-verita-su-de-winter-le-scelte-di-formazione-contro-il-napoli/"},
+      {"title": "Napoli Milan, le probabili formazioni della partita di Serie A（Sky Sport，那不勒斯 4-3-3）", "url": "https://sport.sky.it/calcio/serie-a/2026/12/12/napoli-milan-probabili-formazioni-15-giornata"},
+      {"title": "那不勒斯迎战米兰前，阿利松与洛博特卡伤愈进名单（懂球帝，编译自《罗马体育报》）", "url": "https://m.dongqiudi.com/xinwen/413204"},
+      {"title": "Rabiot, c'è lesione: Amorim ritroverà il francese nel 2027（DAZN，比目鱼肌撕裂）", "url": "https://www.dazn.com/it-IT/news/calcio/rabiot-c%C3%A8-lesione-amorim-ritrover%C3%A0-il-francese-nel-2027/1ec32aaxwd25q1axcnwjt6seah"},
+      {"title": "Serie A preview: Napoli vs. AC Milan - Team news, opposition insight, stats and prediction（sempremilan）", "url": "https://sempremilan.com/serie-a-preview-napoli-ac-milan-2026-27"},
+      {"title": "米兰客战那不勒斯，阿莫林迎回普利西奇莫德里奇吉拉（懂球帝，编译自《米兰体育报》，含三中卫新方案）", "url": "https://m.dongqiudi.com/xinwen/413112"}
+    ]
+  },
+  {
+    "num": "周日020",
+    "direction": "不确定",
+    "confidence": "低",
+    "basis": "里昂 8 人伤缺已由 Onze Mondial 与主帅维森斯发布会交叉确认，api-football 的第 9 人“L. Diarra”查明是门将拉西内·迪亚拉（12-04 韧带伤、缺阵 60 天），不影响首发门将格雷夫；真正的破坏在进攻端：奥蓬达（腓骨骨裂）、舒尔茨、莫顿三人合计贡献本季约 24% 的进球与射门，中锋位置只能由边锋梅拉赫客串伪 9，唯一正印中锋是 21 岁的辛伯特；中场只剩托利索、泰斯曼、纳尔泰，奥埃德拉奥戈、莫顿、比斯特鲁普全缺。媒体预测里昂 4-3-3（格雷夫；阿泰卡梅、巴谢、尼亚卡特、阿布纳；泰斯曼、托利索、纳尔泰；努阿马、中村、梅拉赫），马赛 4-2-3-1（德朗日；维阿、埃甘-莱利、阿格尔、加西亚；纳迪、赫伊别尔或孔多比亚；阿里特、阿卜杜利、派尚；古伊里）。唯一可能未被定价的是赫伊别尔：api-football 记为背伤缺阵，但法国媒体称他上轮对尼斯刚打进制胜球、仅因预防才缺席周中欧联，预计与纳迪搭档首发，这会让马赛中场的拦截与站位强于孔多比亚方案，故给客胜小幅正向、同时下调里昂。",
+    "risk": "近 5 次里昂-马赛交手没有一场平局（马赛 3 胜 2 负），马赛近 4 场不败、客场 3 连胜、近 4 场 3 次零封；里昂近 3 个主场是 2-2、1-3、0-0，没有赢球——平局需要的“双方都进不了球”并不稳固，竞彩平局 3.30 的盈亏平衡点 30.3% 高于市场给的 26.9%。",
+    "verify": "里昂中锋是梅拉赫伪 9 还是辛伯特；马赛双后腰是赫伊别尔还是孔多比亚；马赛左后卫加西亚对位里昂右路努阿马（埃默松确定缺阵）。",
+    "logit_adj": {"H": -0.04, "D": 0.0, "A": 0.04},
+    "conflict": "api-football 把赫伊别尔记为背伤缺阵，马赛mercato/footballclubdemarseille 均称他上轮对尼斯打进制胜球、仅预防性缺席周中欧联、预计首发与纳迪搭档；api-football 把杜兰维尔记为“未激活”，Onze Mondial 记为伤缺；api-football 的 L. Diarra 实为门将拉西内·迪亚拉（韧带伤 60 天），与 8 名场地球员性质不同。里昂 9 人名单中 8 名场地球员（奥埃德拉奥戈、克林顿·马塔、莫顿、比斯特鲁普、舒尔茨、迪朗维尔、奥蓬达、亚历杭德罗·罗德里格斯）核实为真。",
+    "sources": [
+      {"title": "里昂八人伤缺，主场迎战马赛奥林匹克德比（懂球帝，编译自 Onze Mondial）", "url": "https://m.dongqiudi.com/xinwen/411032"},
+      {"title": "Ligue 1, Lione-Marsiglia: pronostico e probabili formazioni（Sportnews BetFlag，含两队预计首发）", "url": "https://sportnews.betflag.it/2026/12/13/ligue-1-lione-marsiglia-pronostico-e-probabili-formazioni/"},
+      {"title": "OL-OM : les compos probables du choc（marseillemercato，赫伊别尔预计首发）", "url": "https://www.marseillemercato.fr/match/ol-om-les-compos-probables-du-choc/"},
+      {"title": "OL - OM : les probables titulaires marseillais !（footballclubdemarseille，赫伊别尔/孔多比亚二选一）", "url": "https://www.footballclubdemarseille.fr/non-classe/ol-om-probables-titulaires-marseillais-13-decembre-2026.html"},
+      {"title": "OM - Des nouvelles rassurantes pour Pierre-Emile Højbjerg mais deux absences se confirment avant le choc face à l'OL（madeinfoot，科内柳斯与埃默松确定缺阵）", "url": "https://madeinfoot.ouest-france.fr/infos/article-om-des-nouvelles-rassurantes-pour-pierre-emile-hojbjerg-mais-deux-absences-se-confirment-avant-le-choc-face-a-l-ol-548953.html"},
+      {"title": "Lyon v Marseille Prediction, Line-ups & Tips（betfootball，奥蓬达/舒尔茨/莫顿合计约 24% 进球与射门）", "url": "https://betfootball.com/predictions/lyon-vs-marseille-2026-12-13"},
+      {"title": "队报：奥蓬达伤缺里昂战马赛，舒尔茨也继续缺阵（腾讯新闻）", "url": "http://news.qq.com/rain/a/20261212A0C1N400"},
+      {"title": "Lyon 26/27 – effectif, calendrier et transferts（footballdatabase，拉西内·迪亚拉韧带伤 04/12/2026 缺阵 60 天）", "url": "https://www.footballdatabase.eu/fr/club/equipe/27-lyon/2026-2027"},
+      {"title": "Olympique Lyon - Olympique Marsylia typy, statystyki, kursy（mecze24，近5次交手无平局、马赛客场3连胜）", "url": "https://www.mecze24.pl/aktualnosci/olympique-lyon-olympique-marsylia-typy-statystyki-kursy-analiza-13-12-2026"},
+      {"title": "Lyon vs Marseille Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats（footby.one，中锋位置说明）", "url": "https://www.footby.one/en/news/post/2026-12-12-lyon-vs-marseille-preview-prediction-probable-lineups-tactics-team-news--key-stats"}
+    ]
+  }
+]

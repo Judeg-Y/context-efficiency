@@ -1,0 +1,1452 @@
+[
+ {
+  "num": "周日009",
+  "league": "英超",
+  "home": "桑德兰",
+  "away": "诺丁汉",
+  "date": "2026-12-13",
+  "time": "22:00",
+  "businessDate": "2026-12-13",
+  "official": {
+   "H": 3.5,
+   "D": 2.9,
+   "A": 1.97
+  },
+  "hhad": {
+   "H": 1.63,
+   "D": 3.37,
+   "A": 4.36,
+   "line": "+1"
+  },
+  "fixture_id": 1557516,
+  "api_league": "Premier League",
+  "api_country": "England",
+  "api_home": "Sunderland",
+  "api_away": "Nottingham Forest",
+  "venue": "Stadium of Light",
+  "referee": "Robert Jones",
+  "books": {
+   "William Hill": {
+    "H": 3.6,
+    "D": 3.0,
+    "A": 2.1
+   },
+   "Bet365": {
+    "H": 3.9,
+    "D": 3.1,
+    "A": 2.15
+   },
+   "Marathonbet": {
+    "H": 3.76,
+    "D": 3.22,
+    "A": 2.14
+   },
+   "Betfair": {
+    "H": 3.9,
+    "D": 3.1,
+    "A": 2.15
+   },
+   "BetVictor": {
+    "H": 3.6,
+    "D": 3.13,
+    "A": 2.1
+   },
+   "Pinnacle": {
+    "H": 3.9,
+    "D": 3.19,
+    "A": 2.17
+   },
+   "SBO": {
+    "H": 3.42,
+    "D": 2.93,
+    "A": 2.1
+   },
+   "1xBet": {
+    "H": 3.86,
+    "D": 3.31,
+    "A": 2.2
+   },
+   "Betano": {
+    "H": 3.75,
+    "D": 3.05,
+    "A": 2.18
+   }
+  },
+  "per_book": {
+   "William Hill": [
+    0.2498374727354422,
+    0.304247760310563,
+    0.4459147669539949
+   ],
+   "Bet365": [
+    0.24239933793859805,
+    0.30787786758051394,
+    0.449722794480888
+   ],
+   "Marathonbet": [
+    0.25193283558612145,
+    0.2960416100342198,
+    0.45202555437965886
+   ],
+   "Betfair": [
+    0.24239933793859805,
+    0.30787786758051394,
+    0.449722794480888
+   ],
+   "BetVictor": [
+    0.2541821490270873,
+    0.2951474472454411,
+    0.4506704037274717
+   ],
+   "Pinnacle": [
+    0.24663138704957022,
+    0.3032549284696591,
+    0.4501136844807706
+   ],
+   "SBO": [
+    0.2570350752261714,
+    0.3047329035824634,
+    0.4382320211913652
+   ],
+   "1xBet": [
+    0.25403461083000844,
+    0.296908242685315,
+    0.44905714648467654
+   ],
+   "Betano": [
+    0.24967842369033522,
+    0.31009909610547026,
+    0.4402224802041945
+   ]
+  },
+  "market": [
+   0.24820093632764376,
+   0.30339841699867254,
+   0.44840064667368373
+  ],
+  "market_sd": [
+   0.0048745067949349736,
+   0.0048180929603712196,
+   0.003953797609501196
+  ],
+  "injuries_home": [
+   {
+    "player": "D. Ballard",
+    "type": "Missing Fixture",
+    "reason": "Muscle Injury"
+   },
+   {
+    "player": "E. Le Fee",
+    "type": "Missing Fixture",
+    "reason": "Muscle Injury"
+   },
+   {
+    "player": "T. Meunier",
+    "type": "Missing Fixture",
+    "reason": "Red Card"
+   },
+   {
+    "player": "R. Mundle",
+    "type": "Missing Fixture",
+    "reason": "Knee Injury"
+   },
+   {
+    "player": "G. Xhaka",
+    "type": "Missing Fixture",
+    "reason": "Calf Injury"
+   },
+   {
+    "player": "O. Alderete",
+    "type": "Questionable",
+    "reason": "Illness"
+   },
+   {
+    "player": "N. Sadiki",
+    "type": "Questionable",
+    "reason": "Calf Injury"
+   }
+  ],
+  "injuries_away": [
+   {
+    "player": "N. Dominguez",
+    "type": "Missing Fixture",
+    "reason": "Muscle Injury"
+   },
+   {
+    "player": "J. McAtee",
+    "type": "Missing Fixture",
+    "reason": "Muscle Injury"
+   },
+   {
+    "player": "N. Savona",
+    "type": "Missing Fixture",
+    "reason": "Knee Injury"
+   },
+   {
+    "player": "Igor Jesus",
+    "type": "Questionable",
+    "reason": "Illness"
+   }
+  ]
+ },
+ {
+  "num": "周日010",
+  "league": "法甲",
+  "home": "洛里昂",
+  "away": "里尔",
+  "date": "2026-12-13",
+  "time": "22:00",
+  "businessDate": "2026-12-13",
+  "official": {
+   "H": 2.9,
+   "D": 2.9,
+   "A": 2.23
+  },
+  "hhad": {
+   "H": 1.47,
+   "D": 3.85,
+   "A": 5.05,
+   "line": "+1"
+  },
+  "fixture_id": 1552850,
+  "api_league": "Ligue 1",
+  "api_country": "France",
+  "api_home": "Lorient",
+  "api_away": "Lille",
+  "venue": "Stade du Moustoir",
+  "referee": "Jeremy Stinat",
+  "books": {
+   "William Hill": {
+    "H": 2.9,
+    "D": 3.1,
+    "A": 2.45
+   },
+   "Bet365": {
+    "H": 3.0,
+    "D": 3.1,
+    "A": 2.55
+   },
+   "Marathonbet": {
+    "H": 3.04,
+    "D": 3.18,
+    "A": 2.5
+   },
+   "Betfair": {
+    "H": 3.1,
+    "D": 3.1,
+    "A": 2.5
+   },
+   "BetVictor": {
+    "H": 2.9,
+    "D": 3.0,
+    "A": 2.4
+   },
+   "Pinnacle": {
+    "H": 3.05,
+    "D": 3.19,
+    "A": 2.57
+   },
+   "SBO": {
+    "H": 2.85,
+    "D": 3.0,
+    "A": 2.35
+   },
+   "1xBet": {
+    "H": 3.12,
+    "D": 3.26,
+    "A": 2.57
+   },
+   "Betano": {
+    "H": 3.0,
+    "D": 3.15,
+    "A": 2.52
+   }
+  },
+  "per_book": {
+   "William Hill": [
+    0.3197361001033602,
+    0.2978021196597491,
+    0.3824617802368907
+   ],
+   "Bet365": [
+    0.3174095213287688,
+    0.3067539488257597,
+    0.37583652984547145
+   ],
+   "Marathonbet": [
+    0.31457658162458413,
+    0.30021792916933804,
+    0.3852054892060779
+   ],
+   "Betfair": [
+    0.30769240912856566,
+    0.30769240912856566,
+    0.38461518174286874
+   ],
+   "BetVictor": [
+    0.31343742105821104,
+    0.30214248977670527,
+    0.38442008916508374
+   ],
+   "Pinnacle": [
+    0.3177779273001842,
+    0.3034739388868401,
+    0.3787481338129757
+   ],
+   "SBO": [
+    0.3145041314248589,
+    0.2973110724307414,
+    0.3881847961443998
+   ],
+   "1xBet": [
+    0.3150965210634362,
+    0.30137760878937825,
+    0.38352587014718553
+   ],
+   "Betano": [
+    0.31755028761539894,
+    0.30182210905623497,
+    0.3806276033283661
+   ]
+  },
+  "market": [
+   0.3147831782172558,
+   0.3030949619542912,
+   0.3821218598284529
+  ],
+  "market_sd": [
+   0.0038269635981040473,
+   0.0033676523119596864,
+   0.003605491705824029
+  ],
+  "injuries_home": [
+   {
+    "player": "N. Adjei",
+    "type": "Missing Fixture",
+    "reason": "Foot Injury"
+   }
+  ],
+  "injuries_away": [
+   {
+    "player": "H. Igamane",
+    "type": "Missing Fixture",
+    "reason": "Knee Injury - ACL"
+   },
+   {
+    "player": "T. Nianzou",
+    "type": "Missing Fixture",
+    "reason": "Leg Injury"
+   },
+   {
+    "player": "T. Santos",
+    "type": "Missing Fixture",
+    "reason": "Knee Injury - ACL"
+   }
+  ]
+ },
+ {
+  "num": "周日011",
+  "league": "德甲",
+  "home": "美因茨",
+  "away": "弗赖堡",
+  "date": "2026-12-13",
+  "time": "22:30",
+  "businessDate": "2026-12-13",
+  "official": {
+   "H": 2.34,
+   "D": 3.29,
+   "A": 2.45
+  },
+  "hhad": {
+   "H": 5.0,
+   "D": 4.16,
+   "A": 1.43,
+   "line": "-1"
+  },
+  "fixture_id": 1575252,
+  "api_league": "Bundesliga",
+  "api_country": "Germany",
+  "api_home": "FSV Mainz 05",
+  "api_away": "SC Freiburg",
+  "venue": "MEWA Arena",
+  "referee": "Sascha Stegemann",
+  "books": {
+   "William Hill": {
+    "H": 2.45,
+    "D": 3.3,
+    "A": 2.7
+   },
+   "Bet365": {
+    "H": 2.5,
+    "D": 3.3,
+    "A": 2.8
+   },
+   "Marathonbet": {
+    "H": 2.53,
+    "D": 3.42,
+    "A": 2.81
+   },
+   "Betfair": {
+    "H": 2.5,
+    "D": 3.4,
+    "A": 2.8
+   },
+   "BetVictor": {
+    "H": 2.45,
+    "D": 3.25,
+    "A": 2.63
+   },
+   "Pinnacle": {
+    "H": 2.58,
+    "D": 3.4,
+    "A": 2.87
+   },
+   "SBO": {
+    "H": 2.41,
+    "D": 3.14,
+    "A": 2.66
+   },
+   "1xBet": {
+    "H": 2.6,
+    "D": 3.52,
+    "A": 2.89
+   },
+   "Betano": {
+    "H": 2.55,
+    "D": 3.35,
+    "A": 2.77
+   }
+  },
+  "per_book": {
+   "William Hill": [
+    0.3804085894136673,
+    0.27663129689817767,
+    0.34296011368815504
+   ],
+   "Bet365": [
+    0.3795287245024608,
+    0.2834859603608857,
+    0.33698531513665364
+   ],
+   "Marathonbet": [
+    0.38042986968122783,
+    0.2783151669065701,
+    0.3412549634122021
+   ],
+   "Betfair": [
+    0.3825293286239555,
+    0.2775346167425684,
+    0.3399360546334761
+   ],
+   "BetVictor": [
+    0.3755307946729869,
+    0.2765837586419811,
+    0.3478854466850321
+   ],
+   "Pinnacle": [
+    0.37733976446372197,
+    0.28433192389880113,
+    0.33832831163747695
+   ],
+   "SBO": [
+    0.37781167946705496,
+    0.2829102104430281,
+    0.33927811008991693
+   ],
+   "1xBet": [
+    0.37959597898677366,
+    0.27932833470600543,
+    0.34107568630722085
+   ],
+   "Betano": [
+    0.37459897769836215,
+    0.2817507761342686,
+    0.3436502461673693
+   ]
+  },
+  "market": [
+   0.379089372390504,
+   0.28058282551024927,
+   0.3403278020992468
+  ],
+  "market_sd": [
+   0.002344787694045124,
+   0.0030335753569528784,
+   0.002663731068604906
+  ],
+  "injuries_home": [
+   {
+    "player": "K. Potulski",
+    "type": "Missing Fixture",
+    "reason": "Hamstring Injury"
+   },
+   {
+    "player": "Silas",
+    "type": "Missing Fixture",
+    "reason": "Broken Shinbone"
+   },
+   {
+    "player": "D. Kohr",
+    "type": "Questionable",
+    "reason": "Foot Injury"
+   }
+  ],
+  "injuries_away": [
+   {
+    "player": "D. Scherhant",
+    "type": "Missing Fixture",
+    "reason": "Toe Injury"
+   }
+  ]
+ },
+ {
+  "num": "周日015",
+  "league": "英超",
+  "home": "考文垂",
+  "away": "维拉",
+  "date": "2026-12-14",
+  "time": "00:30",
+  "businessDate": "2026-12-13",
+  "official": {
+   "H": 3.8,
+   "D": 3.65,
+   "A": 1.66
+  },
+  "hhad": {
+   "H": 1.92,
+   "D": 3.2,
+   "A": 3.28,
+   "line": "+1"
+  },
+  "fixture_id": 1557509,
+  "api_league": "Premier League",
+  "api_country": "England",
+  "api_home": "Coventry",
+  "api_away": "Aston Villa",
+  "venue": "Coventry Building Society Arena",
+  "referee": "Jarred Gillett",
+  "books": {
+   "William Hill": {
+    "H": 3.6,
+    "D": 3.75,
+    "A": 1.85
+   },
+   "Bet365": {
+    "H": 4.0,
+    "D": 3.7,
+    "A": 1.85
+   },
+   "Marathonbet": {
+    "H": 4.2,
+    "D": 3.64,
+    "A": 1.89
+   },
+   "Betfair": {
+    "H": 4.1,
+    "D": 3.6,
+    "A": 1.9
+   },
+   "BetVictor": {
+    "H": 3.7,
+    "D": 3.8,
+    "A": 1.85
+   },
+   "Pinnacle": {
+    "H": 4.23,
+    "D": 3.7,
+    "A": 1.9
+   },
+   "SBO": {
+    "H": 3.41,
+    "D": 3.49,
+    "A": 1.89
+   },
+   "1xBet": {
+    "H": 4.31,
+    "D": 3.74,
+    "A": 1.94
+   },
+   "Betano": {
+    "H": 4.25,
+    "D": 3.7,
+    "A": 1.93
+   }
+  },
+  "per_book": {
+   "William Hill": [
+    0.2500645398518355,
+    0.239236543170233,
+    0.5106989169779316
+   ],
+   "Bet365": [
+    0.23051752239690126,
+    0.2503985320192072,
+    0.5190839455838916
+   ],
+   "Marathonbet": [
+    0.22478864843418986,
+    0.2609336405133882,
+    0.5142777110524219
+   ],
+   "Betfair": [
+    0.2286248118734845,
+    0.2619983698318652,
+    0.5093768182946503
+   ],
+   "BetVictor": [
+    0.24621882504760373,
+    0.23926791611753978,
+    0.5145132588348565
+   ],
+   "Pinnacle": [
+    0.22592816063911825,
+    0.2594358506752531,
+    0.5146359886856288
+   ],
+   "SBO": [
+    0.25770886489571354,
+    0.25118640928913333,
+    0.49110472581515324
+   ],
+   "1xBet": [
+    0.2273059029972451,
+    0.2624995873996708,
+    0.5101945096030842
+   ],
+   "Betano": [
+    0.22777126220165633,
+    0.2624857782635402,
+    0.5097429595348034
+   ]
+  },
+  "market": [
+   0.23223408478961208,
+   0.25637486816811605,
+   0.5113910470422719
+  ],
+  "market_sd": [
+   0.010171451666998295,
+   0.007632913905570205,
+   0.006605106276890447
+  ],
+  "injuries_home": [
+   {
+    "player": "T. Awoniyi",
+    "type": "Missing Fixture",
+    "reason": "Ankle Injury"
+   },
+   {
+    "player": "J. Eccles",
+    "type": "Missing Fixture",
+    "reason": "Ankle Injury"
+   },
+   {
+    "player": "H. Wright",
+    "type": "Missing Fixture",
+    "reason": "Muscle Injury"
+   }
+  ],
+  "injuries_away": [
+   {
+    "player": "A. Onana",
+    "type": "Missing Fixture",
+    "reason": "Knee Injury - ACL"
+   }
+  ]
+ },
+ {
+  "num": "周日016",
+  "league": "德甲",
+  "home": "霍芬海姆",
+  "away": "拜仁",
+  "date": "2026-12-14",
+  "time": "00:30",
+  "businessDate": "2026-12-13",
+  "official": {
+   "H": 3.51,
+   "D": 4.15,
+   "A": 1.63
+  },
+  "hhad": {
+   "H": 1.92,
+   "D": 4.1,
+   "A": 2.67,
+   "line": "+1"
+  },
+  "fixture_id": 1575248,
+  "api_league": "Bundesliga",
+  "api_country": "Germany",
+  "api_home": "1899 Hoffenheim",
+  "api_away": "Bayern München",
+  "venue": "Prezero Arena",
+  "referee": "Felix Zwayer",
+  "books": {
+   "William Hill": {
+    "H": 3.4,
+    "D": 4.0,
+    "A": 1.85
+   },
+   "Bet365": {
+    "H": 3.4,
+    "D": 4.1,
+    "A": 1.91
+   },
+   "Marathonbet": {
+    "H": 3.64,
+    "D": 4.33,
+    "A": 1.9
+   },
+   "Betfair": {
+    "H": 3.5,
+    "D": 4.2,
+    "A": 1.91
+   },
+   "BetVictor": {
+    "H": 3.25,
+    "D": 4.0,
+    "A": 1.85
+   },
+   "Pinnacle": {
+    "H": 3.52,
+    "D": 4.2,
+    "A": 1.96
+   },
+   "SBO": {
+    "H": 3.09,
+    "D": 3.88,
+    "A": 1.89
+   },
+   "1xBet": {
+    "H": 3.7,
+    "D": 4.4,
+    "A": 1.93
+   },
+   "Betano": {
+    "H": 3.55,
+    "D": 4.35,
+    "A": 1.95
+   },
+   "Dafabet": {
+    "H": 2.16,
+    "D": 4.2,
+    "A": 2.49
+   }
+  },
+  "per_book": {
+   "William Hill": [
+    0.2661032339148063,
+    0.22310945611234645,
+    0.5107873099728473
+   ],
+   "Bet365": [
+    0.2737058601647777,
+    0.2244104999493236,
+    0.5018836398858988
+   ],
+   "Marathonbet": [
+    0.26417273262079377,
+    0.22084202571304953,
+    0.5149852416661568
+   ],
+   "Betfair": [
+    0.270043327380578,
+    0.2231157404613851,
+    0.5068409321580369
+   ],
+   "BetVictor": [
+    0.27497503762909037,
+    0.2189426107129005,
+    0.5060823516580091
+   ],
+   "Pinnacle": [
+    0.27338764390051973,
+    0.2278413939383864,
+    0.49877096216109384
+   ],
+   "SBO": [
+    0.2867022010455299,
+    0.2228016681794432,
+    0.49049613077502685
+   ],
+   "1xBet": [
+    0.2651043380229847,
+    0.22232343860987624,
+    0.512572223367139
+   ],
+   "Betano": [
+    0.27361272432861405,
+    0.22219944510051234,
+    0.5041878305708736
+   ],
+   "Dafabet": [
+    0.4272321492686463,
+    0.20650521779831904,
+    0.3662626329330346
+   ]
+  },
+  "market": [
+   0.27855919396479056,
+   0.22291955669429447,
+   0.498521249340915
+  ],
+  "market_sd": [
+   0.03241677295316751,
+   0.004356654765764348,
+   0.029171042173970214
+  ],
+  "injuries_home": [
+   {
+    "player": "Bernardo",
+    "type": "Missing Fixture",
+    "reason": "Muscle Injury"
+   },
+   {
+    "player": "N. De Cat",
+    "type": "Missing Fixture",
+    "reason": "Knee Injury"
+   },
+   {
+    "player": "V. Gendrey",
+    "type": "Missing Fixture",
+    "reason": "Ankle Injury"
+   },
+   {
+    "player": "A. Hajdari",
+    "type": "Missing Fixture",
+    "reason": "Foot Injury"
+   },
+   {
+    "player": "O. Kabak",
+    "type": "Missing Fixture",
+    "reason": "Red Card"
+   },
+   {
+    "player": "A. Kramaric",
+    "type": "Missing Fixture",
+    "reason": "Injury"
+   }
+  ],
+  "injuries_away": [
+   {
+    "player": "H. Kane",
+    "type": "Missing Fixture",
+    "reason": "Ankle Injury"
+   },
+   {
+    "player": "J. Kimmich",
+    "type": "Missing Fixture",
+    "reason": "Red Card"
+   },
+   {
+    "player": "K. Laimer",
+    "type": "Missing Fixture",
+    "reason": "Ankle Injury"
+   },
+   {
+    "player": "J. Musiala",
+    "type": "Missing Fixture",
+    "reason": "Muscle Injury"
+   },
+   {
+    "player": "M. Neuer",
+    "type": "Missing Fixture",
+    "reason": "Foot Injury"
+   },
+   {
+    "player": "M. Olise",
+    "type": "Missing Fixture",
+    "reason": "Foot Injury"
+   },
+   {
+    "player": "I. Saibari",
+    "type": "Missing Fixture",
+    "reason": "Ankle Injury"
+   },
+   {
+    "player": "J. Urbig",
+    "type": "Missing Fixture",
+    "reason": "Head Injury"
+   }
+  ]
+ },
+ {
+  "num": "周日018",
+  "league": "英超",
+  "home": "水晶宫",
+  "away": "曼联",
+  "date": "2026-12-14",
+  "time": "03:00",
+  "businessDate": "2026-12-13",
+  "official": {
+   "H": 2.89,
+   "D": 3.5,
+   "A": 1.97
+  },
+  "hhad": {
+   "H": 1.6,
+   "D": 3.9,
+   "A": 3.87,
+   "line": "+1"
+  },
+  "fixture_id": 1557510,
+  "api_league": "Premier League",
+  "api_country": "England",
+  "api_home": "Crystal Palace",
+  "api_away": "Manchester United",
+  "venue": "Selhurst Park",
+  "referee": null,
+  "books": {
+   "William Hill": {
+    "H": 3.0,
+    "D": 3.6,
+    "A": 2.1
+   },
+   "Bet365": {
+    "H": 3.1,
+    "D": 3.8,
+    "A": 2.15
+   },
+   "Marathonbet": {
+    "H": 3.18,
+    "D": 3.86,
+    "A": 2.18
+   },
+   "Betfair": {
+    "H": 3.3,
+    "D": 3.8,
+    "A": 2.1
+   },
+   "BetVictor": {
+    "H": 3.0,
+    "D": 3.75,
+    "A": 2.1
+   },
+   "Pinnacle": {
+    "H": 3.18,
+    "D": 3.93,
+    "A": 2.16
+   },
+   "SBO": {
+    "H": 2.92,
+    "D": 3.5,
+    "A": 2.08
+   },
+   "1xBet": {
+    "H": 3.23,
+    "D": 3.92,
+    "A": 2.22
+   },
+   "Betano": {
+    "H": 3.15,
+    "D": 3.8,
+    "A": 2.15
+   }
+  },
+  "per_book": {
+   "William Hill": [
+    0.304247760310563,
+    0.2498374727354422,
+    0.4459147669539949
+   ],
+   "Bet365": [
+    0.3056296010653988,
+    0.2469525882371956,
+    0.4474178106974056
+   ],
+   "Marathonbet": [
+    0.3037357765790724,
+    0.24878691247363297,
+    0.44747731094729465
+   ],
+   "Betfair": [
+    0.28902206041616996,
+    0.249590907491682,
+    0.46138703209214804
+   ],
+   "BetVictor": [
+    0.3079191588590319,
+    0.24241215268836255,
+    0.4496686884526055
+   ],
+   "Pinnacle": [
+    0.30384368626733366,
+    0.24432044686724738,
+    0.4518358668654189
+   ],
+   "SBO": [
+    0.30613240523444846,
+    0.2507928371867944,
+    0.4430747575787572
+   ],
+   "1xBet": [
+    0.3045593495030939,
+    0.2502733724132935,
+    0.44516727808361267
+   ],
+   "Betano": [
+    0.30224691140242155,
+    0.24856407119542778,
+    0.44918901740215067
+   ]
+  },
+  "market": [
+   0.3015946671663227,
+   0.24762643988769442,
+   0.4507788929459829
+  ],
+  "market_sd": [
+   0.006260115404797556,
+   0.0026116608636172992,
+   0.005763606307990553
+  ],
+  "injuries_home": [
+   {
+    "player": "B. Chilwell",
+    "type": "Missing Fixture",
+    "reason": "Illness"
+   },
+   {
+    "player": "C. Riad",
+    "type": "Missing Fixture",
+    "reason": "Knee Injury - ACL"
+   },
+   {
+    "player": "J. Larsen",
+    "type": "Questionable",
+    "reason": "Ankle Injury"
+   },
+   {
+    "player": "T. Mitchell",
+    "type": "Questionable",
+    "reason": "Knee Injury"
+   },
+   {
+    "player": "I. Sarr",
+    "type": "Questionable",
+    "reason": "Groin Injury"
+   }
+  ],
+  "injuries_away": [
+   {
+    "player": "C. Baleba",
+    "type": "Missing Fixture",
+    "reason": "Thigh Injury"
+   },
+   {
+    "player": "K. Mainoo",
+    "type": "Missing Fixture",
+    "reason": "Illness"
+   },
+   {
+    "player": "L. Martinez",
+    "type": "Missing Fixture",
+    "reason": "Injury"
+   },
+   {
+    "player": "M. Rashford",
+    "type": "Missing Fixture",
+    "reason": "Hip Injury"
+   },
+   {
+    "player": "B. Sesko",
+    "type": "Missing Fixture",
+    "reason": "Leg Injury"
+   },
+   {
+    "player": "M. Ugarte",
+    "type": "Missing Fixture",
+    "reason": "Knee Injury - ACL"
+   },
+   {
+    "player": "L. Yoro",
+    "type": "Missing Fixture",
+    "reason": "Hamstring Injury"
+   }
+  ]
+ },
+ {
+  "num": "周日019",
+  "league": "意甲",
+  "home": "那不勒斯",
+  "away": "AC米兰",
+  "date": "2026-12-14",
+  "time": "03:45",
+  "businessDate": "2026-12-13",
+  "official": {
+   "H": 2.15,
+   "D": 3.15,
+   "A": 2.8
+  },
+  "hhad": {
+   "H": 4.7,
+   "D": 3.85,
+   "A": 1.5,
+   "line": "-1"
+  },
+  "fixture_id": 1550234,
+  "api_league": "Serie A",
+  "api_country": "Italy",
+  "api_home": "Napoli",
+  "api_away": "AC Milan",
+  "venue": "Maradona Stadium",
+  "referee": "Matteo Marcenaro",
+  "books": {
+   "William Hill": {
+    "H": 2.25,
+    "D": 3.3,
+    "A": 3.0
+   },
+   "Bet365": {
+    "H": 2.3,
+    "D": 3.4,
+    "A": 3.1
+   },
+   "Marathonbet": {
+    "H": 2.31,
+    "D": 3.52,
+    "A": 3.18
+   },
+   "Betfair": {
+    "H": 2.3,
+    "D": 3.4,
+    "A": 3.1
+   },
+   "BetVictor": {
+    "H": 2.25,
+    "D": 3.25,
+    "A": 3.1
+   },
+   "Pinnacle": {
+    "H": 2.32,
+    "D": 3.48,
+    "A": 3.2
+   },
+   "SBO": {
+    "H": 2.28,
+    "D": 3.11,
+    "A": 2.71
+   },
+   "1xBet": {
+    "H": 2.35,
+    "D": 3.58,
+    "A": 3.23
+   },
+   "Betano": {
+    "H": 2.37,
+    "D": 3.4,
+    "A": 3.0
+   }
+  },
+  "per_book": {
+   "William Hill": [
+    0.4166555510415693,
+    0.276780196542544,
+    0.30656425241588675
+   ],
+   "Bet365": [
+    0.4170470182554076,
+    0.2774058012629145,
+    0.30554718048167806
+   ],
+   "Marathonbet": [
+    0.42203216235319463,
+    0.2739059453721682,
+    0.3040618922746371
+   ],
+   "Betfair": [
+    0.4170470182554076,
+    0.2774058012629145,
+    0.30554718048167806
+   ],
+   "BetVictor": [
+    0.4187317973799515,
+    0.2833094828172912,
+    0.29795871980275745
+   ],
+   "Pinnacle": [
+    0.4203683703552304,
+    0.27733228703488544,
+    0.3022993426098841
+   ],
+   "SBO": [
+    0.3945262618673052,
+    0.2795245401660876,
+    0.3259491979666072
+   ],
+   "1xBet": [
+    0.4205335021799528,
+    0.2746500264132713,
+    0.3048164714067759
+   ],
+   "Betano": [
+    0.4049856015957012,
+    0.27810314360544547,
+    0.31691125479885346
+   ]
+  },
+  "market": [
+   0.41630021291642066,
+   0.2772768002848744,
+   0.306422986798705
+  ],
+  "market_sd": [
+   0.007357477091366145,
+   0.002149535032362536,
+   0.006749295934593085
+  ],
+  "injuries_home": [
+   {
+    "player": "A. Buongiorno",
+    "type": "Missing Fixture",
+    "reason": "Knee Injury"
+   },
+   {
+    "player": "David Neres",
+    "type": "Missing Fixture",
+    "reason": "Muscle Injury"
+   },
+   {
+    "player": "A. Meret",
+    "type": "Missing Fixture",
+    "reason": "Back Injury"
+   },
+   {
+    "player": "A. Vergara",
+    "type": "Missing Fixture",
+    "reason": "Injury"
+   }
+  ],
+  "injuries_away": [
+   {
+    "player": "S. Chukwueze",
+    "type": "Missing Fixture",
+    "reason": "Hip Injury"
+   },
+   {
+    "player": "P. Estupinan",
+    "type": "Missing Fixture",
+    "reason": "Knee Injury"
+   },
+   {
+    "player": "M. Gabbia",
+    "type": "Missing Fixture",
+    "reason": "Thigh Injury"
+   },
+   {
+    "player": "R. Loftus-Cheek",
+    "type": "Missing Fixture",
+    "reason": "Thigh Injury"
+   },
+   {
+    "player": "A. Rabiot",
+    "type": "Missing Fixture",
+    "reason": "Thigh Injury"
+   },
+   {
+    "player": "A. Saelemaekers",
+    "type": "Missing Fixture",
+    "reason": "Ankle Injury"
+   },
+   {
+    "player": "P. Terracciano",
+    "type": "Questionable",
+    "reason": "Shoulder Injury"
+   }
+  ]
+ },
+ {
+  "num": "周日020",
+  "league": "法甲",
+  "home": "里昂",
+  "away": "马赛",
+  "date": "2026-12-14",
+  "time": "03:45",
+  "businessDate": "2026-12-13",
+  "official": {
+   "H": 1.92,
+   "D": 3.3,
+   "A": 3.18
+  },
+  "hhad": {
+   "H": 3.92,
+   "D": 3.65,
+   "A": 1.64,
+   "line": "-1"
+  },
+  "fixture_id": 1552854,
+  "api_league": "Ligue 1",
+  "api_country": "France",
+  "api_home": "Lyon",
+  "api_away": "Marseille",
+  "venue": "Groupama Stadium",
+  "referee": "Clement Turpin",
+  "books": {
+   "William Hill": {
+    "H": 2.15,
+    "D": 3.4,
+    "A": 3.1
+   },
+   "Bet365": {
+    "H": 2.15,
+    "D": 3.5,
+    "A": 3.3
+   },
+   "Marathonbet": {
+    "H": 2.21,
+    "D": 3.68,
+    "A": 3.25
+   },
+   "Betfair": {
+    "H": 2.2,
+    "D": 3.5,
+    "A": 3.3
+   },
+   "BetVictor": {
+    "H": 2.1,
+    "D": 3.5,
+    "A": 3.0
+   },
+   "Pinnacle": {
+    "H": 2.21,
+    "D": 3.52,
+    "A": 3.41
+   },
+   "SBO": {
+    "H": 2.16,
+    "D": 3.14,
+    "A": 2.85
+   },
+   "1xBet": {
+    "H": 2.25,
+    "D": 3.74,
+    "A": 3.3
+   },
+   "Betano": {
+    "H": 2.2,
+    "D": 3.5,
+    "A": 3.2
+   }
+  },
+  "per_book": {
+   "William Hill": [
+    0.4368240238766482,
+    0.2676227790204749,
+    0.295553197102877
+   ],
+   "Bet365": [
+    0.4464060124070599,
+    0.2682527502503942,
+    0.2853412373425459
+   ],
+   "Marathonbet": [
+    0.441392382655458,
+    0.26146805118012073,
+    0.29713956616442133
+   ],
+   "Betfair": [
+    0.4395240392012676,
+    0.27167012391484513,
+    0.28880583688388733
+   ],
+   "BetVictor": [
+    0.4432162269813439,
+    0.2551073057231822,
+    0.3016764672954739
+   ],
+   "Pinnacle": [
+    0.4421184381784243,
+    0.27439232510997147,
+    0.28348923671160436
+   ],
+   "SBO": [
+    0.41758548548985464,
+    0.275433868875628,
+    0.3069806456345173
+   ],
+   "1xBet": [
+    0.43927723339230684,
+    0.26260173049243885,
+    0.29812103611525426
+   ],
+   "Betano": [
+    0.4362652705177291,
+    0.26864085859879033,
+    0.2950938708834806
+   ]
+  },
+  "market": [
+   0.4393007214908079,
+   0.26878558818637205,
+   0.2919136903228201
+  ],
+  "market_sd": [
+   0.006809306073287767,
+   0.005780753292123123,
+   0.007369552083921631
+  ],
+  "injuries_home": [
+   {
+    "player": "M. Bidstrup",
+    "type": "Missing Fixture",
+    "reason": "Foot Injury"
+   },
+   {
+    "player": "L. Diarra",
+    "type": "Missing Fixture",
+    "reason": "Injury"
+   },
+   {
+    "player": "J. Duranville",
+    "type": "Missing Fixture",
+    "reason": "Inactive"
+   },
+   {
+    "player": "A. Gomes Rodriguez",
+    "type": "Missing Fixture",
+    "reason": "Muscle Injury"
+   },
+   {
+    "player": "C. Mata",
+    "type": "Missing Fixture",
+    "reason": "Muscle Injury"
+   },
+   {
+    "player": "T. Morton",
+    "type": "Missing Fixture",
+    "reason": "Groin Injury"
+   },
+   {
+    "player": "L. Openda",
+    "type": "Missing Fixture",
+    "reason": "Leg Injury"
+   },
+   {
+    "player": "M. Ouedraogo",
+    "type": "Missing Fixture",
+    "reason": "Knee Injury - ACL"
+   },
+   {
+    "player": "P. Sulc",
+    "type": "Missing Fixture",
+    "reason": "Knee Injury"
+   }
+  ],
+  "injuries_away": [
+   {
+    "player": "D. Cornelius",
+    "type": "Missing Fixture",
+    "reason": "Hip Injury"
+   },
+   {
+    "player": "Emerson",
+    "type": "Missing Fixture",
+    "reason": "Knee Injury"
+   },
+   {
+    "player": "P. Hojbjerg",
+    "type": "Missing Fixture",
+    "reason": "Back Injury"
+   }
+  ]
+ }
+]

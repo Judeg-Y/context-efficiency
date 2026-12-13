@@ -1,0 +1,886 @@
+[
+ {
+  "num": "周日009",
+  "league": "英超",
+  "home": "桑德兰",
+  "away": "诺丁汉",
+  "kickoff": "2026-12-13 22:00",
+  "official_odds": {
+   "H": 3.5,
+   "D": 2.9,
+   "A": 1.97
+  },
+  "market_prob": {
+   "H": 0.2482,
+   "D": 0.3034,
+   "A": 0.4484
+  },
+  "injuries_home": [
+   {
+    "player": "D. Ballard",
+    "type": "Missing Fixture",
+    "reason": "Muscle Injury"
+   },
+   {
+    "player": "E. Le Fee",
+    "type": "Missing Fixture",
+    "reason": "Muscle Injury"
+   },
+   {
+    "player": "T. Meunier",
+    "type": "Missing Fixture",
+    "reason": "Red Card"
+   },
+   {
+    "player": "R. Mundle",
+    "type": "Missing Fixture",
+    "reason": "Knee Injury"
+   },
+   {
+    "player": "G. Xhaka",
+    "type": "Missing Fixture",
+    "reason": "Calf Injury"
+   },
+   {
+    "player": "O. Alderete",
+    "type": "Questionable",
+    "reason": "Illness"
+   },
+   {
+    "player": "N. Sadiki",
+    "type": "Questionable",
+    "reason": "Calf Injury"
+   }
+  ],
+  "injuries_away": [
+   {
+    "player": "N. Dominguez",
+    "type": "Missing Fixture",
+    "reason": "Muscle Injury"
+   },
+   {
+    "player": "J. McAtee",
+    "type": "Missing Fixture",
+    "reason": "Muscle Injury"
+   },
+   {
+    "player": "N. Savona",
+    "type": "Missing Fixture",
+    "reason": "Knee Injury"
+   },
+   {
+    "player": "Igor Jesus",
+    "type": "Questionable",
+    "reason": "Illness"
+   }
+  ],
+  "logit_adj": {
+   "H": -0.05,
+   "D": -0.03,
+   "A": 0.08
+  },
+  "direction": "客胜",
+  "confidence": "中",
+  "basis": "桑德兰的双后腰是被整条清空而不是少一个人：Xhaka(小腿)、Le Fee 确定缺阵，Sadiki 周四欧联开场几分钟就伤退（小腿缠绷带离场，勒布里斯承认这个伤已带了两三场、周四撑不住了），媒体预测的中路组合只剩 Ahouka + 刚恢复合练、久未比赛的 Diarra，替补席没有同位置替补——中路失去唯一能护球出球的人。阵型对位上桑德兰 4-2-3-1 的两个边后卫（Mukiele 顶替红牌停赛至 12-20 的 Meunier、Reinildo）会被森林 3-4-2-1 的翼卫 Muñoz/Williams 压住，Gibbs-White 正好落在后腰身后的肋部，而桑德兰 14 轮只进 10 球（英超最少）、6 个主场只进 2 球、3 场胜利全是 1-0，本季因失误直接导致的丢球有 9 个（英超并列最多）。赛程与动机是森林的硬优势：森林 12-05 踢完布莱顿后休整 8 天，桑德兰周四飞米兰 0-3（队史欧战最大比分失利）后 3 天即战、且有 7 人连续首发，勒布里斯自己说“我们赛前就知道可选的人更少，几乎必须踢得完美”。格拉斯纳发布会表态是“光明球场很难打，他们有机会在积分上超过我们，但我们有机会把和降级区的差距拉开”，德拉普解禁复出回到恩多耶和吉布斯-怀特身前，穆里略进入三中卫，McAtee 的位置由 Schlager + Yates 顶。",
+  "risk": "森林的客场是硬伤：7 个客场 1 胜 3 平 3 负、本季客场零封为 0、已连续 9 个客场失球，近 5 个联赛客场 2 平 3 负。两队都是低进球队（10 球对 13 球，森林 14 轮有 7 场没进球），最可能的死法是 0-0 或 1-1，Sports Mole 给的预测比分就是 1-1——即森林赢不了但也输不掉，客胜被平局吃掉。",
+  "verify": "桑德兰后腰是不是 Ahouka + Diarra（Sadiki 能否进名单、Diarra 能不能踢满）；森林三中卫是否 Murillo-Cunha-Diomande、Delap 是否首发；桑德兰右后卫是否 Mukiele 顶 Meunier、Reinildo 是否如勒布里斯所说复出。",
+  "conflict": "api-football 把 Le Fee 记为肌肉伤，sunderlandecho/thefalse9 记为膝伤；api-football 未列 Reinildo（小伤，勒布里斯称本场可回）与 Sadiki 的伤情程度（当地媒体称小腿缠绷带、诊断待定，属重大存疑）。",
+  "sources": [
+   {
+    "title": "Preview: Sunderland host Nottingham Forest (英超官网赛前预览)",
+    "url": "https://www.premierleague.com/en/news/4790727/preview-sunderland-host-nottingham-forest"
+   },
+   {
+    "title": "Preview: Sunderland vs Nottingham Forest - prediction, team news, lineups (Sports Mole)",
+    "url": "https://www.sportsmole.co.uk/football/sunderland/relegation-battle/preview/sunderland-vs-nottm-forest-prediction-team-news-lineups_611037.html"
+   },
+   {
+    "title": "Two return, four doubts and eight ruled out: The Sunderland and Nottingham Forest team news (Sunderland Echo)",
+    "url": "https://www.sunderlandecho.com/sport/football/sunderland-afc/sunderland-team-news-nottingham-forest-team-news-9502127"
+   },
+   {
+    "title": "Sunderland News Today (12 December): Brobbey Return, Sadiki Doubt and Forest Team News (The False 9)",
+    "url": "https://thefalse9.com/2026/12/sunderland-news-today-12-december-2026.html"
+   },
+   {
+    "title": "格拉斯纳：伊戈尔-热苏斯发烧缺席训练，能否出战桑德兰待定（腾讯新闻/BBC）",
+    "url": "http://news.qq.com/rain/a/20261212A00KFS00"
+   },
+   {
+    "title": "[小炮APP]竞彩情报：桑德兰中场两大核缺阵（新浪彩票）",
+    "url": "http://sports.sina.com.cn/l/2026-12-13/doc-inkcycfn4730727.shtml"
+   },
+   {
+    "title": "英超前瞻：桑德兰主场迎战诺丁汉森林（懂球帝，编译自 Sports Mole）",
+    "url": "https://m.dongqiudi.com/xinwen/403109"
+   }
+  ]
+ },
+ {
+  "num": "周日010",
+  "league": "法甲",
+  "home": "洛里昂",
+  "away": "里尔",
+  "kickoff": "2026-12-13 22:00",
+  "official_odds": {
+   "H": 2.9,
+   "D": 2.9,
+   "A": 2.23
+  },
+  "market_prob": {
+   "H": 0.3148,
+   "D": 0.3031,
+   "A": 0.3821
+  },
+  "injuries_home": [
+   {
+    "player": "N. Adjei",
+    "type": "Missing Fixture",
+    "reason": "Foot Injury"
+   }
+  ],
+  "injuries_away": [
+   {
+    "player": "H. Igamane",
+    "type": "Missing Fixture",
+    "reason": "Knee Injury - ACL"
+   },
+   {
+    "player": "T. Nianzou",
+    "type": "Missing Fixture",
+    "reason": "Leg Injury"
+   },
+   {
+    "player": "T. Santos",
+    "type": "Missing Fixture",
+    "reason": "Knee Injury - ACL"
+   }
+  ],
+  "logit_adj": {
+   "H": 0.0,
+   "D": 0.0,
+   "A": 0.0
+  },
+  "direction": "平",
+  "confidence": "低",
+  "basis": "两队是同一类低比分球队：洛里昂 13 轮进 12 球（法甲并列最少）失 11 球，里尔 13 轮进 16 球失 11 球（法甲失球最少）；洛里昂主场 6 战 2 胜 2 平 2 负仅进 6 球、近两个主场 1 平 1 负只进 1 球，里尔客场 6 战 3 胜 1 平 2 负但近 3 个客场两场胜利都只赢 1 球、3 场共进 4 球，且联赛已 3 轮不胜（0-1 里昂、1-2 勒芒、1-1 欧塞尔），周三刚踢完欧冠客场 1-0 斯图加特，4 天后又要飞布列塔尼。阵型对位是洛里昂 3-4-2-1（Mvogo；Kuzmić-Talbi-Touré；Sylla-Cadiou-Avom-Kouassi；Makengo-Faye；Koné）对里尔 4-3-3（Özer；Ngoy-Alexsandro-Cossier-Verdonk；Mukau-Bentaleb-André；Mbappé-Ueda-Diaoune），里尔因 Nianzou、Santos 长期缺阵只能让中卫客串右路边卫（Ngoy/Cossier/Goffi），洛里昂的翼卫正好打这一侧的横向移动，而穆瓦图瓦球场还是人工草皮（FootMercato 标注 gazon synthétique）。但平局倾向已经被价格吸收：市场给的 0.303 高于两队实际平局率（洛里昂 4/13、里尔 4/13，主客场分别是 2/6 和 1/6），按场均进失球做的简单模型也落在 0.28-0.30，所以只给方向不给修正。",
+  "risk": "里尔最近一次客场打洛里昂是 2025-08-30 的 0-7（半场 0-0，下半场崩盘），近 3 次交手 2 胜 1 平且上半场全部零封洛里昂；一旦里尔先入球，洛里昂场均 0.92 球的火力追不动，最可能的死法是 0-1 或 1-2，平局被吃掉。",
+  "verify": "Haraldsson 是否首发（Le Petit Lillois 赛前 08:16 标题写 sans Haraldsson，但 20 Minutes、ogol、bongdaplus 都把他排进首发，而 Sahraoui 伤缺）；里尔右后卫是 Ngoy 还是 Goffi/Cossier 客串；洛里昂门将 Mvogo（FootMercato 列手部伤）与 Avom（膝伤）是否如 L'Équipe 预计那样照常首发。",
+  "conflict": "api-football 只列洛里昂 Adjei(脚)，FootMercato 却另列 Avom(膝)、Bingourou Kamara(膝)、Mvogo(手)、Makengo(病)、Le Bris(膝)、Mbamba(肌肉)，而 L'Équipe/20 Minutes 的预计首发里 Avom、Mvogo、Makengo、Le Bris 全部在列——伤停名单与预计首发互相矛盾；里尔方面 api-football 未列 Sahraoui(腿)。",
+  "sources": [
+   {
+    "title": "Lorient-Lille : Sur quelle chaîne TV et à quelle heure voir le match de la 14e journée ? (20 Minutes，含预计首发)",
+    "url": "https://www.20minutes.fr/sport/football/4269624-20261213-lorient-lille-chaine-tv-heure-voir-match-14e-journee"
+   },
+   {
+    "title": "Le retour du 4-3-3 mais sans Haraldsson ? Les compositions probables de FC Lorient – LOSC (Le Petit Lillois)",
+    "url": "https://lepetitlillois.com/2026/12/13/sans-haraldsson-compositions-probables-lorient-losc/"
+   },
+   {
+    "title": "Ligue 1 Preview: FC Lorient VS Lille OSC - prediction, team news, lineups (7M Sport，含主客场进失球)",
+    "url": "https://news.7msport.com/news/newsdata/20261213/277512.shtml"
+   },
+   {
+    "title": "Live Lorient - Lille la 14e journée de Ligue 1 (FootMercato，伤停与人工草皮球场信息)",
+    "url": "https://www.footmercato.net/live/8874692652221719009-lorient-vs-lille"
+   },
+   {
+    "title": "法甲彩经：洛里昂捍卫主场 雷恩激战摩纳哥（直播吧）",
+    "url": "https://news.zhibo8.com/zuqiu/2026-12-13/6b1c17210ff1enative.htm"
+   },
+   {
+    "title": "Lorient – Lille : Hamza Igamane, Tanguy Nianzou et Tiago Santos toujours absents (losclive)",
+    "url": "https://www.losclive.com/actualite.php?p=1"
+   }
+  ]
+ },
+ {
+  "num": "周日011",
+  "league": "德甲",
+  "home": "美因茨",
+  "away": "弗赖堡",
+  "kickoff": "2026-12-13 22:30",
+  "official_odds": {
+   "H": 2.34,
+   "D": 3.29,
+   "A": 2.45
+  },
+  "market_prob": {
+   "H": 0.3791,
+   "D": 0.2806,
+   "A": 0.3403
+  },
+  "injuries_home": [
+   {
+    "player": "K. Potulski",
+    "type": "Missing Fixture",
+    "reason": "Hamstring Injury"
+   },
+   {
+    "player": "Silas",
+    "type": "Missing Fixture",
+    "reason": "Broken Shinbone"
+   },
+   {
+    "player": "D. Kohr",
+    "type": "Questionable",
+    "reason": "Foot Injury"
+   }
+  ],
+  "injuries_away": [
+   {
+    "player": "D. Scherhant",
+    "type": "Missing Fixture",
+    "reason": "Toe Injury"
+   }
+  ],
+  "logit_adj": {
+   "H": 0.0,
+   "D": 0.0,
+   "A": 0.0
+  },
+  "direction": "不确定",
+  "confidence": "低",
+  "basis": "弗赖堡确实刚踢完欧战：12-10 欧协联主场 2-1 逆转帕纳辛奈科斯（上半场被全面压制、中场休息连换两人），本季已踢 22 场正式比赛，周日 15:30 客战美因茨只有两天半，12-18 还要飞立陶宛打欧协联末轮且直接晋级 16 强的主动权在握；但他们周中已经预轮休了主力——Treu(右后卫)、Engelhardt(后腰)被轮换，周日预计回到首发（Backhaus；Treu-Ginter-Lienhart-Makengo；Eggestein-Engelhardt；Beste-Suzuki-Grifo；Matanović）。美因茨这边费舍尔发布会明确表态“我们不能缩在后面，在这联赛想拿分就必须主动、投入、冒险”，球队一半进球（12 球）来自 75 分钟后、替补已进 9 球；Potulski 重伤长期缺阵且俱乐部决定不引援，三中卫预计由 da Costa-Gruber-Posch 组成，年轻的 Gruber 要去对位 Matanović 这个能停球做支点的中锋。问题在于基本面与市场定价方向相反：美因茨联赛主场 6 战 1 胜 1 平 4 负（近 10 个主场 2 胜 1 平 7 负），弗赖堡客场 5 战 3 胜 1 平 1 负、24:13 净胜球、联赛近 10 次对美因茨 4 胜 6 平不败（今年 4 月在 MEWA 就是 0-1）——市场显然已经把弗赖堡的欧战疲劳打进了价格（排名第 4 的球队客场只被给到 0.340），我没找到未定价的增量信息，因此不给修正、方向存疑。",
+  "risk": "费舍尔的“主动+冒险”碰上美因茨场均失 2.3 球的防线，而弗赖堡已连续 15 轮联赛进球，最可能的死法是被定位球先下一城（双方各 6 个头球进球，仅次于勒沃库森）；反过来美因茨后段进球的习惯也让他们在 75 分钟后随时可能偷走比赛——押主胜等于押一个低比分主队，而历史交锋是 4 胜 6 平。",
+  "verify": "弗赖堡是否真的把 Treu、Engelhardt 放回首发（还是继续用 Kübler 与山本）；美因茨三中卫是否 da Costa-Gruber-Posch、Kohr 是否进名单；Scherhant(脚趾)缺阵后右路是 Beste 还是 Grifo 拉边。",
+  "conflict": "api-football 未列弗赖堡 Muslija(膝)；api-football 把 Silas 记为胫骨骨折，bundesliga.com 记为“比赛状态不足”；api-football 列 Kohr(脚)、Potulski(腿筋)缺阵，但费舍尔周五称“所有人都健康，Kohr 重新是名单候选”，Sportschau 也报 Kohr 伤愈有望复出。",
+  "sources": [
+   {
+    "title": "Aktiv werden, investieren und riskieren（美因茨官网赛前发布会实录）",
+    "url": "https://www.mainz05.de/news/vorbericht-freiburg-aktiv-werden-investieren-und-riskieren-hinrunde-2627"
+   },
+   {
+    "title": "A question of energy（弗赖堡官网赛前预览，含体能与定位球）",
+    "url": "https://www.scfreiburg.com/en/latest/first-team/match-previews/2026-27/a-question-of-energy/"
+   },
+   {
+    "title": "Nach Durststrecke wieder im Aufwind（弗赖堡官网对手分析，含伤停与末段进球数据）",
+    "url": "https://www.scfreiburg.com/aktuell/nachrichten/profis/news/2026/27/nach-durststrecke-wieder-im-aufwind/"
+   },
+   {
+    "title": "Bundesliga Matchday 13 teams（德甲官网预计首发与缺阵名单）",
+    "url": "https://www.bundesliga.com/en/bundesliga/news/team-news-line-ups-2026-27-bayern-dortmund-fantasy-20707"
+   },
+   {
+    "title": "周日011 德甲第13轮美因茨主场迎战弗赖堡（懂球帝数据，含主客场战绩与交锋）",
+    "url": "https://m.dongqiudi.com/xinwen/402414"
+   },
+   {
+    "title": "弗赖堡2比1逆转帕纳辛奈科斯，末轮握出线主动（懂球帝，含轮换细节）",
+    "url": "https://m.dongqiudi.com/xinwen/394628"
+   }
+  ]
+ },
+ {
+  "num": "周日015",
+  "league": "英超",
+  "home": "考文垂",
+  "away": "维拉",
+  "kickoff": "2026-12-14 00:30",
+  "official_odds": {
+   "H": 3.8,
+   "D": 3.65,
+   "A": 1.66
+  },
+  "market_prob": {
+   "H": 0.2322,
+   "D": 0.2564,
+   "A": 0.5114
+  },
+  "injuries_home": [
+   {
+    "player": "T. Awoniyi",
+    "type": "Missing Fixture",
+    "reason": "Ankle Injury"
+   },
+   {
+    "player": "J. Eccles",
+    "type": "Missing Fixture",
+    "reason": "Ankle Injury"
+   },
+   {
+    "player": "H. Wright",
+    "type": "Missing Fixture",
+    "reason": "Muscle Injury"
+   }
+  ],
+  "injuries_away": [
+   {
+    "player": "A. Onana",
+    "type": "Missing Fixture",
+    "reason": "Knee Injury - ACL"
+   }
+  ],
+  "logit_adj": {
+   "H": 0.0,
+   "D": 0.0,
+   "A": 0.0
+  },
+  "direction": "客胜",
+  "confidence": "中",
+  "basis": "维拉阵容齐整（埃梅里确认只有 Onana 一人缺阵，Ruggeri 伤愈但“会逐步给他时间”），火力靠 Jackson(6 球)+Alysson(4 球)+Madjo(近两场替补登场都进球)，而考文垂近 6 轮只有 1 场零封、共丢 12 球、14 轮丢 27 球，理论上防不住；但用户押的 +1 主负要求维拉净胜 2 球以上，市场并不支持——澳门亚盘只给维拉让半球（赢 1 球即全赢），比分赔率最低的三个是 1-2(6.50)、1-1(7.00)、0-1(9.00)，竞彩 +1 让负的历史基准（285 场）只有 25.6%。考文垂的主场是最硬的反证：7 个主场 4 胜 0 平 3 负、15 分里有 12 分来自主场、近 3 个主场全胜、主场 7 场进 12 球，且是全英超唯一还没平过球的球队（14 战 5 胜 0 平 9 负）；维拉则是全英超平局最多的球队（14 战 4 胜 7 平 3 负，客场 6 战 2 胜 3 平 1 负），10 场不败但只赢了 4 场。唯一支持净胜 2 球的证据是 9 月 16 日英联杯同一场地考文垂 1-3 维拉，但那场是杯赛阵容；埃梅里自己也说“我知道这是德比，在他们的球场很难赢”。",
+  "risk": "维拉后防同样不干净（14 轮丢 23 球、近 5 场正赛连续失球场均 1.6 球、27% 的失球出现在 75-90 分钟），考文垂近 5 场有 4 场总进球超过 2.5 球、鲁多尼 4 球 3 助且近 3 个主场都有直接参与进球——最可能的死法是维拉只赢 1 球（+1 打出让平）或被 1-1/2-2 逼平，净胜 2 球打不出来。",
+  "verify": "维拉双后腰是 Kamara + Goretzka 还是 João Gomes、是否沿用对巴黎的首发（埃梅里称“今天有 24 名球员，选首发很难”）；维拉右后卫是 Cash 还是其他人、左路是 Maatsen 还是 Ruggeri；考文垂左后卫是 Mfuni 还是 Dasilva（两套预测首发不一致）、中锋是否仍是 Thomas-Asante。",
+  "conflict": "api-football 只列考文垂 Awoniyi(踝)、Eccles(踝)、Wright(肌肉)，但当地媒体另列 Woolfenden(膝)、Amenda(小腿)恢复中、Yirenkyi(踝)可能进名单，Ruggeri 已伤愈却不在 api-football 名单；维拉预计首发两套不一致（Sports Mole 排 João Gomes，football365 排 Goretzka）。",
+  "sources": [
+   {
+    "title": "Coventry vs Aston Villa prediction: Points to be shared in the West Midlands derby (Football365，含预计首发与数据)",
+    "url": "https://www.football365.com/match-preview/coventry-vs-aston-villa-prediction-points-to-be-shared-in-the-west-midlands-derby"
+   },
+   {
+    "title": "埃梅里确认鲁杰里伤愈复出 维拉客战考文垂（懂球帝，编译自 Coventry Telegraph）",
+    "url": "https://m.dongqiudi.com/xinwen/408505"
+   },
+   {
+    "title": "[小炮APP]竞彩情报：维拉近5场正赛连续失球（新浪彩票）",
+    "url": "http://sports.sina.com.cn/l/2026-12-13/doc-inkcycfi2318601.shtml"
+   },
+   {
+    "title": "周日015 英超 考文垂vs阿斯顿维拉：赔率、同赔、交锋、近况数据分析（懂球帝数据，含亚盘/比分赔率/+1基准）",
+    "url": "https://m.dongqiudi.com/jingcai/54483723"
+   },
+   {
+    "title": "Coventry City vs Aston Villa Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats (footby.one)",
+    "url": "https://footby.one/en/news/post/2026-12-12-coventry-city-vs-aston-villa-preview-prediction-probable-lineups-tactics-team-news--key-stats"
+   },
+   {
+    "title": "考文垂主场迎战维拉，阿沃尼伊等多人伤缺（懂球帝，编译自 Sports Mole）",
+    "url": "https://m.dongqiudi.com/xinwen/408519"
+   }
+  ]
+ },
+ {
+  "num": "周日016",
+  "league": "德甲",
+  "home": "霍芬海姆",
+  "away": "拜仁",
+  "kickoff": "2026-12-14 00:30",
+  "official_odds": {
+   "H": 3.51,
+   "D": 4.15,
+   "A": 1.63
+  },
+  "market_prob": {
+   "H": 0.2786,
+   "D": 0.2229,
+   "A": 0.4985
+  },
+  "injuries_home": [
+   {
+    "player": "Bernardo",
+    "type": "Missing Fixture",
+    "reason": "Muscle Injury"
+   },
+   {
+    "player": "N. De Cat",
+    "type": "Missing Fixture",
+    "reason": "Knee Injury"
+   },
+   {
+    "player": "V. Gendrey",
+    "type": "Missing Fixture",
+    "reason": "Ankle Injury"
+   },
+   {
+    "player": "A. Hajdari",
+    "type": "Missing Fixture",
+    "reason": "Foot Injury"
+   },
+   {
+    "player": "O. Kabak",
+    "type": "Missing Fixture",
+    "reason": "Red Card"
+   },
+   {
+    "player": "A. Kramaric",
+    "type": "Missing Fixture",
+    "reason": "Injury"
+   }
+  ],
+  "injuries_away": [
+   {
+    "player": "H. Kane",
+    "type": "Missing Fixture",
+    "reason": "Ankle Injury"
+   },
+   {
+    "player": "J. Kimmich",
+    "type": "Missing Fixture",
+    "reason": "Red Card"
+   },
+   {
+    "player": "K. Laimer",
+    "type": "Missing Fixture",
+    "reason": "Ankle Injury"
+   },
+   {
+    "player": "J. Musiala",
+    "type": "Missing Fixture",
+    "reason": "Muscle Injury"
+   },
+   {
+    "player": "M. Neuer",
+    "type": "Missing Fixture",
+    "reason": "Foot Injury"
+   },
+   {
+    "player": "M. Olise",
+    "type": "Missing Fixture",
+    "reason": "Foot Injury"
+   },
+   {
+    "player": "I. Saibari",
+    "type": "Missing Fixture",
+    "reason": "Ankle Injury"
+   },
+   {
+    "player": "J. Urbig",
+    "type": "Missing Fixture",
+    "reason": "Head Injury"
+   }
+  ],
+  "logit_adj": {
+   "H": 0.06,
+   "D": -0.01,
+   "A": -0.05
+  },
+  "direction": "不确定",
+  "confidence": "低",
+  "basis": "拜仁中轴三处同时被掏空：门将=38岁乌尔赖希（Sky/kicker/Bild 12-13 日确认乌尔比希脑震荡不冒险出场，乌尔赖希本季仅4次出场、欧冠对布拉格斯拉维亚5次射正0扑救）、拖后后腰=帕夫洛维奇+比绍夫（基米希三场停赛，两人都是组织/推进型，无扫荡拦截型后腰）、中锋=19岁地区联赛出身的科乔-埃沃拉（凯恩缺阵），霍芬海姆 3-4-3 的中场三人（阿夫杜拉胡/普拉斯/维默尔）对拜仁双后腰是 3 打 2，孔帕尼自己在发布会上点名对手“跑动多、纵深跑动多、早传中、禁区人多、不要看积分榜”。反向的结构弱点同样真实：霍芬海姆因卡巴克停赛+贝尔纳多/哈伊达里/让德雷伤缺，被迫把两名边后卫库法尔、罗茨推成三中卫，两侧翼卫是攻击型中场达吉姆和维默尔，防线是拼凑的；但拜仁没有禁区支点，这个错位打不出来。给小幅正向修正的理由是定价时点：门将决定 12-13 日才落地，而 10 家机构主胜从 3.30（Wplay）到 3.97（Fortuna）、客胜 1.80-1.95 分歧极大，说明“拜仁B队 vs 霍芬海姆拼凑后防”各家砍的幅度完全不同（Forebet 模型仍给拜仁 56%、竞彩官方去水后 53.8%），平均价里门将这一刀砍得不够。",
+  "risk": "霍芬海姆锋线（阿斯拉尼、赫洛热克、孔泰）周四刚在比利时踢完欧联杯客场 4-1 安德莱赫特（阿斯拉尼帽子戏法），只有 3 天恢复且有旅途消耗，拜仁则是周中主场、5 天恢复；一旦拜仁靠边路（迪亚斯、卡尔、布朗、回归的格纳布里）打穿霍芬海姆由边后卫客串的三中卫，主胜会直接死。",
+  "verify": "拜仁门将是否确为乌尔赖希；拜仁双后腰是否帕夫洛维奇+比绍夫（确认无拦截型后腰）；霍芬海姆后场是否库法尔/町田/罗茨三中卫 + 达吉姆/维默尔两翼卫（卡巴克停赛后的变阵）。",
+  "conflict": "api-football 把克拉马里奇记为伤缺，bundesliga.com 记为“出战成疑（knock）”，dailysports/tufutbolero 直接列为缺阵（他生涯对拜仁德甲进 9 球，是主队最针对性的破门点）；api-football 把让德雷记为踝伤，bundesliga.com 记为骨折（broken leg）；api-football 未列乌尔比希的脑震荡是 12-04 德国杯对赫塔 6-1 时留下的、也未反映“原定比赛日才决定、提前确认”这一时点。拜仁 8 人名单（凯恩、基米希、莱默尔、穆西亚拉、诺伊尔、萨伊巴里确定缺阵，奥利塞、乌尔比希由存疑转为确定缺阵）经 bundesliga.com、孔帕尼发布会、tufutbolero“八人缺阵”三方交叉，核实为真。",
+  "sources": [
+   {
+    "title": "Bundesliga Matchday 13 teams（含霍芬海姆/拜仁预计首发与伤停）",
+    "url": "https://www.bundesliga.com/en/bundesliga/news/team-news-line-ups-2026-27-bayern-dortmund-fantasy-20707"
+   },
+   {
+    "title": "FC Bayern: Jonas Urbig fehlt gegen Hoffenheim! Sven Ulreich steht im Tor（Sky Sport）",
+    "url": "https://sport.sky.de/fussball/artikel/fc-bayern-jonas-urbig-fehlt-gegen-hoffenheim-sven-ulreich-steht-im-tor/13623023/34130"
+   },
+   {
+    "title": "拜仁客战霍芬海姆前，孔帕尼警告勿看积分榜，奥利塞恐缺阵（懂球帝，编译自 FCBinside 发布会）",
+    "url": "https://m.dongqiudi.com/xinwen/413020"
+   },
+   {
+    "title": "Bayern Munich suffer shock UEFA Champions League defeat to Slavia Prague（Bundesliga 官网战报，3-5）",
+    "url": "https://www.bundesliga.com/en/bundesliga/news/bayern-munich-sk-slavia-prague-match-report-highlights-matchday-6-40339"
+   },
+   {
+    "title": "Noah Codjo-Evora: Who is the Bayern Munich striker replacing Harry Kane?（Bundesliga 官网）",
+    "url": "https://www.bundesliga.com/en/bundesliga/news/noah-codjo-evora-bayern-munich-striker-harry-kane-replacement-40179"
+   },
+   {
+    "title": "Hoffenheim-Bayern am Sonntag: Bayern reist mit acht Ausfällen an（tufutbolero）",
+    "url": "https://www.tufutbolero.com/de/nachrichten/hoffenheim-bayern-am-sonntag-bayern-reist-mit-acht-ausfallen-09782a"
+   },
+   {
+    "title": "Anderlecht vs Hoffenheim (1-4) Dec 10, 2026 Match Stats（含霍芬海姆首发阵型 4-1-3-2）",
+    "url": "https://www.footballcritic.com/uefa-europa-league-rsc-anderlecht-tsg-1899-hoffenheim/match-stats/4505532"
+   },
+   {
+    "title": "Hoffenheim vs Bayern Munich prediction and betting tips 13 December 2026（dailysports，克拉马里奇对拜仁9球）",
+    "url": "https://dailysports.net/predictions/can-injury-hit-bayern-bounce-back-after-their-european-humiliation-hoffenheim-vs-bayern-munich-prediction-13122026/"
+   },
+   {
+    "title": "霍芬海姆对阵拜仁慕尼黑：客胜偏热，谨防追高（腾讯新闻/竞彩官方数据，客胜支持率偏差 +12%）",
+    "url": "http://news.qq.com/rain/a/20261213A09OML00"
+   },
+   {
+    "title": "Quotenvergleich Hoffenheim - FC Bayern 13.12.2026（wettformat 多家机构赔率对比）",
+    "url": "https://wettformat.com/at/quotenvergleich/tsg-1899-hoffenheim-fc-bayern-muenchen-2026-12-13-277749"
+   },
+   {
+    "title": "Hoffenheim – Bayern Munich, 13.12.2026: prediction and match stats（AlexBetting，主胜赔率 3.80 下行、客胜 1.82 上行）",
+    "url": "https://en.alexbetting.com/match/1179-72/20261213/"
+   }
+  ]
+ },
+ {
+  "num": "周日018",
+  "league": "英超",
+  "home": "水晶宫",
+  "away": "曼联",
+  "kickoff": "2026-12-14 03:00",
+  "official_odds": {
+   "H": 2.89,
+   "D": 3.5,
+   "A": 1.97
+  },
+  "market_prob": {
+   "H": 0.3016,
+   "D": 0.2476,
+   "A": 0.4508
+  },
+  "injuries_home": [
+   {
+    "player": "B. Chilwell",
+    "type": "Missing Fixture",
+    "reason": "Illness"
+   },
+   {
+    "player": "C. Riad",
+    "type": "Missing Fixture",
+    "reason": "Knee Injury - ACL"
+   },
+   {
+    "player": "J. Larsen",
+    "type": "Questionable",
+    "reason": "Ankle Injury"
+   },
+   {
+    "player": "T. Mitchell",
+    "type": "Questionable",
+    "reason": "Knee Injury"
+   },
+   {
+    "player": "I. Sarr",
+    "type": "Questionable",
+    "reason": "Groin Injury"
+   }
+  ],
+  "injuries_away": [
+   {
+    "player": "C. Baleba",
+    "type": "Missing Fixture",
+    "reason": "Thigh Injury"
+   },
+   {
+    "player": "K. Mainoo",
+    "type": "Missing Fixture",
+    "reason": "Illness"
+   },
+   {
+    "player": "L. Martinez",
+    "type": "Missing Fixture",
+    "reason": "Injury"
+   },
+   {
+    "player": "M. Rashford",
+    "type": "Missing Fixture",
+    "reason": "Hip Injury"
+   },
+   {
+    "player": "B. Sesko",
+    "type": "Missing Fixture",
+    "reason": "Leg Injury"
+   },
+   {
+    "player": "M. Ugarte",
+    "type": "Missing Fixture",
+    "reason": "Knee Injury - ACL"
+   },
+   {
+    "player": "L. Yoro",
+    "type": "Missing Fixture",
+    "reason": "Hamstring Injury"
+   }
+  ],
+  "logit_adj": {
+   "H": 0.0,
+   "D": 0.0,
+   "A": 0.0
+  },
+  "direction": "不确定",
+  "confidence": "低",
+  "basis": "水晶宫周中欧联客场 2-2 雅盖隆尼亚时轮换 8 人，镰田大地、马特塔、沃顿全部坐替补、坎沃未出场，曼联官网自己写“让主力得到休息”；曼联周中欧冠主场 1-1 莱比锡是全主力且被对手射了 28 脚——体能差方向对水晶宫有利，但这一点 10 家机构离散仅 0.006，说明已被完全吸收。阵型对位上媒体预测水晶宫 3-4-2-1（亨德森；理查兹、迪萨西、坎沃；明格萨、沃顿、镰田、奇尔韦尔；奥索里奥、皮诺；马特塔），弗兰克还暗示在波兰改打 3-5-2 效果不错、可能再用；曼联 4-2-3-1（拉门斯；达洛特、德利赫特、马奎尔、卢克·肖；蒂勒曼斯、桑托斯；姆贝乌莫、B费、芒特；库尼亚）。位置含义在两队身上都成立：曼联中卫是德里赫特+马奎尔这对双右脚、转身慢的组合（利马确定缺阵、约罗伤缺），而中锋库尼亚是游走型不是支点，反过来水晶宫的马特塔正是禁区支点；曼联后腰因乌加特、巴莱巴伤缺、梅努因病待查只剩蒂勒曼斯+桑托斯，没有扫荡型后腰保护这对中卫。但水晶宫近 6 个主场只拿 3 分（0 胜）、曼联是英超唯一客场未胜的球队，两队又分别是失球最多（35）和第二多（30），全是公开信息，没有可用的未定价信息，故全 0。",
+  "risk": "水晶宫左翼卫奇尔韦尔因病成疑，若他不上，左翼卫只能由右脚边后卫哈利利客串，正对曼联右路达洛特+姆贝乌莫；叠加水晶宫已丢 35 球为英超最多，一旦被打成开放局（两队防守都是英超最差两档），主胜很难成立。",
+  "verify": "水晶宫左翼卫是奇尔韦尔还是哈利利客串；曼联后腰搭档是蒂勒曼斯+桑托斯还是梅努（梅努因病需赛前检查）；曼联右中卫是德里赫特还是马兹拉维（曼晚预测德里赫特+马奎尔，betfootball 预测马兹拉维）。",
+  "conflict": "api-football 把水晶宫的奇尔韦尔、拉森、米切尔、萨尔四人都记为缺阵，但曼联官网与水晶宫官网的措辞是“may still be missing / 出战成疑”，只有里亚德（十字韧带）是确定缺阵；api-football 把拉什福德记为髋伤缺阵，波切蒂诺 12-13 日发布会明确说“could feature / we need to assess him”，他自 10-13 起休战 11 场、已回到一线队合练，本场大概率替补但存在出场可能。曼联 7 人名单（巴莱巴、迈努、利桑德罗、塞斯科、乌加特、约罗、拉什福德）主体核实为真，差异在拉什福德与迈努应记为“成疑”而非“缺阵”。",
+  "sources": [
+   {
+    "title": "Team news for United's Palace clash（曼联官网，含水晶宫轮换与弗兰克 3-5-2 表态）",
+    "url": "https://www.manutd.com/en/news/team-news-crystal-palace-v-man-united-13-dec-2027"
+   },
+   {
+    "title": "The Opposite View: Pochettino prepares for Palace（水晶宫官网，波切蒂诺发布会原话与拉什福德/利马伤情）",
+    "url": "https://www.cpfc.co.uk/news/match-previews/the-opposite-view-palace-manchester-united-pochettino-frank/"
+   },
+   {
+    "title": "Palace have taken three points from six home games, and United are the only side yet to win away（SportsAdda，12-13 日）",
+    "url": "https://www.sportsadda.asia/football/news-football/palace-have-taken-three-points-from-six-home-games-and-united-are-the-only-side-yet-to-win-away/"
+   },
+   {
+    "title": "Mauricio Pochettino Explains Marcus Rashford Situation After Missing Last 11 Matches（SI）",
+    "url": "https://www.si.com/soccer/mauricio-pochettino-explains-marcus-rashford-situation-missing-last-11-matches"
+   },
+   {
+    "title": "水晶宫主场迎战曼联，两队伤兵满营（懂球帝，编译自 VietnamNet，含两队预计首发与失球数据）",
+    "url": "https://m.dongqiudi.com/xinwen/411608"
+   },
+   {
+    "title": "水晶宫主场迎战曼联，拉什福德伤愈有望复出（懂球帝，含曼联缺阵 5 人+梅努待查明细）",
+    "url": "https://m.dongqiudi.com/xinwen/412165"
+   },
+   {
+    "title": "曼晚：战水晶宫达洛特或重回首发，马奎尔德里赫特搭档中卫（腾讯新闻/虎扑）",
+    "url": "https://news.qq.com/rain/a/20261213A09T7800"
+   },
+   {
+    "title": "Team news: Frank makes eight changes as Palace return to European action（水晶宫官网，欧联轮换明细）",
+    "url": "https://www.cpfc.co.uk/news/first-team/team-news-frank-makes-changes-as-palace-return-to-european-action-jagiellonia/"
+   },
+   {
+    "title": "英超最新积分榜：阿森纳积31分领跑（懂球帝，曼联19名11分、水晶宫20名8分）",
+    "url": "https://m.dongqiudi.com/xinwen/408493"
+   }
+  ]
+ },
+ {
+  "num": "周日019",
+  "league": "意甲",
+  "home": "那不勒斯",
+  "away": "AC米兰",
+  "kickoff": "2026-12-14 03:45",
+  "official_odds": {
+   "H": 2.15,
+   "D": 3.15,
+   "A": 2.8
+  },
+  "market_prob": {
+   "H": 0.4163,
+   "D": 0.2773,
+   "A": 0.3064
+  },
+  "injuries_home": [
+   {
+    "player": "A. Buongiorno",
+    "type": "Missing Fixture",
+    "reason": "Knee Injury"
+   },
+   {
+    "player": "David Neres",
+    "type": "Missing Fixture",
+    "reason": "Muscle Injury"
+   },
+   {
+    "player": "A. Meret",
+    "type": "Missing Fixture",
+    "reason": "Back Injury"
+   },
+   {
+    "player": "A. Vergara",
+    "type": "Missing Fixture",
+    "reason": "Injury"
+   }
+  ],
+  "injuries_away": [
+   {
+    "player": "S. Chukwueze",
+    "type": "Missing Fixture",
+    "reason": "Hip Injury"
+   },
+   {
+    "player": "P. Estupinan",
+    "type": "Missing Fixture",
+    "reason": "Knee Injury"
+   },
+   {
+    "player": "M. Gabbia",
+    "type": "Missing Fixture",
+    "reason": "Thigh Injury"
+   },
+   {
+    "player": "R. Loftus-Cheek",
+    "type": "Missing Fixture",
+    "reason": "Thigh Injury"
+   },
+   {
+    "player": "A. Rabiot",
+    "type": "Missing Fixture",
+    "reason": "Thigh Injury"
+   },
+   {
+    "player": "A. Saelemaekers",
+    "type": "Missing Fixture",
+    "reason": "Ankle Injury"
+   },
+   {
+    "player": "P. Terracciano",
+    "type": "Questionable",
+    "reason": "Shoulder Injury"
+   }
+  ],
+  "logit_adj": {
+   "H": 0.05,
+   "D": 0.0,
+   "A": -0.05
+  },
+  "direction": "主胜",
+  "confidence": "低",
+  "basis": "那不勒斯预计 4-3-3（米林科维奇-萨维奇；迪洛伦佐、拉赫马尼、巴迪亚西勒、奥利韦拉；德布劳内、吉尔莫、麦克托米奈；波利塔诺、霍伊伦、朗），洛博特卡与阿利松虽伤愈但《罗马体育报》明确只进替补席，单后腰仍是吉尔莫——技术型、非对抗型后腰，要面对莫德里奇+穆萨+贾沙里。米兰确认打阿莫林本季固定的 3-4-3/3-4-2-1，但两翼卫全是非专职：埃斯图皮南在最后一次训练中膝伤、左路只剩 20 岁的巴特萨吉或中场的迪亚瓦拉，右路是边锋哈钦森/莫雷拉，而拉比奥（比目鱼肌撕裂、2026 年报销）对米兰左路的保护一并消失——areaNapoli 给的硬数据是米兰有拉比奥时意甲胜率 63%、场均 2.1 分，无拉比奥时掉到 33%、场均 1.4 分，正好撞上那不勒斯右路波利塔诺+迪洛伦佐。基本面另一面是米兰 5 连胜、33 分第 4、30 球 14 失球、本季意甲领先时间最长（671 分钟）；那不勒斯第 9 仅 19 分、近 5 轮 1 胜 1 平 3 负、霍伊伦 31 脚射门只进 3 球（转化率 9.7%），但近 4 次交锋那不勒斯赢 3 次、含马拉多纳球场两连胜。修正只给在“翼卫拼凑 + 拉比奥缺阵”这一条上，且是往主胜方向，不是往用户押的客胜方向。",
+  "risk": "米兰即使翼卫是拼凑的，前场普利西奇+拉莫斯+贾沙里/哈钦森的个人能力仍在，且米兰是本季意甲领先时间最长的球队，一旦先破门，阿莫林的低位 3-4-2-1 会把比赛拖进主胜最难受的节奏；那不勒斯刚在欧冠赢下布鲁日、士气回升，主胜也可能被 1-1 吃掉。",
+  "verify": "米兰左翼卫是巴特萨吉还是迪亚瓦拉；米兰三中卫是否吉拉首发（他刚从膝伤恢复、已进大名单）；那不勒斯单后腰是吉尔莫还是洛博特卡（洛博特卡已进替补席）。",
+  "conflict": "无实质冲突：api-football 的米兰 7 人（丘库埃泽、埃斯图皮南、加比亚、洛夫图斯-奇克、拉比奥、萨勒马克尔斯、特拉恰诺）与那不勒斯 4 人（布翁焦尔诺、内雷斯、梅雷特、贝尔加拉）全部被 areaNapoli/Sky Sport/《罗马体育报》逐条对应确认；唯一补充是 api-football 未列的吉拉（膝伤已痊愈、可首发）与那不勒斯替补席上的洛博特卡、阿利松、恩贡戈。",
+  "sources": [
+   {
+    "title": "Napoli-Milan: probabili formazioni. De Bruyne titolare, ballottaggio a sinistra（areaNapoli，含两队预计首发、伤停与拉比奥胜率数据）",
+    "url": "https://www.areanapoli.it/campionato/napoli-milan-probabili-formazioni_643832.html"
+   },
+   {
+    "title": "Így kezdhet a Milan a Napoli ellen（acmilan.hu，米兰 3-4-3 预计首发与吉拉复出）",
+    "url": "https://www.acmilan.hu/2026/12/13/igy-kezdhet-a-milan-a-napoli-ellen-2/"
+   },
+   {
+    "title": "Milan Top News: torna Gila, la verità su De Winter e la formazione contro il Napoli（Pianeta Milan）",
+    "url": "https://www.pianetamilan.it/news-milan/ultime-notizie/milan-top-news-come-stanno-estupinan-e-gila-la-verita-su-de-winter-le-scelte-di-formazione-contro-il-napoli/"
+   },
+   {
+    "title": "Napoli Milan, le probabili formazioni della partita di Serie A（Sky Sport，那不勒斯 4-3-3）",
+    "url": "https://sport.sky.it/calcio/serie-a/2026/12/12/napoli-milan-probabili-formazioni-15-giornata"
+   },
+   {
+    "title": "那不勒斯迎战米兰前，阿利松与洛博特卡伤愈进名单（懂球帝，编译自《罗马体育报》）",
+    "url": "https://m.dongqiudi.com/xinwen/413204"
+   },
+   {
+    "title": "Rabiot, c'è lesione: Amorim ritroverà il francese nel 2027（DAZN，比目鱼肌撕裂）",
+    "url": "https://www.dazn.com/it-IT/news/calcio/rabiot-c%C3%A8-lesione-amorim-ritrover%C3%A0-il-francese-nel-2027/1ec32aaxwd25q1axcnwjt6seah"
+   },
+   {
+    "title": "Serie A preview: Napoli vs. AC Milan - Team news, opposition insight, stats and prediction（sempremilan）",
+    "url": "https://sempremilan.com/serie-a-preview-napoli-ac-milan-2026-27"
+   },
+   {
+    "title": "米兰客战那不勒斯，阿莫林迎回普利西奇莫德里奇吉拉（懂球帝，编译自《米兰体育报》，含三中卫新方案）",
+    "url": "https://m.dongqiudi.com/xinwen/413112"
+   }
+  ]
+ },
+ {
+  "num": "周日020",
+  "league": "法甲",
+  "home": "里昂",
+  "away": "马赛",
+  "kickoff": "2026-12-14 03:45",
+  "official_odds": {
+   "H": 1.92,
+   "D": 3.3,
+   "A": 3.18
+  },
+  "market_prob": {
+   "H": 0.4393,
+   "D": 0.2688,
+   "A": 0.2919
+  },
+  "injuries_home": [
+   {
+    "player": "M. Bidstrup",
+    "type": "Missing Fixture",
+    "reason": "Foot Injury"
+   },
+   {
+    "player": "L. Diarra",
+    "type": "Missing Fixture",
+    "reason": "Injury"
+   },
+   {
+    "player": "J. Duranville",
+    "type": "Missing Fixture",
+    "reason": "Inactive"
+   },
+   {
+    "player": "A. Gomes Rodriguez",
+    "type": "Missing Fixture",
+    "reason": "Muscle Injury"
+   },
+   {
+    "player": "C. Mata",
+    "type": "Missing Fixture",
+    "reason": "Muscle Injury"
+   },
+   {
+    "player": "T. Morton",
+    "type": "Missing Fixture",
+    "reason": "Groin Injury"
+   },
+   {
+    "player": "L. Openda",
+    "type": "Missing Fixture",
+    "reason": "Leg Injury"
+   },
+   {
+    "player": "M. Ouedraogo",
+    "type": "Missing Fixture",
+    "reason": "Knee Injury - ACL"
+   },
+   {
+    "player": "P. Sulc",
+    "type": "Missing Fixture",
+    "reason": "Knee Injury"
+   }
+  ],
+  "injuries_away": [
+   {
+    "player": "D. Cornelius",
+    "type": "Missing Fixture",
+    "reason": "Hip Injury"
+   },
+   {
+    "player": "Emerson",
+    "type": "Missing Fixture",
+    "reason": "Knee Injury"
+   },
+   {
+    "player": "P. Hojbjerg",
+    "type": "Missing Fixture",
+    "reason": "Back Injury"
+   }
+  ],
+  "logit_adj": {
+   "H": -0.04,
+   "D": 0.0,
+   "A": 0.04
+  },
+  "direction": "不确定",
+  "confidence": "低",
+  "basis": "里昂 8 人伤缺已由 Onze Mondial 与主帅维森斯发布会交叉确认，api-football 的第 9 人“L. Diarra”查明是门将拉西内·迪亚拉（12-04 韧带伤、缺阵 60 天），不影响首发门将格雷夫；真正的破坏在进攻端：奥蓬达（腓骨骨裂）、舒尔茨、莫顿三人合计贡献本季约 24% 的进球与射门，中锋位置只能由边锋梅拉赫客串伪 9，唯一正印中锋是 21 岁的辛伯特；中场只剩托利索、泰斯曼、纳尔泰，奥埃德拉奥戈、莫顿、比斯特鲁普全缺。媒体预测里昂 4-3-3（格雷夫；阿泰卡梅、巴谢、尼亚卡特、阿布纳；泰斯曼、托利索、纳尔泰；努阿马、中村、梅拉赫），马赛 4-2-3-1（德朗日；维阿、埃甘-莱利、阿格尔、加西亚；纳迪、赫伊别尔或孔多比亚；阿里特、阿卜杜利、派尚；古伊里）。唯一可能未被定价的是赫伊别尔：api-football 记为背伤缺阵，但法国媒体称他上轮对尼斯刚打进制胜球、仅因预防才缺席周中欧联，预计与纳迪搭档首发，这会让马赛中场的拦截与站位强于孔多比亚方案，故给客胜小幅正向、同时下调里昂。",
+  "risk": "近 5 次里昂-马赛交手没有一场平局（马赛 3 胜 2 负），马赛近 4 场不败、客场 3 连胜、近 4 场 3 次零封；里昂近 3 个主场是 2-2、1-3、0-0，没有赢球——平局需要的“双方都进不了球”并不稳固，竞彩平局 3.30 的盈亏平衡点 30.3% 高于市场给的 26.9%。",
+  "verify": "里昂中锋是梅拉赫伪 9 还是辛伯特；马赛双后腰是赫伊别尔还是孔多比亚；马赛左后卫加西亚对位里昂右路努阿马（埃默松确定缺阵）。",
+  "conflict": "api-football 把赫伊别尔记为背伤缺阵，马赛mercato/footballclubdemarseille 均称他上轮对尼斯打进制胜球、仅预防性缺席周中欧联、预计首发与纳迪搭档；api-football 把杜兰维尔记为“未激活”，Onze Mondial 记为伤缺；api-football 的 L. Diarra 实为门将拉西内·迪亚拉（韧带伤 60 天），与 8 名场地球员性质不同。里昂 9 人名单中 8 名场地球员（奥埃德拉奥戈、克林顿·马塔、莫顿、比斯特鲁普、舒尔茨、迪朗维尔、奥蓬达、亚历杭德罗·罗德里格斯）核实为真。",
+  "sources": [
+   {
+    "title": "里昂八人伤缺，主场迎战马赛奥林匹克德比（懂球帝，编译自 Onze Mondial）",
+    "url": "https://m.dongqiudi.com/xinwen/411032"
+   },
+   {
+    "title": "Ligue 1, Lione-Marsiglia: pronostico e probabili formazioni（Sportnews BetFlag，含两队预计首发）",
+    "url": "https://sportnews.betflag.it/2026/12/13/ligue-1-lione-marsiglia-pronostico-e-probabili-formazioni/"
+   },
+   {
+    "title": "OL-OM : les compos probables du choc（marseillemercato，赫伊别尔预计首发）",
+    "url": "https://www.marseillemercato.fr/match/ol-om-les-compos-probables-du-choc/"
+   },
+   {
+    "title": "OL - OM : les probables titulaires marseillais !（footballclubdemarseille，赫伊别尔/孔多比亚二选一）",
+    "url": "https://www.footballclubdemarseille.fr/non-classe/ol-om-probables-titulaires-marseillais-13-decembre-2026.html"
+   },
+   {
+    "title": "OM - Des nouvelles rassurantes pour Pierre-Emile Højbjerg mais deux absences se confirment avant le choc face à l'OL（madeinfoot，科内柳斯与埃默松确定缺阵）",
+    "url": "https://madeinfoot.ouest-france.fr/infos/article-om-des-nouvelles-rassurantes-pour-pierre-emile-hojbjerg-mais-deux-absences-se-confirment-avant-le-choc-face-a-l-ol-548953.html"
+   },
+   {
+    "title": "Lyon v Marseille Prediction, Line-ups & Tips（betfootball，奥蓬达/舒尔茨/莫顿合计约 24% 进球与射门）",
+    "url": "https://betfootball.com/predictions/lyon-vs-marseille-2026-12-13"
+   },
+   {
+    "title": "队报：奥蓬达伤缺里昂战马赛，舒尔茨也继续缺阵（腾讯新闻）",
+    "url": "http://news.qq.com/rain/a/20261212A0C1N400"
+   },
+   {
+    "title": "Lyon 26/27 – effectif, calendrier et transferts（footballdatabase，拉西内·迪亚拉韧带伤 04/12/2026 缺阵 60 天）",
+    "url": "https://www.footballdatabase.eu/fr/club/equipe/27-lyon/2026-2027"
+   },
+   {
+    "title": "Olympique Lyon - Olympique Marsylia typy, statystyki, kursy（mecze24，近5次交手无平局、马赛客场3连胜）",
+    "url": "https://www.mecze24.pl/aktualnosci/olympique-lyon-olympique-marsylia-typy-statystyki-kursy-analiza-13-12-2026"
+   },
+   {
+    "title": "Lyon vs Marseille Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats（footby.one，中锋位置说明）",
+    "url": "https://www.footby.one/en/news/post/2026-12-12-lyon-vs-marseille-preview-prediction-probable-lineups-tactics-team-news--key-stats"
+   }
+  ]
+ }
+]
