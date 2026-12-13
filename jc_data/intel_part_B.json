@@ -1,0 +1,87 @@
+[
+  {
+    "num": "周日006",
+    "direction": "主胜",
+    "confidence": "中",
+    "basis": "西蒙尼在赛前发布会明确表态：阿瑙·奥尔蒂斯可能打左路、B队小将多梅内奇进替补席、乔纳森·大卫肯定出场；而马竞官方大名单里锋线只有大卫和多梅内奇两人——阿尔瓦雷斯（脚部挫伤）、索尔洛特两名正印中锋加巴埃纳（肌肉伤缺到2027年）、卢克曼两名左路攻击手同时缺阵，意味着4-4-2的第二前锋只能由边锋或前腰（Kang In / Giuliano）客串，禁区里失去双支点，左路交给本季7次出场0球0助、8月19日以来从未首发的奥尔蒂斯。位置含义之外还有对位：瓦伦西亚官方大名单锋线齐整（丹朱马、乌马尔·萨迪克、雨果·杜罗、丹尼·拉巴），且阿吉雷治下近5个客场4胜1平、近3个客场（埃尔切、巴列卡诺、赫塔费）全胜且一球未失，是西甲第5好的客场队（7个客场13分）。马竞近3场正赛丢9球（对贝蒂斯一场丢6球），周三刚在埃因霍温客场1-1。综合：主胜仍是最大概率，但市场71.8%的主胜价未见充分反映四名攻击手同时缺阵、只剩一名正印中锋这一组合，故给 H -0.10、D/A 各 +0.05。",
+    "risk": "大卫一旦被瓦伦西亚中卫（Copete / Diakhaby / Tárrega）缠住，马竞就没有第二个能站在禁区里抢点的人，进攻退化成边路传中加定位球；瓦伦西亚只要先进球，以其客场防守效率就能拖成0-0或1-1。",
+    "verify": "中锋（大卫是否单箭头，第二前锋是边锋客串还是多梅内奇）/ 左路边锋（奥尔蒂斯是否如西蒙尼所言首发）/ 中卫组合（罗梅罗是否与勒诺尔芒或汉茨科搭档）",
+    "logit_adj": {"H": -0.10, "D": 0.05, "A": 0.05},
+    "conflict": "api-football 列马竞 C. Romero（个人原因）缺阵，但马竞官方大名单已含 ROMERO（此前因伤缺阵、欧冠对埃因霍温因个人事务未入选，现已复出）；api 列瓦伦西亚 K. van Oevelen（膝）缺阵，但瓦伦西亚官方大名单含 Van Oevelen（门将）；api 未列 Foulquier，但他同样在官方名单内（周五未参加合练）。",
+    "sources": [
+      {"title": "Los citados para el Atleti-Valencia CF（马竞官方大名单）", "url": "https://www.atleticodemadrid.com/convocatorias/los-citados-para-el-atleti-valencia-cf"},
+      {"title": "Arnau Ortiz apunta al once contra el Valencia（EFE/DAZN，西蒙尼赛前发布会）", "url": "https://www.dazn.com/es-ES/news/futbol/arnau-ortiz-apunta-al-once-contra-el-valencia/19u78hziqog5l1tu4xckrkhdt5"},
+      {"title": "马竞主场迎瓦伦西亚，四名攻击手伤缺；瓦伦西亚客场五轮不败（马卡报/腾讯）", "url": "https://news.qq.com/rain/a/20261213A04YYP00"},
+      {"title": "Atlético de Madrid vs Valencia: previa, predicciones y alineaciones（SI）", "url": "https://www.si.com/es-us/atletico-de-madrid-vs-valencia-previa-predicciones-y-alineaciones"},
+      {"title": "PRÈVIA | ATLÈTIC DE MADRID - VALENCIA CF（瓦伦西亚官网赛前预览）", "url": "https://www.valenciacf.com/va/17970785263372090"},
+      {"title": "马竞公布对阵瓦伦西亚名单：四将缺阵，罗梅罗回归", "url": "https://www.ppsports.com/article/news/2673748.html"}
+    ]
+  },
+  {
+    "num": "周日007",
+    "direction": "客胜",
+    "confidence": "低",
+    "basis": "费耶诺德周二刚在挪威客场2-3负维京、各项赛事10场不胜创队史纪录，但客场联赛5胜1平2负、进24失13，xG口径（36.4 xGF / 16.2 xGA）本应拿到33分而实际只有26分——市场48.6%的客胜价与这组客场数据基本一致。位置含义在后防：纽文科普、圣朱斯特、贝伦、博斯全伤，后防只剩里德（右后卫）+渡边刚/克拉伊费尔德+马莫尔+哈维·洛佩斯，克拉伊费尔德对维京25分钟就被换下（VoetbalPrimeur与1908认为渡边刚顶替，Eurosport仍预测克拉伊费尔德首发），中卫组合本身就是临场变量；中前场三家媒体预测互相矛盾（VoetbalPrimeur：瓦伦特+范豪特+塔格哈利内、哈吉·穆萨/费里/尼尔森；1908：泽希埃尔首发、瓦伦特推到前场；Eurosport：斯泰恩+莫德+塔格哈利内、申肯/费里/瓦伦特），唯一稳定的是费里打9号位（乌达已转会里尔），而7球的哈吉·穆萨能否出场说法不一。格罗宁根门将瓦森与中卫哈特博尔解禁复出、可能沿用对特尔斯达1-1的原班首发（施罗伊德斯打右后卫、普林斯打左后卫），吕克延承认进球容易但防守组织必须改善（主场8场丢18球、7场双方进球）。这些都是公开且大概率已被定价的信息，故 logit_adj 全 0。",
+    "risk": "费耶诺德一旦先丢球，以球队当前心理状态加周中欧战失利的体能残留，最容易演成1-1（格罗宁根近两场联赛都是1-1，且近13次在格罗宁根交手多数以平局收场）。",
+    "verify": "费耶诺德中卫（渡边刚还是克拉伊费尔德与马莫尔搭档）/ 费耶诺德右翼（哈吉·穆萨是否首发，缺阵则17岁申肯顶上）/ 费耶诺德中场三人（瓦伦特留在中场还是被推到前场）",
+    "logit_adj": {"H": 0.0, "D": 0.0, "A": 0.0},
+    "conflict": "api-football 列 Hadj Moussa（未激活）缺阵，但1908与VoetbalPrimeur称其已康复并回到首发，Eurosport列为疑问、FotMob列为伤缺；api 列 Kraaijeveld（伤）缺阵，但Eurosport预测其首发中卫、1908称其对维京被提前换下属战术原因；api 列 van der Werff（伤）缺阵，但Eurosport预测 David van der Werff 首发边锋（FotMob预测昂德雷卡）；api 未列格罗宁根的 R. Janse，Eurosport注明其为长期伤缺的门将。",
+    "sources": [
+      {"title": "MATCHDAY • Feyenoord krijgt tegen geplaagd Groningen nieuwe kans om uit crisis te kruipen（1908）", "url": "https://1908.nl/artikelen/matchday-feyenoord-krijgt-tegen-geplaagd-groningen-nieuwe-kans-om-uit-crisis-te-kruipen"},
+      {"title": "'Vermoedelijke basiself Feyenoord: twee wijzigingen in Groningen'（FCGFans/VoetbalPrimeur）", "url": "https://www.fcgfans.nl/vermoedelijke-basiself-feyenoord-twee-wijzigingen-in-groningen/"},
+      {"title": "Groningen vs Feyenoord voorspelling, tips en odds（Eurosport，含双方预测首发与伤停）", "url": "https://www.eurosport.nl/weddenschappen/voorspellingen/groningen-vs-feyenoord-voorspelling-tips-en-odds-13-12-26/"},
+      {"title": "Lukkien voert ingrijpende wissel door: 'Dat heb ik hem gezegd'（吕克延发布会）", "url": "https://www.fcgfans.nl/lukkien-voert-wissel-door-als-club-hebben-wij-een-verplichting/"},
+      {"title": "FC Groningen vs Feyenoord - predicted lineups（FotMob）", "url": "https://www.fotmob.com/matches/fc-groningen-vs-feyenoord/2yg5rp"}
+    ]
+  },
+  {
+    "num": "周日008",
+    "direction": "主胜",
+    "confidence": "中",
+    "basis": "阿森纳官网确认祖比门迪已恢复训练、可能出场（阿尔特塔原话：在我看来他可以上场），萨卡是唯一伤情隐患、仍需一周到十天才恢复训练；但媒体预测首发仍是吉马良斯+赖斯双后腰、厄德高前腰、马杜埃凯顶替萨卡右路、约克雷斯顶替哈弗茨，即祖比门迪回来也未必直接首发，右路仍是无萨卡版本。伯恩茅斯的对位漏洞在右后卫：阿劳霍（大腿）与胡安卢·桑切斯（踝韧带损伤、长期伤缺）双双缺阵，媒体预测由34岁的亚当·史密斯打右后卫，对位阿森纳左路（卡拉菲奥里+措利斯），这是客队最薄弱的一条边；叠加他们周四刚在主场2-3被比尔森逆转（两度领先后被翻盘），三天后就要客场作战，罗斯自己也说每支球队都要决定谁在哪场踢。阿森纳主场6战拿16分（16/18）是英超最佳主场战绩，但已连续4轮英超战平、周中主场负皇马。综合：市场59.1%的主胜价已反映阿森纳的低迷，但伯恩茅斯右后卫缺口加周四欧联消耗属于对位与体能层面的边际信息，故给 H +0.06。",
+    "risk": "阿森纳的平局惯性（近4轮英超全平）加伯恩茅斯近两次作客酋长球场全胜的记录，一旦先丢球，阿森纳很难逆转；萨卡缺阵使右路突破力下降，厄德高被针对性封堵时容易退化成横向倒脚。",
+    "verify": "阿森纳双后腰（祖比门迪是否直接首发，还是吉马良斯+赖斯）/ 阿森纳右翼（马杜埃凯还是道曼）/ 伯恩茅斯右后卫（亚当·史密斯还是其他人选）",
+    "logit_adj": {"H": 0.06, "D": -0.03, "A": -0.03},
+    "conflict": "api-football 列 A. Toth（肌肉）缺阵，阿森纳官网称其接受腿筋手术后需缺阵数月；api 未列祖比门迪，与官网称萨卡是唯一伤病隐患的说法一致。",
+    "sources": [
+      {"title": "Preview: Arsenal v Bournemouth（阿森纳官网，含发布会与战术）", "url": "https://www.arsenal.com/news/preview-arsenal-v-bournemouth-adIcP1V5i97u"},
+      {"title": "Arsenal vs Bournemouth Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats", "url": "https://thehardtackle.com/round-up/2026/12/13/arsenal-vs-bournemouth-preview-prediction-probable-lineups-tactics-team-news-key-stats/"},
+      {"title": "Jadwal Arsenal Vs Bournemouth: Tekad Arteta Akhiri Periode 36 Hari Tanpa Kemenangan（Kompas）", "url": "https://bola.kompas.com/read/2026/12/13/08300348/jadwal-arsenal-vs-bournemouth-tekad-arteta-akhiri-periode-36-hari-tanpa?page=2"},
+      {"title": "阿森纳迎战伯恩茅斯前，萨卡伤缺祖比门迪或复出", "url": "https://m.dongqiudi.com/xinwen/411363"}
+    ]
+  },
+  {
+    "num": "周日009",
+    "direction": "客胜",
+    "confidence": "低",
+    "basis": "桑德兰中轴被抽空：扎卡（小腿）、勒费（肌肉）、巴拉德（腿筋）、芒德尔（半月板）确定缺阵，穆尼耶停赛，萨迪基周四在圣西罗第8分钟就受伤离场（勒布里斯称两三场前被踢到、一直带伤踢，现在不行了，诊断待定），双后腰只能由阿霍卡+里格（footby.one称里格本季尚未出场）或休姆客串，右后卫由中卫穆基勒顶替穆尼耶。对位上这正好撞上森林3-4-2-1的双前腰：吉布斯-怀特+恩多耶站在德拉普身后，专打桑德兰临时双后腰两侧的身后空间；德拉普已解禁复出（周五发布会确认），伊戈尔·热苏斯因发烧将缺阵，森林锋线完整，后防三中卫（库尼亚/米伦科维奇/穆里略）已连续5场同一套。桑德兰周四刚在米兰0-3输球、三天后回主场，勒布里斯赛后明说我们的选项更少了。综合：市场44.8%的客胜价已把森林定为热门，但桑德兰临时中场加周四欧战消耗的叠加属于边际信息，故给 A +0.06；因森林客场并不强（近两个客场1-1赫尔城、0-2伯恩茅斯），只给小幅修正。",
+    "risk": "桑德兰主场防守效率高（近5场联赛3次零封），一旦拖成低比分僵局，1-1或0-0比任何一边赢球都更像；德拉普若不复出或状态未恢复，森林9号位真空同样可能整场打不出射门。",
+    "verify": "桑德兰双后腰（萨迪基或迪亚拉能否赶上，否则阿霍卡+里格）/ 桑德兰右后卫（穆基勒是否继续客串）/ 森林中锋（德拉普是否首发）",
+    "logit_adj": {"H": -0.04, "D": -0.02, "A": 0.06},
+    "conflict": "api-football 列 Sadiki（小腿）缺阵，但勒布里斯称其为膝盖被踢伤且诊断未出，footby.one列为疑问，Squawka与FotMob仍把他排进预测首发；api 未列迪亚拉与布罗贝伊，但英超官网称迪亚拉本周已恢复完整训练、勒布里斯暗示布罗贝伊可能出场；Squawka称德拉普停赛，与英超官网及发布会德拉普解禁复出的说法矛盾，应以后者为准。",
+    "sources": [
+      {"title": "Preview: Sunderland host Nottingham Forest（英超官网）", "url": "https://www.premierleague.com/en/news/4790727/preview-sunderland-host-nottingham-forest"},
+      {"title": "Sunderland vs Nottingham Forest Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats", "url": "https://www.footby.one/en/news/post/2026-12-12-sunderland-vs-nottingham-forest-preview-prediction-probable-lineups-tactics-team-news--key-stats"},
+      {"title": "Sunderland v Forest injury news: Brobbey boost（dave.sport）", "url": "https://dave.sport/news/sunderland-v-forest-injury-news-2026/"},
+      {"title": "Le Bris: Sunderland defeat to AC Milan 'painful'（ESPN，萨迪基伤情）", "url": "https://africa.espn.com/football/story/_/id/50746325/regis-le-bris-sunderland-ac-milan-painful"},
+      {"title": "Sunderland vs Nottingham Forest Prediction, Stats & Lineups（Squawka）", "url": "https://www.squawka.com/us/news/match-preview-sunderland-vs-nottingham-forest-13-12-26-premier-league/"}
+    ]
+  },
+  {
+    "num": "周日010",
+    "direction": "不确定",
+    "confidence": "低",
+    "basis": "里尔伤停的位置含义最清楚：桑托斯（右后卫，ACL，本季报销）自10月初受伤后右路就没有正印边后卫，安切洛蒂把两名中卫改造成右后卫（23岁的恩戈伊、18岁的戈菲），他周六发布会说我们找到了解决办法、球员表现不错，但同一报道也承认两人都提供不了正印边后卫的进攻贡献；尼昂祖（大腿，预计1月3日对斯特拉斯堡复出）缺阵后中卫组合是阿莱士桑德罗+科西耶。媒体预测里尔4-1-4-1（奥泽尔；佩罗、科西耶、阿莱士桑德罗、恩戈伊；本塔莱布；迪亚乌内、安德烈、哈拉尔德松、穆卡乌；乌达），洛里昂3-4-2-1（姆沃戈；图雷、塔尔比、库兹米奇；勒布里斯、卡迪乌、阿沃姆、登博·西拉；法耶、马肯戈；科内）。对位关系：洛里昂两名10号（法耶、马肯戈）在科内身后，正对里尔单后腰本塔莱布身前、四中场身后的空间；里尔右路是改造中卫加边锋迪亚乌内，宽度和回追都吃亏。不过洛里昂唯一伤员阿杰伊是中卫、三中卫配置不受影响，卡特塞里斯伤停三个月后可能进入大名单但更可能替补，且球队周五还有法国杯。这些都是公开且大概率已被定价的信息，三向赔率接近也说明市场认为是掷硬币，故 logit_adj 全 0。",
+    "risk": "里尔周三刚从斯图加特客场1-0赢球回来（乌达第3分钟进球），若安切洛蒂轮换连续作战的迪亚乌内、哈拉尔德松、穆卡乌，里尔右路会被洛里昂左翼卫登博·西拉打穿；反之洛里昂主场一旦先丢球，3-4-2-1整体压上后三中卫身后会被乌达加迪亚乌内的反击打穿。",
+    "verify": "里尔右后卫（恩戈伊还是戈菲）/ 里尔中卫（阿莱士桑德罗+科西耶是否保持）/ 洛里昂翼卫与三中卫（卡特塞里斯是否进大名单、登博·西拉是否首发）",
+    "logit_adj": {"H": 0.0, "D": 0.0, "A": 0.0},
+    "conflict": "FotMob 列洛里昂缺阵卡特塞里斯、法迪加、班巴，但法国媒体称卡特塞里斯已完成首个完整训练周、可能进入大名单，班巴则被安排随预备队比赛不进一线队名单。",
+    "sources": [
+      {"title": "FC Lorient – LOSC : Deux absents et deux retours chez les Merlus pour affronter les Dogues", "url": "https://lepetitlillois.com/2026/12/11/lorient-losc-absents-merlus-dogues/"},
+      {"title": "Trois forfaits chez les Dogues : Le point médical de Davide Ancelotti avant FC Lorient – LOSC", "url": "https://lepetitlillois.com/2026/12/12/trois-forfaits-ancelotti-lorient-losc/"},
+      {"title": "LOSC : un arrière droit recruté au mercato de janvier ? Davide Ancelotti donne la tendance", "url": "https://www.footenfrance.fr/LOSC-un-arriere-droit-recrute-au-mercato-de-janvier-Davide-Ancelotti-donne-la-tendance_a4727.html"},
+      {"title": "Lorient Lille composition : 13/12/26（Ligue 1, J14，含双方预测首发）", "url": "https://usmeyzieufootball.fr/composition-lorient-lille/"},
+      {"title": "Stuttgart-LOSC (0-1) : Tout est relancé !（里尔官网战报）", "url": "https://www.losc.fr/actualites/2026-12-09/stuttgart-losc-le-compte-rendu"}
+    ]
+  }
+]

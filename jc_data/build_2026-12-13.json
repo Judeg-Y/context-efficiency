@@ -1,0 +1,4560 @@
+{
+ "businessDate": "2026-12-13",
+ "generated": "2026-12-13 11:32:26",
+ "weights": {
+  "market": 1.0,
+  "llm": 0.5,
+  "injury": 0.0,
+  "rest": 0.0,
+  "form": 0.0,
+  "h2h": 0.0
+ },
+ "matches": [
+  {
+   "num": "周日001",
+   "league": "日职",
+   "home": "广岛三箭",
+   "away": "鹿岛鹿角",
+   "date": "2026-12-13",
+   "time": "13:00",
+   "official": {
+    "H": 1.9,
+    "D": 3.5,
+    "A": 3.05
+   },
+   "books": {
+    "William Hill": {
+     "H": 2.05,
+     "D": 3.4,
+     "A": 3.2
+    },
+    "Bet365": {
+     "H": 2.1,
+     "D": 3.6,
+     "A": 3.2
+    },
+    "Marathonbet": {
+     "H": 2.02,
+     "D": 3.56,
+     "A": 3.34
+    },
+    "Betfair": {
+     "H": 2.05,
+     "D": 3.6,
+     "A": 3.2
+    },
+    "BetVictor": {
+     "H": 2.05,
+     "D": 3.6,
+     "A": 3.25
+    },
+    "Pinnacle": {
+     "H": 2.15,
+     "D": 3.72,
+     "A": 3.38
+    },
+    "SBO": {
+     "H": 2.08,
+     "D": 3.16,
+     "A": 2.99
+    },
+    "1xBet": {
+     "H": 2.07,
+     "D": 3.66,
+     "A": 3.43
+    },
+    "Betano": {
+     "H": 2.1,
+     "D": 3.5,
+     "A": 3.2
+    }
+   },
+   "injuries_home": [],
+   "injuries_away": [],
+   "venue": "Edion Peace Wing Hiroshima",
+   "referee": null,
+   "api_league": "J1 League",
+   "api_country": "Japan",
+   "p_market": [
+    0.45702535077766565,
+    0.258397866296577,
+    0.2845767829257574
+   ],
+   "p_model": [
+    0.4570253507776656,
+    0.258397866296577,
+    0.28457678292575744
+   ],
+   "market_sd": [
+    0.008355322496963271,
+    0.005329753720442919,
+    0.005286770500975411
+   ],
+   "ev": {
+    "H": -0.13165183352243537,
+    "D": -0.0956074679619805,
+    "A": -0.1320408120764398
+   },
+   "contrib": {
+    "market": 0.0,
+    "injury": 0.0,
+    "rest": 0.0,
+    "form": -0.0,
+    "llm": 0.5
+   },
+   "llm_raw": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "raw_factors": {
+    "injury_diff": 0.0,
+    "rest_diff": 7.0,
+    "form_diff": -9.0
+   },
+   "divergence": 5.551115123125783e-17,
+   "intel": {
+    "direction": "主胜",
+    "confidence": "中",
+    "basis": "鹿岛后腰三竿健斗累计黄牌停赛（J联赛官方12/7公告，本场停赛一场），媒体预测由柴崎岳+马特乌斯·布埃诺搭档双后腰——三竿本季联赛赢下39次地面对抗（两队球员里第2）、上轮对千叶单场6次抢断全场最多，缺阵等于鹿岛防线前的第一道拦截点消失，中卫植田直通（17场全首发、解围全队最多）被迫在“上抢接球人”和“守住身后”之间二选一。广岛媒体预测三中卫中野就斗/荒木隼人/金朱晟+双后腰川边骏/松本泰志+双影锋鲇川峻/铃木章斗+单箭头阿莱，广岛中路连续配合约每3次就有1次形成射门（高于两翼），正好打在鹿岛缺三竿的中路。发布会表态：广岛主帅高尔说“拿出一切、抢下3分”，并直言松本泰志“本来该轮休但无人可替，一直没让他歇”，双后腰有疲劳隐患；鹿岛主帅鬼木把年内最后三场定为“重要三连战”，说“不会一味防守，只要不丢球胜率就会提高”，且因12/9天皇杯、12/16町田连战，媒体预计轮换多人。补充：菅大辉红牌停赛两场，广岛右翼卫由新井直人顶替；荒木隼人伤愈复出；广岛本季xG 1.99/场、对xGA 0.92/场均为J1最佳却已5轮不胜（对神户20脚射门0进球）。",
+    "risk": "鹿岛前锋线是“首发莱奥·塞阿拉（13球、15场全首发）+替补查夫里奇（17场仅3次首发却7球）”的双保险，广岛18个失球中8个来自30米内短传渗透（44.4%），一旦柴崎+布埃诺扛住中路转身，鹿岛靠一次反击或定位球（鹿岛33球中10球来自定位球、30.3%）就能偷走比赛；广岛连续5轮不胜的终结问题若延续，主胜最容易死在一场0-0或1-1。",
+    "verify": "后腰（鹿岛顶替三竿的是柴崎+布埃诺还是别的组合）、中卫（广岛荒木隼人是否真首发、中野就斗是否回撤打右中卫）、中锋（广岛是阿莱还是前田直辉，鹿岛塞阿拉是否首发）",
+    "conflict": "",
+    "sources": [
+     {
+      "title": "サンフレッチェ広島対鹿島アントラーズ、予想スタメン＆フォーメーション。上位浮上を懸けた一戦の布陣は？（フットボールチャンネル）",
+      "url": "https://news.yahoo.co.jp/articles/d10a642e1dd8506e53c08f9e89d069f784da7ada"
+     },
+     {
+      "title": "鹿岛客战广岛预计首发：植田直通、铃木优磨回归",
+      "url": "https://m.dongqiudi.com/xinwen/406047"
+     },
+     {
+      "title": "001赛事科普：鹿岛中场三竿健斗停赛，广岛更容易从中路起脚",
+      "url": "https://view.inews.qq.com/k/20261213A05KXA00?no-redirect=1"
+     },
+     {
+      "title": "出場停止選手のお知らせ（2026/12/07）｜Jリーグ公式サイト",
+      "url": "https://www.jleague.jp/news/article/35563/?navicode=j1"
+     },
+     {
+      "title": "明治安田J1 第19節 サンフレッチェ広島 vs 鹿島アントラーズ 監督 試合前日コメント",
+      "url": "https://www.sanfrecce.co.jp/matches/20261213/report"
+     },
+     {
+      "title": "広島×鹿島プレビュー。リーグ戦は5試合勝ちなし。でも、京都で勝った。【J1第19節】",
+      "url": "https://sanfrecce-hiroshima.com/hiroshima-kashima-preview-20261212/"
+     }
+    ]
+   },
+   "form_home": {
+    "n": 5,
+    "pts": 4,
+    "gf": 6,
+    "ga": 10,
+    "last": "2026-12-06"
+   },
+   "form_away": {
+    "n": 5,
+    "pts": 13,
+    "gf": 10,
+    "ga": 5,
+    "last": "2026-11-25"
+   }
+  },
+  {
+   "num": "周日002",
+   "league": "日乙",
+   "home": "磐田喜悦",
+   "away": "新潟天鹅",
+   "date": "2026-12-13",
+   "time": "13:00",
+   "official": {
+    "H": 1.81,
+    "D": 3.28,
+    "A": 3.55
+   },
+   "books": {
+    "William Hill": {
+     "H": 1.91,
+     "D": 3.2,
+     "A": 3.5
+    },
+    "Bet365": {
+     "H": 1.9,
+     "D": 3.6,
+     "A": 3.6
+    },
+    "Marathonbet": {
+     "H": 1.89,
+     "D": 3.35,
+     "A": 3.44
+    },
+    "Betfair": {
+     "H": 1.91,
+     "D": 3.4,
+     "A": 3.5
+    },
+    "BetVictor": {
+     "H": 1.93,
+     "D": 3.4,
+     "A": 3.6
+    },
+    "Pinnacle": {
+     "H": 2.0,
+     "D": 3.55,
+     "A": 3.79
+    },
+    "SBO": {
+     "H": 1.99,
+     "D": 3.12,
+     "A": 3.28
+    },
+    "1xBet": {
+     "H": 1.91,
+     "D": 3.35,
+     "A": 3.52
+    },
+    "Betano": {
+     "H": 1.95,
+     "D": 3.4,
+     "A": 3.6
+    },
+    "Dafabet": {
+     "H": 2.04,
+     "D": 3.45,
+     "A": 3.7
+    }
+   },
+   "injuries_home": [],
+   "injuries_away": [],
+   "venue": "Yamaha Stadium",
+   "referee": null,
+   "api_league": "J2 League",
+   "api_country": "Japan",
+   "p_market": [
+    0.48433798442646225,
+    0.2641684616145782,
+    0.25149355395895967
+   ],
+   "p_model": [
+    0.4843379844264622,
+    0.26416846161457813,
+    0.25149355395895967
+   ],
+   "market_sd": [
+    0.008961462925089559,
+    0.006930465454614607,
+    0.0037606428481968272
+   ],
+   "ev": {
+    "H": -0.12334824818810342,
+    "D": -0.13352744590418375,
+    "A": -0.10719788344569325
+   },
+   "contrib": {
+    "market": 0.0,
+    "injury": 0.0,
+    "rest": -0.0,
+    "form": -0.0,
+    "llm": 0.5
+   },
+   "llm_raw": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "raw_factors": {
+    "injury_diff": 0.0,
+    "rest_diff": -7.0,
+    "form_diff": -3.0
+   },
+   "divergence": 5.551115123125783e-17,
+   "intel": {
+    "direction": "主胜",
+    "confidence": "低",
+    "basis": "阵型对位：磐田以3-5-2（实际3-1-4-2，单后腰金子大毅）为骨架，主场10战5胜3平2负、进11失6，已连续12场失球不超过1个；新潟4-2-3-1（双后腰白井永地+星雄次），场均控球46.5%、射门12.6次均排联赛后段，靠12.8%的J2最高射门转化率赢球，14胜中12场是1球小胜——两种“先守住再抓一次机会”的形态对撞。位置含义：新潟主力中锋马特乌斯·莫拉埃斯（FW55号，10月31日对富山受伤，俱乐部官方宣布全治6周）确定缺阵，另一前锋尤里·卡斯蒂略上轮也缺席，锋线轮换已经很薄；顶在最前的若月大和身后是笠井佳祐、岛袋一良、大泽朋也，进攻更依赖“传中+后排插上”这一条路径。发布会表态：磐田主帅秋叶忠宏赛前点名“25个进球是课题”（21轮只进25球、转化率8.8%）但强调“不放弃冠军”；同时迎回结束大学锦标赛归队的右路桑原航太（能回防能前插送球）与门前接应点小池直矢，右路送球点与禁区接应点同时补强。动机：这是冬歇期前最后一轮，磐田33分第7、距第6名宫崎3分，取胜即可能挤进升级附加赛区；新潟44分领跑、已锁定年内榜首。",
+    "risk": "磐田“控球多、穿透少”的死穴碰上新潟“愿意让出球权、专注防守与转换”的形态，1-1或0-0是最可能的死法；新潟客场近4场全胜且场场零封，若若月大和或岛袋一良先入一球，磐田8.8%的射门转化率很难追回来。",
+    "verify": "中锋（新潟是若月大和继续单箭头还是卡斯蒂略复出）、后腰（磐田金子大毅是否继续打单后腰、新潟星雄次是否继续首发）、右翼卫（磐田桑原航太是否直接进首发）",
+    "conflict": "",
+    "sources": [
+     {
+      "title": "J2第22节前瞻：新潟冲五连胜，大宫仙台直接对话",
+      "url": "https://m.dongqiudi.com/xinwen/397291"
+     },
+     {
+      "title": "磐田迎战新潟前，秋叶忠宏称不放弃争冠（编译自FOOTBALL ZONE）",
+      "url": "https://m.dongqiudi.com/xinwen/395883"
+     },
+     {
+      "title": "アルビレックス新潟 プレビュー（Football LAB，含双方欠場選手情報）",
+      "url": "https://www.football-lab.jp/niig/preview"
+     },
+     {
+      "title": "マテウス モラエス選手の負傷について｜アルビレックス新潟 公式サイト",
+      "url": "https://www.albirex.co.jp/news/70455/"
+     },
+     {
+      "title": "主客表现：磐田喜悦主场2连胜，新潟天鹅客场4连胜没丢球",
+      "url": "https://www.163.com/dy/article/LE18NFB10549BAP0.html"
+     },
+     {
+      "title": "新潟客战磐田，冬季休赛前最后一战（编译自新潟日報）",
+      "url": "https://m.dongqiudi.com/xinwen/395493"
+     }
+    ]
+   },
+   "form_home": {
+    "n": 2,
+    "pts": 6,
+    "gf": 3,
+    "ga": 1,
+    "last": "2026-11-21"
+   },
+   "form_away": {
+    "n": 3,
+    "pts": 9,
+    "gf": 5,
+    "ga": 3,
+    "last": "2026-12-05"
+   }
+  },
+  {
+   "num": "周日003",
+   "league": "日职",
+   "home": "浦和红钻",
+   "away": "川崎前锋",
+   "date": "2026-12-13",
+   "time": "14:00",
+   "official": {
+    "H": 2.18,
+    "D": 3.5,
+    "A": 2.53
+   },
+   "books": {
+    "William Hill": {
+     "H": 2.25,
+     "D": 3.5,
+     "A": 2.75
+    },
+    "Bet365": {
+     "H": 2.35,
+     "D": 3.75,
+     "A": 2.7
+    },
+    "Marathonbet": {
+     "H": 2.32,
+     "D": 3.65,
+     "A": 2.7
+    },
+    "Betfair": {
+     "H": 2.3,
+     "D": 3.7,
+     "A": 2.7
+    },
+    "BetVictor": {
+     "H": 2.3,
+     "D": 3.75,
+     "A": 2.7
+    },
+    "Pinnacle": {
+     "H": 2.37,
+     "D": 3.85,
+     "A": 2.87
+    },
+    "SBO": {
+     "H": 2.36,
+     "D": 3.33,
+     "A": 2.45
+    },
+    "1xBet": {
+     "H": 2.38,
+     "D": 3.74,
+     "A": 2.77
+    },
+    "Betano": {
+     "H": 2.37,
+     "D": 3.6,
+     "A": 2.72
+    }
+   },
+   "injuries_home": [],
+   "injuries_away": [],
+   "venue": "Saitama Stadium 2002",
+   "referee": null,
+   "api_league": "J1 League",
+   "api_country": "Japan",
+   "p_market": [
+    0.40536431646066995,
+    0.2500849589949754,
+    0.3445507245443547
+   ],
+   "p_model": [
+    0.40536431646066995,
+    0.2500849589949754,
+    0.3445507245443547
+   ],
+   "market_sd": [
+    0.008537514067759995,
+    0.003938028900312577,
+    0.006932605371251784
+   ],
+   "ev": {
+    "H": -0.1163057901157395,
+    "D": -0.12470264351758609,
+    "A": -0.12828666690278268
+   },
+   "contrib": {
+    "market": 0.0,
+    "injury": 0.0,
+    "rest": 0.0,
+    "form": 0.0,
+    "llm": 0.5
+   },
+   "llm_raw": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "raw_factors": {
+    "injury_diff": 0.0,
+    "rest_diff": 1.0,
+    "form_diff": 7.0
+   },
+   "divergence": 0.0,
+   "intel": {
+    "direction": "不确定",
+    "confidence": "低",
+    "basis": "阵型对位：媒体预测浦和4-3-3（西川周作；宫本优太、达尼洛·博扎、根本健太、长沼洋一；单后腰濑古树+安居海渡、渡边凌磨；金子拓郎、小森飞绚、马特乌斯·萨维奥），川崎4-2-3-1（布罗德森；山原怜音、佩德罗·霍马诺、谷口荣斗、三浦飒太；橘田健人+河原创；伊藤达哉、胁坂泰斗、马尔西尼奥；拉塞尔达）。浦和单后腰身侧（尤其远侧）是持续性课题，川崎的得分恰恰依赖边锋突破打这一区域。发布会表态：浦和主帅曹贵裁11日赛前明确提醒“川崎脚下技术好、配合快，比起边路传中更擅长从中路配合找机会”，强调浦和不能只往后退，否则会让川崎把最顺手的踢法打出来；后卫宫本优太也说不会因为没进球就改掉全队前压逼抢。川崎主帅长谷部茂利承认天皇杯0-4出局后全队情绪低落，但表示自己先完成心态切换、再去浦和身上拿分。位置含义：川崎山本悠树（左足三角韧带+左前下胫腓韧带损伤）、绀野和也（右Lisfranc韧带损伤）、宫城天（腿筋）、拉扎尔·罗马尼奇（左足底腱膜损伤）缺阵，媒体预测双后腰因此由橘田健人+河原创轮换上一轮首发的大关友翔，中卫由霍马诺顶替乌雷莫维奇；浦和侧山根视来、福井光辉、堀内阳太、和田武士、菊池大河在赛前情报的缺阵名单里，右后卫由宫本优太顶。动机：两队刚同一天皇杯出局、赛季基本无冠；浦和官方数据6场不胜（D3L3）但主场正式比赛7场不败（W5D2），川崎11月以来9场2胜7负、失21球且联赛28个失球中8个来自定位球。",
+    "risk": "浦和把“上抢+后卫前提”贯彻到底时，一旦被伊藤达哉/马尔西尼奥在单后腰远侧接球转身，身后就是4打3；反过来川崎若继续定位球丢球（对横滨FM一役又丢2个），主胜也可能被一次角球打崩。两种死法都存在，所以这场我没有方向。",
+    "verify": "后腰（川崎是橘田+河原还是大关友翔继续首发）、右后卫（浦和宫本优太是否如预测打右后卫、川崎山原怜音还是佐佐木旭）、中锋（浦和小森飞绚还是奥奈乌阿道，川崎拉塞尔达还是小林悠）",
+    "conflict": "",
+    "sources": [
+     {
+      "title": "浦和レッズ対川崎フロンターレ、予想スタメン＆フォーメーション。苦戦が続く両雄、浮上への布陣は？（フットボールチャンネル）",
+      "url": "https://news.yahoo.co.jp/articles/78fc10a8b3f9aa26208ac47462a89237640cdd97"
+     },
+     {
+      "title": "「未来を積み上げる作業」～2026.12.13 J1リーグ 第19節 浦和レッズ×川崎フロンターレ プレビュー",
+      "url": "https://seko-note.com/57011/"
+     },
+     {
+      "title": "赛前声音：浦和红钻主帅曹贵裁提醒，别让川崎前锋从中路打顺",
+      "url": "https://www.ppsports.com/360news/news/2674052.html"
+     },
+     {
+      "title": "川崎前锋客战浦和红钻前，长谷部茂利表态要拿分",
+      "url": "https://m.dongqiudi.com/xinwen/410752"
+     },
+     {
+      "title": "【プレビュー：明治安田Ｊ１ 第19節】首位を快走するFC東京は最下位の福岡と激突｜Jリーグ公式サイト",
+      "url": "https://www.jleague.jp/news/article/35581/"
+     }
+    ]
+   },
+   "form_home": {
+    "n": 5,
+    "pts": 10,
+    "gf": 6,
+    "ga": 7,
+    "last": "2026-12-05"
+   },
+   "form_away": {
+    "n": 5,
+    "pts": 3,
+    "gf": 8,
+    "ga": 11,
+    "last": "2026-12-04"
+   }
+  },
+  {
+   "num": "周日004",
+   "league": "澳超",
+   "home": "西悉尼",
+   "away": "惠灵顿",
+   "date": "2026-12-13",
+   "time": "16:00",
+   "official": {
+    "H": 1.68,
+    "D": 3.7,
+    "A": 3.65
+   },
+   "books": {
+    "William Hill": {
+     "H": 1.85,
+     "D": 3.6,
+     "A": 3.6
+    },
+    "Bet365": {
+     "H": 1.85,
+     "D": 3.9,
+     "A": 3.7
+    },
+    "Marathonbet": {
+     "H": 1.88,
+     "D": 3.82,
+     "A": 3.55
+    },
+    "Betfair": {
+     "H": 1.85,
+     "D": 3.9,
+     "A": 3.8
+    },
+    "BetVictor": {
+     "H": 1.83,
+     "D": 3.9,
+     "A": 3.75
+    },
+    "Pinnacle": {
+     "H": 1.89,
+     "D": 3.98,
+     "A": 3.95
+    },
+    "SBO": {
+     "H": 1.86,
+     "D": 3.43,
+     "A": 3.32
+    },
+    "1xBet": {
+     "H": 1.95,
+     "D": 3.96,
+     "A": 3.68
+    },
+    "Betano": {
+     "H": 1.91,
+     "D": 4.05,
+     "A": 3.9
+    },
+    "Dafabet": {
+     "H": 1.93,
+     "D": 3.9,
+     "A": 3.8
+    }
+   },
+   "injuries_home": [
+    {
+     "player": "A. Pantazopoulos",
+     "type": "Missing Fixture",
+     "reason": "Hamstring Injury"
+    }
+   ],
+   "injuries_away": [
+    {
+     "player": "F. Conchie",
+     "type": "Missing Fixture",
+     "reason": "Inactive"
+    },
+    {
+     "player": "A. Kelly-Heald",
+     "type": "Missing Fixture",
+     "reason": "Concussion"
+    }
+   ],
+   "venue": "CommBank Stadium",
+   "referee": null,
+   "api_league": "A-League",
+   "api_country": "Australia",
+   "p_market": [
+    0.5119977863928843,
+    0.2395308952013044,
+    0.24847131840581127
+   ],
+   "p_model": [
+    0.5119977863928843,
+    0.23953089520130444,
+    0.2484713184058113
+   ],
+   "market_sd": [
+    0.008557087611367885,
+    0.004128627322370401,
+    0.006283031481775104
+   ],
+   "ev": {
+    "H": -0.1398437188599544,
+    "D": -0.11373568775517351,
+    "A": -0.09307968781878884
+   },
+   "contrib": {
+    "market": 0.0,
+    "injury": 0.0,
+    "rest": 0.0,
+    "form": 0.0,
+    "llm": 0.5
+   },
+   "llm_raw": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "raw_factors": {
+    "injury_diff": 1.0,
+    "rest_diff": null,
+    "form_diff": null
+   },
+   "divergence": 2.7755575615628914e-17,
+   "intel": {
+    "direction": "主胜",
+    "confidence": "中",
+    "basis": "阵型与对位：媒体预测西悉尼4-2-3-1（劳伦斯·托马斯；马达尼亚、费雷拉、巴里、卡卢乔；瑟盖特+西克卢纳；米拉诺维奇、迪皮齐奥、哈蒙德；博雷洛），迪皮齐奥站在对手两线之间；惠灵顿4-4-2（亨利·格雷；谢里丹、图伊洛马、卢卡斯·凯利-希尔德、麦加里；杜克、鲁弗、马克斯·安德森、长泽和树；杜兰、派珀），凤凰已连续5场排出完全相同的首发，门将与4名首发后卫近3场都踢满全场。天气/场地（这是本场唯一可能没被充分定价的变量）：比赛因预报白天达40℃被官方从当地时间17:00推迟到19:00（北京时间16:00），Stuff与新西兰媒体称开球时仍约38℃；凤凰主帅格里纳克明确说“这是家常便饭，我们做了很多年”，球队有高温训练室并调整了训练负荷，还把换人时机称为“一门艺术”——西悉尼上一场对珀斯控球70%、16脚射门，这种高压高控球在38℃下的体能成本远高于凤凰的低位+转换。位置含义：凤凰的伤停只有30号替补门将阿尔比·凯利-希尔德（脑震荡）与6号孔奇（未激活），都不在主力框架内；预计首发的中卫是18号卢卡斯·凯利-希尔德（与受伤的30号是两名不同球员），因此这两人缺阵对场上位置没有影响；西悉尼则是潘塔佐普洛斯（腿筋）与阿万·卢尔（腿筋）缺阵，中卫由费雷拉+巴里搭档。动机：第1对第2的榜首直接对话，西悉尼主场三战全胜、已打进10球，凤凰刚2-1胜阿德莱德联重返胜轨。",
+    "risk": "38℃下节奏会被压慢、失误集中出现在下半场体能临界点，凤凰只要靠派珀/杜兰的转换先入一球，西悉尼很可能陷入“控球多、射正少”（对珀斯16射只进1球）；高温下门将脱手与定位球概率上升，1-1或0-0比主胜更容易发生。",
+    "verify": "中卫（西悉尼费雷拉+巴里是否延续、凤凰18号卢卡斯·凯利-希尔德是否首发）、后腰（西悉尼瑟盖特+西克卢纳是否首发、凤凰鲁弗是否被轮换）、中锋（西悉尼博雷洛还是伊武槻，凤凰杜兰+派珀）",
+    "conflict": "api-football 把 A. Kelly-Heald(脑震荡) 记为主力伤停，实际凤凰有两名 Kelly-Heald：30号 Alby Kelly-Heald 是替补门将（澳超官方 Ins & Outs 明确列为 Unavailable），18号 Lukas Kelly-Heald 是主力中卫，出现在凤凰官方12/12公布的20人大名单和媒体预计首发里。F. Conchie(未激活)=6号 Fin Roa Conchie，同样不在主力框架。P. Pantazopoulos(腿筋) 与西悉尼官方公告完全一致，无冲突。",
+    "sources": [
+     {
+      "title": "Ins and Outs MW 8: Key midfielder returns ahead of Grand Final rematch｜A-Leagues 官方",
+      "url": "https://aleagues.com.au/news/news-aleague-men-ins-outs-matchweek-8/"
+     },
+     {
+      "title": "A-League Men Matchweek 8 Preview（含主帅 Greenacre 赛前发布会）｜Wellington Phoenix 官方",
+      "url": "https://wellingtonphoenix.com/news/a-league-men-matchweek-8-preview/"
+     },
+     {
+      "title": "Ins & Outs: Wanderers v Wellington｜Western Sydney Wanderers 官方",
+      "url": "https://wswanderersfc.com.au/news/ins-outs-wanderers-v-wellington-8/"
+     },
+     {
+      "title": "凤凰主帅：我们启用了高温训练室，帮助球员克服炎热比赛环境",
+      "url": "https://news.qq.com/rain/a/20261211A0ABV300"
+     },
+     {
+      "title": "赛事科普：惠灵顿凤凰5场首发不变，近3场先换下进攻球员",
+      "url": "https://news.qq.com/rain/a/20261213A06KBN00"
+     },
+     {
+      "title": "Wellington Phoenix's top-of-the-table clash delayed by two hours amid 40C Sydney forecast｜Stuff",
+      "url": "https://www.stuff.co.nz/sport/361069800/wellington-phoenixs-top-table-clash-delayed-two-hours-amid-40c-sydney-forecast"
+     }
+    ]
+   },
+   "form_home": {
+    "n": 4,
+    "pts": 12,
+    "gf": 5,
+    "ga": 2,
+    "last": "2026-12-05"
+   },
+   "form_away": null
+  },
+  {
+   "num": "周日005",
+   "league": "意甲",
+   "home": "拉齐奥",
+   "away": "罗马",
+   "date": "2026-12-13",
+   "time": "19:30",
+   "official": {
+    "H": 3.25,
+    "D": 3.4,
+    "A": 1.86
+   },
+   "books": {
+    "William Hill": {
+     "H": 3.1,
+     "D": 3.6,
+     "A": 2.05
+    },
+    "Bet365": {
+     "H": 3.5,
+     "D": 3.6,
+     "A": 2.05
+    },
+    "Marathonbet": {
+     "H": 3.62,
+     "D": 3.64,
+     "A": 2.08
+    },
+    "Betfair": {
+     "H": 3.6,
+     "D": 3.6,
+     "A": 2.05
+    },
+    "BetVictor": {
+     "H": 3.3,
+     "D": 3.7,
+     "A": 2.0
+    },
+    "Pinnacle": {
+     "H": 3.62,
+     "D": 3.62,
+     "A": 2.09
+    },
+    "SBO": {
+     "H": 3.01,
+     "D": 3.28,
+     "A": 2.03
+    },
+    "1xBet": {
+     "H": 3.68,
+     "D": 3.7,
+     "A": 2.11
+    },
+    "Betano": {
+     "H": 3.5,
+     "D": 3.55,
+     "A": 2.07
+    }
+   },
+   "injuries_home": [
+    {
+     "player": "F. Dele-Bashiru",
+     "type": "Missing Fixture",
+     "reason": "Red Card"
+    },
+    {
+     "player": "A. Furlanetto",
+     "type": "Missing Fixture",
+     "reason": "Knee Injury"
+    },
+    {
+     "player": "A. Marusic",
+     "type": "Missing Fixture",
+     "reason": "Muscle Injury"
+    },
+    {
+     "player": "J. Sutalo",
+     "type": "Missing Fixture",
+     "reason": "Muscle Injury"
+    },
+    {
+     "player": "N. Tavares",
+     "type": "Missing Fixture",
+     "reason": "Muscle Injury"
+    }
+   ],
+   "injuries_away": [
+    {
+     "player": "G. Mancini",
+     "type": "Missing Fixture",
+     "reason": "Ankle Injury"
+    },
+    {
+     "player": "L. Pellegrini",
+     "type": "Missing Fixture",
+     "reason": "Thigh Injury"
+    },
+    {
+     "player": "D. Rensch",
+     "type": "Missing Fixture",
+     "reason": "Muscle Injury"
+    },
+    {
+     "player": "D. S. Vasquez Llach",
+     "type": "Missing Fixture",
+     "reason": "Inactive"
+    },
+    {
+     "player": "Wesley Franca",
+     "type": "Missing Fixture",
+     "reason": "Groin Injury"
+    }
+   ],
+   "venue": "Stadio Olimpico",
+   "referee": "Fabio Maresca",
+   "api_league": "Serie A",
+   "api_country": "Italy",
+   "p_market": [
+    0.2704465009726715,
+    0.2622852714717028,
+    0.4672682275556257
+   ],
+   "p_model": [
+    0.27801163777709464,
+    0.26962211610948644,
+    0.4523662461134189
+   ],
+   "market_sd": [
+    0.009007906748009647,
+    0.005541107734017822,
+    0.006774061161515926
+   ],
+   "ev": {
+    "H": -0.09646217722444239,
+    "D": -0.08328480522774617,
+    "A": -0.15859878222904078
+   },
+   "contrib": {
+    "market": 0.0,
+    "injury": 0.0,
+    "rest": -0.0,
+    "form": 0.0,
+    "llm": 0.5
+   },
+   "llm_raw": [
+    0.04,
+    0.04,
+    -0.08
+   ],
+   "raw_factors": {
+    "injury_diff": 0.0,
+    "rest_diff": -3.0,
+    "form_diff": 3.0
+   },
+   "divergence": 0.01490198144220678,
+   "intel": {
+    "direction": "客胜",
+    "confidence": "低",
+    "basis": "位置含义（罗马防线三处换人）：曼奇尼右脚踝二度韧带损伤（可能需要手术）缺席，右中卫由巴莱尔迪顶替，与恩迪卡、埃尔莫索组成三中卫；伦施与韦斯利两名边卫同时伤缺，翼卫改由莫利纳（右）+卢利（左）出任，卢利是队内最年轻的一个，加斯佩里尼在发布会上亲口点名——等于右中卫和两侧翼卫全部换人，边路回追与三中卫横向补位是新组合。阵型对位：拉齐奥4-3-3（曼达斯；弗洛里亚尼、迪奥戈·莱特、普罗夫斯特高、塔瓦雷斯/佩德拉萨；弗拉泰西、贝拉希亚内、泰勒；伊萨克森、诺斯林、扎卡尼）对罗马3-4-2-1，迪巴拉+苏莱两个前腰站在拉齐奥单后腰贝拉希亚内身侧与中卫之间；拉齐奥两名边后卫都偏进攻，罗马翼卫压上后身后是空的；拉齐奥这边德勒-巴希鲁红牌停赛，泰勒和塔瓦雷斯伤愈复出直接回首发（泰勒的位置比塔瓦雷斯更稳，否则左后卫用佩德拉萨），马鲁西奇在替补席。修正依据（客胜-0.08、主+0.04、平+0.04）：罗马本季联赛至今没有直接任意球破门，加斯佩里尼自己称“这是极其糟糕的数据统计”，并承认博洛尼亚一战11个角球全部浪费、对葡萄牙体育那晚定位球“罚得相当糟糕”；德比这种大概率由一个定位球决定的比赛里，一个一年半没进过直接任意球、角球转化极差的队是可被低估的弱点。同时拉齐奥是本季意甲唯一不败的球队（36分独自领跑，上轮对亚特兰大两球落后追平），上一次出场是12/6，有整整一周备战；罗马12/9刚在欧战0-0踢完葡萄牙体育，12/20还要打尤文，且已连续两场未进球。动机：25年来首次两队同处前两名（拉齐奥36分第1、罗马33分第2）；加图索迎来带拉齐奥的第一场罗马德比，加斯佩里尼则明确说这不是“一战定乾坤”的比赛，后面打雅典AEK或里尔的欧战比赛可能更重要。",
+    "risk": "罗马一旦靠迪巴拉/苏莱在前腰位置接球转身（迪巴拉周六训练后状态良好，迪·马尔齐奥称其“强烈倾向首发”，这比早先媒体把他放替补的口径更新），拉齐奥单后腰贝拉希亚内身后会被连续打穿；加斯佩里尼此前带罗马两场德比全胜，客胜最可能的死法是0-1或1-2被罗马一次反击终结。",
+    "verify": "中卫（罗马是巴莱尔迪居右还是恩迪卡居中、埃尔莫索位置）、翼卫（罗马左翼卫是卢利还是安赫利尼奥——两家意媒口径冲突）、前腰（迪巴拉是否如迪·马尔齐奥所说首发，还是莫拉）",
+    "conflict": "api-football 记马鲁西奇(肌肉)为伤缺，但 Lazio 官方公布的大名单与 Football Italia 都显示马鲁西奇在列（预计替补席），而塔瓦雷斯已伤愈并有望首发——api-football 的“塔瓦雷斯(肌肉)”与赛前最新消息冲突。罗马方面 api-football 的曼奇尼(踝)、伦施(肌肉)、韦斯利(腹股沟)、佩莱格里尼(大腿) 与意媒一致。",
+    "sources": [
+     {
+      "title": "Lazio vs. Roma: Latest team news for massive Rome Derby showdown｜Football Italia",
+      "url": "https://football-italia.net/lazio-vs-roma-latest-team-news-rome-derby/"
+     },
+     {
+      "title": "Fantacalcio, le probabili formazioni di Lazio-Roma: Gattuso ritrova Taylor, Gasperini perde Mancini",
+      "url": "https://www.lottomatica.sport/news/calcio/fantacalcio/fantacalcio-le-probabili-formazioni-di-lazio-roma-gattuso-ritrova-taylor-gasperini-perde-mancini/"
+     },
+     {
+      "title": "Derby della Capitale, Dybala verso la titolarità: le ultime di formazione（引 Di Marzio）",
+      "url": "https://laroma24.it/campionato-campionato/derby-della-capitale-dybala-verso-la-titolarita-le-ultime-di-formazione"
+     },
+     {
+      "title": "加斯佩里尼：球队里很多人没踢过罗马德比？他们经历过大场面（赛前发布会第三部分）",
+      "url": "https://view.inews.qq.com/k/20261213A00SET00?no-redirect=1"
+     },
+     {
+      "title": "罗马德比前拉齐奥迎回两将，罗马曼奇尼韦斯利缺阵（编译自TuttoMercatoWeb）",
+      "url": "https://m.dongqiudi.com/xinwen/411513"
+     },
+     {
+      "title": "È vigilia di derby: la Lazio chiama i suoi, ecco la lista completa!（拉齐奥本场大名单）",
+      "url": "https://www.laziochannel.it/2026/12/e-vigilia-di-derby-la-lazio-chiama-i-suoi-ecco-la-lista-completa"
+     }
+    ]
+   },
+   "form_home": {
+    "n": 5,
+    "pts": 13,
+    "gf": 13,
+    "ga": 7,
+    "last": "2026-12-06"
+   },
+   "form_away": {
+    "n": 5,
+    "pts": 10,
+    "gf": 10,
+    "ga": 4,
+    "last": "2026-12-09"
+   }
+  },
+  {
+   "num": "周日006",
+   "league": "西甲",
+   "home": "马竞",
+   "away": "巴伦西亚",
+   "date": "2026-12-13",
+   "time": "21:00",
+   "official": {
+    "H": 1.21,
+    "D": 4.95,
+    "A": 9.0
+   },
+   "books": {
+    "William Hill": {
+     "H": 1.36,
+     "D": 4.75,
+     "A": 8.0
+    },
+    "Bet365": {
+     "H": 1.33,
+     "D": 5.25,
+     "A": 8.5
+    },
+    "Marathonbet": {
+     "H": 1.36,
+     "D": 5.05,
+     "A": 9.1
+    },
+    "Betfair": {
+     "H": 1.33,
+     "D": 5.0,
+     "A": 9.0
+    },
+    "BetVictor": {
+     "H": 1.33,
+     "D": 4.6,
+     "A": 8.0
+    },
+    "Pinnacle": {
+     "H": 1.38,
+     "D": 5.25,
+     "A": 8.42
+    },
+    "SBO": {
+     "H": 1.3,
+     "D": 4.56,
+     "A": 7.72
+    },
+    "1xBet": {
+     "H": 1.4,
+     "D": 5.2,
+     "A": 9.35
+    },
+    "Betano": {
+     "H": 1.39,
+     "D": 5.1,
+     "A": 9.0
+    }
+   },
+   "injuries_home": [
+    {
+     "player": "J. Alvarez",
+     "type": "Missing Fixture",
+     "reason": "Foot Injury"
+    },
+    {
+     "player": "A. Baena",
+     "type": "Missing Fixture",
+     "reason": "Groin Injury"
+    },
+    {
+     "player": "A. Lookman",
+     "type": "Missing Fixture",
+     "reason": "Knee Injury"
+    },
+    {
+     "player": "C. Romero",
+     "type": "Missing Fixture",
+     "reason": "Personal Reasons"
+    },
+    {
+     "player": "A. Sorloth",
+     "type": "Missing Fixture",
+     "reason": "Calf Injury"
+    }
+   ],
+   "injuries_away": [
+    {
+     "player": "S. Canos",
+     "type": "Missing Fixture",
+     "reason": "Knee Injury - ACL"
+    },
+    {
+     "player": "A. Dieng",
+     "type": "Missing Fixture",
+     "reason": "Hamstring Injury"
+    },
+    {
+     "player": "D. Lopez",
+     "type": "Missing Fixture",
+     "reason": "Knee Injury"
+    },
+    {
+     "player": "K. van Oevelen",
+     "type": "Missing Fixture",
+     "reason": "Knee Injury"
+    },
+    {
+     "player": "J. Vazquez",
+     "type": "Missing Fixture",
+     "reason": "Muscle Injury"
+    }
+   ],
+   "venue": "Riyadh Air Metropolitano",
+   "referee": "Isidro Diaz de Mera Escuderos",
+   "api_league": "La Liga",
+   "api_country": "Spain",
+   "p_market": [
+    0.7182652857314595,
+    0.18132430595838028,
+    0.10041040831016025
+   ],
+   "p_model": [
+    0.702843033687442,
+    0.19125005882648866,
+    0.10590690748606922
+   ],
+   "market_sd": [
+    0.007781347061068595,
+    0.005001602874868795,
+    0.005777525382373274
+   ],
+   "ev": {
+    "H": -0.14955992923819517,
+    "D": -0.0533122088088811,
+    "A": -0.046837832625376996
+   },
+   "contrib": {
+    "market": 0.0,
+    "injury": 0.0,
+    "rest": 0.0,
+    "form": -0.0,
+    "llm": 0.5
+   },
+   "llm_raw": [
+    -0.1,
+    0.05,
+    0.05
+   ],
+   "raw_factors": {
+    "injury_diff": 0.0,
+    "rest_diff": 7.0,
+    "form_diff": -2.0
+   },
+   "divergence": 0.015422252044017482,
+   "intel": {
+    "direction": "主胜",
+    "confidence": "中",
+    "basis": "西蒙尼在赛前发布会明确表态：阿瑙·奥尔蒂斯可能打左路、B队小将多梅内奇进替补席、乔纳森·大卫肯定出场；而马竞官方大名单里锋线只有大卫和多梅内奇两人——阿尔瓦雷斯（脚部挫伤）、索尔洛特两名正印中锋加巴埃纳（肌肉伤缺到2027年）、卢克曼两名左路攻击手同时缺阵，意味着4-4-2的第二前锋只能由边锋或前腰（Kang In / Giuliano）客串，禁区里失去双支点，左路交给本季7次出场0球0助、8月19日以来从未首发的奥尔蒂斯。位置含义之外还有对位：瓦伦西亚官方大名单锋线齐整（丹朱马、乌马尔·萨迪克、雨果·杜罗、丹尼·拉巴），且阿吉雷治下近5个客场4胜1平、近3个客场（埃尔切、巴列卡诺、赫塔费）全胜且一球未失，是西甲第5好的客场队（7个客场13分）。马竞近3场正赛丢9球（对贝蒂斯一场丢6球），周三刚在埃因霍温客场1-1。综合：主胜仍是最大概率，但市场71.8%的主胜价未见充分反映四名攻击手同时缺阵、只剩一名正印中锋这一组合，故给 H -0.10、D/A 各 +0.05。",
+    "risk": "大卫一旦被瓦伦西亚中卫（Copete / Diakhaby / Tárrega）缠住，马竞就没有第二个能站在禁区里抢点的人，进攻退化成边路传中加定位球；瓦伦西亚只要先进球，以其客场防守效率就能拖成0-0或1-1。",
+    "verify": "中锋（大卫是否单箭头，第二前锋是边锋客串还是多梅内奇）/ 左路边锋（奥尔蒂斯是否如西蒙尼所言首发）/ 中卫组合（罗梅罗是否与勒诺尔芒或汉茨科搭档）",
+    "conflict": "api-football 列马竞 C. Romero（个人原因）缺阵，但马竞官方大名单已含 ROMERO（此前因伤缺阵、欧冠对埃因霍温因个人事务未入选，现已复出）；api 列瓦伦西亚 K. van Oevelen（膝）缺阵，但瓦伦西亚官方大名单含 Van Oevelen（门将）；api 未列 Foulquier，但他同样在官方名单内（周五未参加合练）。",
+    "sources": [
+     {
+      "title": "Los citados para el Atleti-Valencia CF（马竞官方大名单）",
+      "url": "https://www.atleticodemadrid.com/convocatorias/los-citados-para-el-atleti-valencia-cf"
+     },
+     {
+      "title": "Arnau Ortiz apunta al once contra el Valencia（EFE/DAZN，西蒙尼赛前发布会）",
+      "url": "https://www.dazn.com/es-ES/news/futbol/arnau-ortiz-apunta-al-once-contra-el-valencia/19u78hziqog5l1tu4xckrkhdt5"
+     },
+     {
+      "title": "马竞主场迎瓦伦西亚，四名攻击手伤缺；瓦伦西亚客场五轮不败（马卡报/腾讯）",
+      "url": "https://news.qq.com/rain/a/20261213A04YYP00"
+     },
+     {
+      "title": "Atlético de Madrid vs Valencia: previa, predicciones y alineaciones（SI）",
+      "url": "https://www.si.com/es-us/atletico-de-madrid-vs-valencia-previa-predicciones-y-alineaciones"
+     },
+     {
+      "title": "PRÈVIA | ATLÈTIC DE MADRID - VALENCIA CF（瓦伦西亚官网赛前预览）",
+      "url": "https://www.valenciacf.com/va/17970785263372090"
+     },
+     {
+      "title": "马竞公布对阵瓦伦西亚名单：四将缺阵，罗梅罗回归",
+      "url": "https://www.ppsports.com/article/news/2673748.html"
+     }
+    ]
+   },
+   "form_home": {
+    "n": 5,
+    "pts": 6,
+    "gf": 12,
+    "ga": 11,
+    "last": "2026-12-10"
+   },
+   "form_away": {
+    "n": 5,
+    "pts": 8,
+    "gf": 5,
+    "ga": 5,
+    "last": "2026-11-29"
+   }
+  },
+  {
+   "num": "周日007",
+   "league": "荷甲",
+   "home": "格罗宁根",
+   "away": "费耶诺德",
+   "date": "2026-12-13",
+   "time": "21:30",
+   "official": {
+    "H": 3.12,
+    "D": 3.8,
+    "A": 1.8
+   },
+   "books": {
+    "William Hill": {
+     "H": 3.25,
+     "D": 3.75,
+     "A": 1.95
+    },
+    "Bet365": {
+     "H": 3.5,
+     "D": 3.9,
+     "A": 1.95
+    },
+    "Marathonbet": {
+     "H": 3.4,
+     "D": 3.92,
+     "A": 1.9
+    },
+    "Betfair": {
+     "H": 3.3,
+     "D": 4.0,
+     "A": 1.91
+    },
+    "BetVictor": {
+     "H": 3.2,
+     "D": 3.9,
+     "A": 2.0
+    },
+    "Pinnacle": {
+     "H": 3.31,
+     "D": 4.1,
+     "A": 2.04
+    },
+    "SBO": {
+     "H": 2.95,
+     "D": 3.52,
+     "A": 1.98
+    },
+    "1xBet": {
+     "H": 3.51,
+     "D": 4.04,
+     "A": 1.96
+    },
+    "Betano": {
+     "H": 3.3,
+     "D": 3.95,
+     "A": 2.02
+    }
+   },
+   "injuries_home": [
+    {
+     "player": "M. Csinger",
+     "type": "Missing Fixture",
+     "reason": "Inactive"
+    },
+    {
+     "player": "T. Hernes",
+     "type": "Missing Fixture",
+     "reason": "Injury"
+    },
+    {
+     "player": "R. Janse",
+     "type": "Missing Fixture",
+     "reason": "Knee Injury - ACL"
+    },
+    {
+     "player": "M. Jeng",
+     "type": "Missing Fixture",
+     "reason": "Leg Injury"
+    },
+    {
+     "player": "D. van der Werff",
+     "type": "Questionable",
+     "reason": "Injury"
+    }
+   ],
+   "injuries_away": [
+    {
+     "player": "T. Beelen",
+     "type": "Missing Fixture",
+     "reason": "Broken Leg"
+    },
+    {
+     "player": "J. Bos",
+     "type": "Missing Fixture",
+     "reason": "Knee Injury"
+    },
+    {
+     "player": "A. Hadj Moussa",
+     "type": "Missing Fixture",
+     "reason": "Inactive"
+    },
+    {
+     "player": "B. Nieuwkoop",
+     "type": "Missing Fixture",
+     "reason": "Knee Injury"
+    },
+    {
+     "player": "J. St. Juste",
+     "type": "Missing Fixture",
+     "reason": "Leg Injury"
+    },
+    {
+     "player": "T. Wessels",
+     "type": "Missing Fixture",
+     "reason": "Knee Injury"
+    },
+    {
+     "player": "T. Kraaijeveld",
+     "type": "Questionable",
+     "reason": "Injury"
+    },
+    {
+     "player": "D. Slory",
+     "type": "Questionable",
+     "reason": "Injury"
+    }
+   ],
+   "venue": "Hitachi Capital Mobility Stadion",
+   "referee": "Sander van der Eijk",
+   "api_league": "Eredivisie",
+   "api_country": "Netherlands",
+   "p_market": [
+    0.2805471648129073,
+    0.2334422552193656,
+    0.4860105799677271
+   ],
+   "p_model": [
+    0.28054716481290726,
+    0.23344225521936562,
+    0.4860105799677271
+   ],
+   "market_sd": [
+    0.00954031056213542,
+    0.005044659880928383,
+    0.011688792316532507
+   ],
+   "ev": {
+    "H": -0.1246928457837293,
+    "D": -0.1129194301664107,
+    "A": -0.1251809560580912
+   },
+   "contrib": {
+    "market": 0.0,
+    "injury": 0.0,
+    "rest": -0.0,
+    "form": 0.0,
+    "llm": 0.5
+   },
+   "llm_raw": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "raw_factors": {
+    "injury_diff": 3.0,
+    "rest_diff": -4.0,
+    "form_diff": 1.0
+   },
+   "divergence": 5.551115123125783e-17,
+   "intel": {
+    "direction": "客胜",
+    "confidence": "低",
+    "basis": "费耶诺德周二刚在挪威客场2-3负维京、各项赛事10场不胜创队史纪录，但客场联赛5胜1平2负、进24失13，xG口径（36.4 xGF / 16.2 xGA）本应拿到33分而实际只有26分——市场48.6%的客胜价与这组客场数据基本一致。位置含义在后防：纽文科普、圣朱斯特、贝伦、博斯全伤，后防只剩里德（右后卫）+渡边刚/克拉伊费尔德+马莫尔+哈维·洛佩斯，克拉伊费尔德对维京25分钟就被换下（VoetbalPrimeur与1908认为渡边刚顶替，Eurosport仍预测克拉伊费尔德首发），中卫组合本身就是临场变量；中前场三家媒体预测互相矛盾（VoetbalPrimeur：瓦伦特+范豪特+塔格哈利内、哈吉·穆萨/费里/尼尔森；1908：泽希埃尔首发、瓦伦特推到前场；Eurosport：斯泰恩+莫德+塔格哈利内、申肯/费里/瓦伦特），唯一稳定的是费里打9号位（乌达已转会里尔），而7球的哈吉·穆萨能否出场说法不一。格罗宁根门将瓦森与中卫哈特博尔解禁复出、可能沿用对特尔斯达1-1的原班首发（施罗伊德斯打右后卫、普林斯打左后卫），吕克延承认进球容易但防守组织必须改善（主场8场丢18球、7场双方进球）。这些都是公开且大概率已被定价的信息，故 logit_adj 全 0。",
+    "risk": "费耶诺德一旦先丢球，以球队当前心理状态加周中欧战失利的体能残留，最容易演成1-1（格罗宁根近两场联赛都是1-1，且近13次在格罗宁根交手多数以平局收场）。",
+    "verify": "费耶诺德中卫（渡边刚还是克拉伊费尔德与马莫尔搭档）/ 费耶诺德右翼（哈吉·穆萨是否首发，缺阵则17岁申肯顶上）/ 费耶诺德中场三人（瓦伦特留在中场还是被推到前场）",
+    "conflict": "api-football 列 Hadj Moussa（未激活）缺阵，但1908与VoetbalPrimeur称其已康复并回到首发，Eurosport列为疑问、FotMob列为伤缺；api 列 Kraaijeveld（伤）缺阵，但Eurosport预测其首发中卫、1908称其对维京被提前换下属战术原因；api 列 van der Werff（伤）缺阵，但Eurosport预测 David van der Werff 首发边锋（FotMob预测昂德雷卡）；api 未列格罗宁根的 R. Janse，Eurosport注明其为长期伤缺的门将。",
+    "sources": [
+     {
+      "title": "MATCHDAY • Feyenoord krijgt tegen geplaagd Groningen nieuwe kans om uit crisis te kruipen（1908）",
+      "url": "https://1908.nl/artikelen/matchday-feyenoord-krijgt-tegen-geplaagd-groningen-nieuwe-kans-om-uit-crisis-te-kruipen"
+     },
+     {
+      "title": "'Vermoedelijke basiself Feyenoord: twee wijzigingen in Groningen'（FCGFans/VoetbalPrimeur）",
+      "url": "https://www.fcgfans.nl/vermoedelijke-basiself-feyenoord-twee-wijzigingen-in-groningen/"
+     },
+     {
+      "title": "Groningen vs Feyenoord voorspelling, tips en odds（Eurosport，含双方预测首发与伤停）",
+      "url": "https://www.eurosport.nl/weddenschappen/voorspellingen/groningen-vs-feyenoord-voorspelling-tips-en-odds-13-12-26/"
+     },
+     {
+      "title": "Lukkien voert ingrijpende wissel door: 'Dat heb ik hem gezegd'（吕克延发布会）",
+      "url": "https://www.fcgfans.nl/lukkien-voert-wissel-door-als-club-hebben-wij-een-verplichting/"
+     },
+     {
+      "title": "FC Groningen vs Feyenoord - predicted lineups（FotMob）",
+      "url": "https://www.fotmob.com/matches/fc-groningen-vs-feyenoord/2yg5rp"
+     }
+    ]
+   },
+   "form_home": {
+    "n": 5,
+    "pts": 4,
+    "gf": 9,
+    "ga": 14,
+    "last": "2026-12-05"
+   },
+   "form_away": {
+    "n": 5,
+    "pts": 3,
+    "gf": 3,
+    "ga": 9,
+    "last": "2026-12-09"
+   }
+  },
+  {
+   "num": "周日008",
+   "league": "英超",
+   "home": "阿森纳",
+   "away": "伯恩茅斯",
+   "date": "2026-12-13",
+   "time": "22:00",
+   "official": {
+    "H": 1.43,
+    "D": 3.9,
+    "A": 5.45
+   },
+   "books": {
+    "William Hill": {
+     "H": 1.62,
+     "D": 3.8,
+     "A": 5.0
+    },
+    "Bet365": {
+     "H": 1.6,
+     "D": 3.9,
+     "A": 5.5
+    },
+    "Marathonbet": {
+     "H": 1.65,
+     "D": 4.1,
+     "A": 5.5
+    },
+    "Betfair": {
+     "H": 1.62,
+     "D": 4.0,
+     "A": 5.5
+    },
+    "BetVictor": {
+     "H": 1.62,
+     "D": 3.9,
+     "A": 5.0
+    },
+    "Pinnacle": {
+     "H": 1.67,
+     "D": 4.09,
+     "A": 5.29
+    },
+    "SBO": {
+     "H": 1.63,
+     "D": 3.49,
+     "A": 4.41
+    },
+    "1xBet": {
+     "H": 1.68,
+     "D": 4.16,
+     "A": 5.59
+    },
+    "Betano": {
+     "H": 1.7,
+     "D": 4.15,
+     "A": 5.2
+    }
+   },
+   "injuries_home": [
+    {
+     "player": "B. Saka",
+     "type": "Missing Fixture",
+     "reason": "Thigh Injury"
+    }
+   ],
+   "injuries_away": [
+    {
+     "player": "J. Araujo",
+     "type": "Missing Fixture",
+     "reason": "Thigh Injury"
+    },
+    {
+     "player": "J. Sanchez",
+     "type": "Missing Fixture",
+     "reason": "Ankle Injury"
+    },
+    {
+     "player": "A. Toth",
+     "type": "Missing Fixture",
+     "reason": "Muscle Injury"
+    }
+   ],
+   "venue": "Emirates Stadium",
+   "referee": "Andrew Madley",
+   "api_league": "Premier League",
+   "api_country": "England",
+   "p_market": [
+    0.5909686957228236,
+    0.23480957397187105,
+    0.1742217303053054
+   ],
+   "p_model": [
+    0.6018001398108843,
+    0.22859164701805965,
+    0.16960821317105604
+   ],
+   "market_sd": [
+    0.008868242715225759,
+    0.0028681848704509814,
+    0.007327285491802371
+   ],
+   "ev": {
+    "H": -0.13942580007043548,
+    "D": -0.10849257662956735,
+    "A": -0.07563523821774454
+   },
+   "contrib": {
+    "market": 0.0,
+    "injury": 0.0,
+    "rest": -0.0,
+    "form": 0.0,
+    "llm": 0.5
+   },
+   "llm_raw": [
+    0.06,
+    -0.03,
+    -0.03
+   ],
+   "raw_factors": {
+    "injury_diff": 2.0,
+    "rest_diff": -4.0,
+    "form_diff": 2.0
+   },
+   "divergence": 0.010831444088060693,
+   "intel": {
+    "direction": "主胜",
+    "confidence": "中",
+    "basis": "阿森纳官网确认祖比门迪已恢复训练、可能出场（阿尔特塔原话：在我看来他可以上场），萨卡是唯一伤情隐患、仍需一周到十天才恢复训练；但媒体预测首发仍是吉马良斯+赖斯双后腰、厄德高前腰、马杜埃凯顶替萨卡右路、约克雷斯顶替哈弗茨，即祖比门迪回来也未必直接首发，右路仍是无萨卡版本。伯恩茅斯的对位漏洞在右后卫：阿劳霍（大腿）与胡安卢·桑切斯（踝韧带损伤、长期伤缺）双双缺阵，媒体预测由34岁的亚当·史密斯打右后卫，对位阿森纳左路（卡拉菲奥里+措利斯），这是客队最薄弱的一条边；叠加他们周四刚在主场2-3被比尔森逆转（两度领先后被翻盘），三天后就要客场作战，罗斯自己也说每支球队都要决定谁在哪场踢。阿森纳主场6战拿16分（16/18）是英超最佳主场战绩，但已连续4轮英超战平、周中主场负皇马。综合：市场59.1%的主胜价已反映阿森纳的低迷，但伯恩茅斯右后卫缺口加周四欧联消耗属于对位与体能层面的边际信息，故给 H +0.06。",
+    "risk": "阿森纳的平局惯性（近4轮英超全平）加伯恩茅斯近两次作客酋长球场全胜的记录，一旦先丢球，阿森纳很难逆转；萨卡缺阵使右路突破力下降，厄德高被针对性封堵时容易退化成横向倒脚。",
+    "verify": "阿森纳双后腰（祖比门迪是否直接首发，还是吉马良斯+赖斯）/ 阿森纳右翼（马杜埃凯还是道曼）/ 伯恩茅斯右后卫（亚当·史密斯还是其他人选）",
+    "conflict": "api-football 列 A. Toth（肌肉）缺阵，阿森纳官网称其接受腿筋手术后需缺阵数月；api 未列祖比门迪，与官网称萨卡是唯一伤病隐患的说法一致。",
+    "sources": [
+     {
+      "title": "Preview: Arsenal v Bournemouth（阿森纳官网，含发布会与战术）",
+      "url": "https://www.arsenal.com/news/preview-arsenal-v-bournemouth-adIcP1V5i97u"
+     },
+     {
+      "title": "Arsenal vs Bournemouth Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats",
+      "url": "https://thehardtackle.com/round-up/2026/12/13/arsenal-vs-bournemouth-preview-prediction-probable-lineups-tactics-team-news-key-stats/"
+     },
+     {
+      "title": "Jadwal Arsenal Vs Bournemouth: Tekad Arteta Akhiri Periode 36 Hari Tanpa Kemenangan（Kompas）",
+      "url": "https://bola.kompas.com/read/2026/12/13/08300348/jadwal-arsenal-vs-bournemouth-tekad-arteta-akhiri-periode-36-hari-tanpa?page=2"
+     },
+     {
+      "title": "阿森纳迎战伯恩茅斯前，萨卡伤缺祖比门迪或复出",
+      "url": "https://m.dongqiudi.com/xinwen/411363"
+     }
+    ]
+   },
+   "form_home": {
+    "n": 5,
+    "pts": 11,
+    "gf": 7,
+    "ga": 7,
+    "last": "2026-12-07"
+   },
+   "form_away": {
+    "n": 5,
+    "pts": 9,
+    "gf": 8,
+    "ga": 7,
+    "last": "2026-12-11"
+   }
+  },
+  {
+   "num": "周日009",
+   "league": "英超",
+   "home": "桑德兰",
+   "away": "诺丁汉",
+   "date": "2026-12-13",
+   "time": "22:00",
+   "official": {
+    "H": 3.5,
+    "D": 2.9,
+    "A": 1.97
+   },
+   "books": {
+    "William Hill": {
+     "H": 3.6,
+     "D": 3.0,
+     "A": 2.1
+    },
+    "Bet365": {
+     "H": 3.9,
+     "D": 3.1,
+     "A": 2.15
+    },
+    "Marathonbet": {
+     "H": 3.76,
+     "D": 3.22,
+     "A": 2.14
+    },
+    "Betfair": {
+     "H": 3.9,
+     "D": 3.1,
+     "A": 2.15
+    },
+    "BetVictor": {
+     "H": 3.6,
+     "D": 3.13,
+     "A": 2.1
+    },
+    "Pinnacle": {
+     "H": 3.89,
+     "D": 3.18,
+     "A": 2.17
+    },
+    "SBO": {
+     "H": 3.29,
+     "D": 2.87,
+     "A": 2.09
+    },
+    "1xBet": {
+     "H": 3.86,
+     "D": 3.31,
+     "A": 2.2
+    },
+    "Betano": {
+     "H": 3.8,
+     "D": 3.05,
+     "A": 2.18
+    }
+   },
+   "injuries_home": [
+    {
+     "player": "D. Ballard",
+     "type": "Missing Fixture",
+     "reason": "Muscle Injury"
+    },
+    {
+     "player": "E. Le Fee",
+     "type": "Missing Fixture",
+     "reason": "Muscle Injury"
+    },
+    {
+     "player": "T. Meunier",
+     "type": "Missing Fixture",
+     "reason": "Red Card"
+    },
+    {
+     "player": "R. Mundle",
+     "type": "Missing Fixture",
+     "reason": "Knee Injury"
+    },
+    {
+     "player": "G. Xhaka",
+     "type": "Missing Fixture",
+     "reason": "Calf Injury"
+    },
+    {
+     "player": "O. Alderete",
+     "type": "Questionable",
+     "reason": "Illness"
+    },
+    {
+     "player": "N. Sadiki",
+     "type": "Questionable",
+     "reason": "Calf Injury"
+    }
+   ],
+   "injuries_away": [
+    {
+     "player": "N. Dominguez",
+     "type": "Missing Fixture",
+     "reason": "Muscle Injury"
+    },
+    {
+     "player": "J. McAtee",
+     "type": "Missing Fixture",
+     "reason": "Muscle Injury"
+    },
+    {
+     "player": "N. Savona",
+     "type": "Missing Fixture",
+     "reason": "Knee Injury"
+    },
+    {
+     "player": "Igor Jesus",
+     "type": "Questionable",
+     "reason": "Illness"
+    }
+   ],
+   "venue": "Stadium of Light",
+   "referee": "Robert Jones",
+   "api_league": "Premier League",
+   "api_country": "England",
+   "p_market": [
+    0.24844370833164128,
+    0.3035866971004115,
+    0.44796959456794727
+   ],
+   "p_model": [
+    0.2421433822626292,
+    0.29886171438589676,
+    0.458994903351474
+   ],
+   "market_sd": [
+    0.005613143195050381,
+    0.004929923064074511,
+    0.004830505546019193
+   ],
+   "ev": {
+    "H": -0.1524981620807978,
+    "D": -0.1333010282808994,
+    "A": -0.09578004039759613
+   },
+   "contrib": {
+    "market": 0.0,
+    "injury": -0.0,
+    "rest": 0.0,
+    "form": -0.0,
+    "llm": 0.5
+   },
+   "llm_raw": [
+    -0.04,
+    -0.02,
+    0.06
+   ],
+   "raw_factors": {
+    "injury_diff": -3.0,
+    "rest_diff": 7.0,
+    "form_diff": -6.0
+   },
+   "divergence": 0.011025308783526755,
+   "intel": {
+    "direction": "客胜",
+    "confidence": "低",
+    "basis": "桑德兰中轴被抽空：扎卡（小腿）、勒费（肌肉）、巴拉德（腿筋）、芒德尔（半月板）确定缺阵，穆尼耶停赛，萨迪基周四在圣西罗第8分钟就受伤离场（勒布里斯称两三场前被踢到、一直带伤踢，现在不行了，诊断待定），双后腰只能由阿霍卡+里格（footby.one称里格本季尚未出场）或休姆客串，右后卫由中卫穆基勒顶替穆尼耶。对位上这正好撞上森林3-4-2-1的双前腰：吉布斯-怀特+恩多耶站在德拉普身后，专打桑德兰临时双后腰两侧的身后空间；德拉普已解禁复出（周五发布会确认），伊戈尔·热苏斯因发烧将缺阵，森林锋线完整，后防三中卫（库尼亚/米伦科维奇/穆里略）已连续5场同一套。桑德兰周四刚在米兰0-3输球、三天后回主场，勒布里斯赛后明说我们的选项更少了。综合：市场44.8%的客胜价已把森林定为热门，但桑德兰临时中场加周四欧战消耗的叠加属于边际信息，故给 A +0.06；因森林客场并不强（近两个客场1-1赫尔城、0-2伯恩茅斯），只给小幅修正。",
+    "risk": "桑德兰主场防守效率高（近5场联赛3次零封），一旦拖成低比分僵局，1-1或0-0比任何一边赢球都更像；德拉普若不复出或状态未恢复，森林9号位真空同样可能整场打不出射门。",
+    "verify": "桑德兰双后腰（萨迪基或迪亚拉能否赶上，否则阿霍卡+里格）/ 桑德兰右后卫（穆基勒是否继续客串）/ 森林中锋（德拉普是否首发）",
+    "conflict": "api-football 列 Sadiki（小腿）缺阵，但勒布里斯称其为膝盖被踢伤且诊断未出，footby.one列为疑问，Squawka与FotMob仍把他排进预测首发；api 未列迪亚拉与布罗贝伊，但英超官网称迪亚拉本周已恢复完整训练、勒布里斯暗示布罗贝伊可能出场；Squawka称德拉普停赛，与英超官网及发布会德拉普解禁复出的说法矛盾，应以后者为准。",
+    "sources": [
+     {
+      "title": "Preview: Sunderland host Nottingham Forest（英超官网）",
+      "url": "https://www.premierleague.com/en/news/4790727/preview-sunderland-host-nottingham-forest"
+     },
+     {
+      "title": "Sunderland vs Nottingham Forest Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats",
+      "url": "https://www.footby.one/en/news/post/2026-12-12-sunderland-vs-nottingham-forest-preview-prediction-probable-lineups-tactics-team-news--key-stats"
+     },
+     {
+      "title": "Sunderland v Forest injury news: Brobbey boost（dave.sport）",
+      "url": "https://dave.sport/news/sunderland-v-forest-injury-news-2026/"
+     },
+     {
+      "title": "Le Bris: Sunderland defeat to AC Milan 'painful'（ESPN，萨迪基伤情）",
+      "url": "https://africa.espn.com/football/story/_/id/50746325/regis-le-bris-sunderland-ac-milan-painful"
+     },
+     {
+      "title": "Sunderland vs Nottingham Forest Prediction, Stats & Lineups（Squawka）",
+      "url": "https://www.squawka.com/us/news/match-preview-sunderland-vs-nottingham-forest-13-12-26-premier-league/"
+     }
+    ]
+   },
+   "form_home": {
+    "n": 5,
+    "pts": 3,
+    "gf": 3,
+    "ga": 8,
+    "last": "2026-12-11"
+   },
+   "form_away": {
+    "n": 5,
+    "pts": 9,
+    "gf": 7,
+    "ga": 8,
+    "last": "2026-12-03"
+   }
+  },
+  {
+   "num": "周日010",
+   "league": "法甲",
+   "home": "洛里昂",
+   "away": "里尔",
+   "date": "2026-12-13",
+   "time": "22:00",
+   "official": {
+    "H": 2.81,
+    "D": 2.9,
+    "A": 2.28
+   },
+   "books": {
+    "William Hill": {
+     "H": 2.9,
+     "D": 3.1,
+     "A": 2.45
+    },
+    "Bet365": {
+     "H": 3.0,
+     "D": 3.1,
+     "A": 2.5
+    },
+    "Marathonbet": {
+     "H": 3.04,
+     "D": 3.18,
+     "A": 2.5
+    },
+    "Betfair": {
+     "H": 3.1,
+     "D": 3.1,
+     "A": 2.45
+    },
+    "BetVictor": {
+     "H": 2.88,
+     "D": 3.1,
+     "A": 2.4
+    },
+    "Pinnacle": {
+     "H": 3.04,
+     "D": 3.19,
+     "A": 2.58
+    },
+    "SBO": {
+     "H": 2.77,
+     "D": 2.95,
+     "A": 2.32
+    },
+    "1xBet": {
+     "H": 3.12,
+     "D": 3.26,
+     "A": 2.57
+    },
+    "Betano": {
+     "H": 3.0,
+     "D": 3.2,
+     "A": 2.5
+    }
+   },
+   "injuries_home": [
+    {
+     "player": "N. Adjei",
+     "type": "Missing Fixture",
+     "reason": "Foot Injury"
+    }
+   ],
+   "injuries_away": [
+    {
+     "player": "H. Igamane",
+     "type": "Missing Fixture",
+     "reason": "Knee Injury - ACL"
+    },
+    {
+     "player": "T. Nianzou",
+     "type": "Missing Fixture",
+     "reason": "Leg Injury"
+    },
+    {
+     "player": "T. Santos",
+     "type": "Missing Fixture",
+     "reason": "Knee Injury - ACL"
+    }
+   ],
+   "venue": "Stade du Moustoir",
+   "referee": "Jeremy Stinat",
+   "api_league": "Ligue 1",
+   "api_country": "France",
+   "p_market": [
+    0.3148302431236894,
+    0.30146383256821657,
+    0.3837059243080941
+   ],
+   "p_model": [
+    0.31483024312368935,
+    0.30146383256821657,
+    0.383705924308094
+   ],
+   "market_sd": [
+    0.005106107225256788,
+    0.003440086344439563,
+    0.004399910566990985
+   ],
+   "ev": {
+    "H": -0.11532701682243296,
+    "D": -0.12575488555217196,
+    "A": -0.12515049257754574
+   },
+   "contrib": {
+    "market": 0.0,
+    "injury": 0.0,
+    "rest": -0.0,
+    "form": -0.0,
+    "llm": 0.5
+   },
+   "llm_raw": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "raw_factors": {
+    "injury_diff": 2.0,
+    "rest_diff": -4.0,
+    "form_diff": -6.0
+   },
+   "divergence": 5.551115123125783e-17,
+   "intel": {
+    "direction": "不确定",
+    "confidence": "低",
+    "basis": "里尔伤停的位置含义最清楚：桑托斯（右后卫，ACL，本季报销）自10月初受伤后右路就没有正印边后卫，安切洛蒂把两名中卫改造成右后卫（23岁的恩戈伊、18岁的戈菲），他周六发布会说我们找到了解决办法、球员表现不错，但同一报道也承认两人都提供不了正印边后卫的进攻贡献；尼昂祖（大腿，预计1月3日对斯特拉斯堡复出）缺阵后中卫组合是阿莱士桑德罗+科西耶。媒体预测里尔4-1-4-1（奥泽尔；佩罗、科西耶、阿莱士桑德罗、恩戈伊；本塔莱布；迪亚乌内、安德烈、哈拉尔德松、穆卡乌；乌达），洛里昂3-4-2-1（姆沃戈；图雷、塔尔比、库兹米奇；勒布里斯、卡迪乌、阿沃姆、登博·西拉；法耶、马肯戈；科内）。对位关系：洛里昂两名10号（法耶、马肯戈）在科内身后，正对里尔单后腰本塔莱布身前、四中场身后的空间；里尔右路是改造中卫加边锋迪亚乌内，宽度和回追都吃亏。不过洛里昂唯一伤员阿杰伊是中卫、三中卫配置不受影响，卡特塞里斯伤停三个月后可能进入大名单但更可能替补，且球队周五还有法国杯。这些都是公开且大概率已被定价的信息，三向赔率接近也说明市场认为是掷硬币，故 logit_adj 全 0。",
+    "risk": "里尔周三刚从斯图加特客场1-0赢球回来（乌达第3分钟进球），若安切洛蒂轮换连续作战的迪亚乌内、哈拉尔德松、穆卡乌，里尔右路会被洛里昂左翼卫登博·西拉打穿；反之洛里昂主场一旦先丢球，3-4-2-1整体压上后三中卫身后会被乌达加迪亚乌内的反击打穿。",
+    "verify": "里尔右后卫（恩戈伊还是戈菲）/ 里尔中卫（阿莱士桑德罗+科西耶是否保持）/ 洛里昂翼卫与三中卫（卡特塞里斯是否进大名单、登博·西拉是否首发）",
+    "conflict": "FotMob 列洛里昂缺阵卡特塞里斯、法迪加、班巴，但法国媒体称卡特塞里斯已完成首个完整训练周、可能进入大名单，班巴则被安排随预备队比赛不进一线队名单。",
+    "sources": [
+     {
+      "title": "FC Lorient – LOSC : Deux absents et deux retours chez les Merlus pour affronter les Dogues",
+      "url": "https://lepetitlillois.com/2026/12/11/lorient-losc-absents-merlus-dogues/"
+     },
+     {
+      "title": "Trois forfaits chez les Dogues : Le point médical de Davide Ancelotti avant FC Lorient – LOSC",
+      "url": "https://lepetitlillois.com/2026/12/12/trois-forfaits-ancelotti-lorient-losc/"
+     },
+     {
+      "title": "LOSC : un arrière droit recruté au mercato de janvier ? Davide Ancelotti donne la tendance",
+      "url": "https://www.footenfrance.fr/LOSC-un-arriere-droit-recrute-au-mercato-de-janvier-Davide-Ancelotti-donne-la-tendance_a4727.html"
+     },
+     {
+      "title": "Lorient Lille composition : 13/12/26（Ligue 1, J14，含双方预测首发）",
+      "url": "https://usmeyzieufootball.fr/composition-lorient-lille/"
+     },
+     {
+      "title": "Stuttgart-LOSC (0-1) : Tout est relancé !（里尔官网战报）",
+      "url": "https://www.losc.fr/actualites/2026-12-09/stuttgart-losc-le-compte-rendu"
+     }
+    ]
+   },
+   "form_home": {
+    "n": 2,
+    "pts": 6,
+    "gf": 3,
+    "ga": 0,
+    "last": "2026-12-06"
+   },
+   "form_away": {
+    "n": 5,
+    "pts": 12,
+    "gf": 5,
+    "ga": 3,
+    "last": "2026-12-10"
+   }
+  },
+  {
+   "num": "周日011",
+   "league": "德甲",
+   "home": "美因茨",
+   "away": "弗赖堡",
+   "date": "2026-12-13",
+   "time": "22:30",
+   "official": {
+    "H": 2.27,
+    "D": 3.38,
+    "A": 2.48
+   },
+   "books": {
+    "William Hill": {
+     "H": 2.3,
+     "D": 3.4,
+     "A": 2.75
+    },
+    "Bet365": {
+     "H": 2.4,
+     "D": 3.5,
+     "A": 2.8
+    },
+    "Marathonbet": {
+     "H": 2.38,
+     "D": 3.68,
+     "A": 2.85
+    },
+    "Betfair": {
+     "H": 2.45,
+     "D": 3.5,
+     "A": 2.8
+    },
+    "BetVictor": {
+     "H": 2.3,
+     "D": 3.4,
+     "A": 2.7
+    },
+    "Pinnacle": {
+     "H": 2.48,
+     "D": 3.62,
+     "A": 2.84
+    },
+    "SBO": {
+     "H": 2.36,
+     "D": 3.13,
+     "A": 2.57
+    },
+    "1xBet": {
+     "H": 2.44,
+     "D": 3.78,
+     "A": 2.93
+    },
+    "Betano": {
+     "H": 2.5,
+     "D": 3.5,
+     "A": 2.75
+    }
+   },
+   "injuries_home": [
+    {
+     "player": "D. Kohr",
+     "type": "Missing Fixture",
+     "reason": "Foot Injury"
+    },
+    {
+     "player": "K. Potulski",
+     "type": "Missing Fixture",
+     "reason": "Hamstring Injury"
+    },
+    {
+     "player": "Silas",
+     "type": "Missing Fixture",
+     "reason": "Broken Shinbone"
+    }
+   ],
+   "injuries_away": [
+    {
+     "player": "D. Scherhant",
+     "type": "Missing Fixture",
+     "reason": "Toe Injury"
+    }
+   ],
+   "venue": "MEWA Arena",
+   "referee": "Sascha Stegemann",
+   "api_league": "Bundesliga",
+   "api_country": "Germany",
+   "p_market": [
+    0.39460314784936235,
+    0.2659613334156546,
+    0.3394355187349832
+   ],
+   "p_model": [
+    0.3834489072188393,
+    0.2663141823874214,
+    0.3502369103937394
+   ],
+   "market_sd": [
+    0.0077535651690122534,
+    0.004866191598461074,
+    0.0035053250218875305
+   ],
+   "ev": {
+    "H": -0.1295709806132348,
+    "D": -0.09985806353051574,
+    "A": -0.13141246222352632
+   },
+   "contrib": {
+    "market": 0.0,
+    "injury": -0.0,
+    "rest": -0.0,
+    "form": -0.0,
+    "llm": 0.5
+   },
+   "llm_raw": [
+    -0.06,
+    0.0,
+    0.06
+   ],
+   "raw_factors": {
+    "injury_diff": -2.0,
+    "rest_diff": -6.0,
+    "form_diff": -5.0
+   },
+   "divergence": 0.01115424063052306,
+   "intel": {
+    "direction": "不确定",
+    "confidence": "低",
+    "basis": "阵型对位：媒体预测美因茨3-5-2（曾特纳；达科斯塔、格鲁伯、波施；维德默/姆韦内、马特尔、佐野海舟、阿米里、卡奇；柯尼希斯多费尔、蒂茨）对弗赖堡4-2-3-1（巴克斯；特鲁伊、金特尔、连哈特、马肯戈；埃格施泰因、恩格尔哈特；贝斯特、铃木唯人、格里福；马塔诺维奇）。菲舍尔周五发布会点名弗赖堡\"有全联赛第三好的防线\"和\"拿球极好的支点马塔诺维奇\"，并明确表态\"不能只蹲坑防守，要主动、投入、冒险\"——这是一场会被打开的比赛；两队本季各进6个头球，仅勒沃库森更多，定位球是决定性变量。位置含义：美因茨三中卫里的右中卫达科斯塔本行是右后卫（33岁），横向移动与对边路二过一保护是结构性弱点；弗赖堡后腰恩格尔哈特/埃格施泰因身前是双前腰贝斯特+铃木，身后空间被美因茨双前锋直接冲击。修正依据（客队+0.06）：弗赖堡周四欧协联2-1逆转帕纳辛奈科斯是在主场踢、无长途飞行，且舒斯特做了有预谋的负荷管理——特鲁伊（右后卫）、恩格尔哈特（后腰）、贝斯特（右路）三名联赛主力全部轮休，由屈布勒和山本理仁顶替（踢球者12/10已明说\"让贝斯特留在三天后对美因茨的联赛里保持最佳状态\"），德甲官网第13轮预测首发显示这三人已回到对美因茨的首发；也就是说市场按\"欧战后3天\"给的折价打在了已经提前轮休过的阵容上。但因为这批信息12/10-12/12已公开且市场已把美因茨排成主队热门（0.395 vs 0.339），我只给0.06的小幅修正，不改方向。",
+    "risk": "弗赖堡对美因茨已连续10场德甲不败（美因茨自2021年3月起没赢过弗赖堡），4月还在MEWA ARENA 1-0赢过；美因茨近两胜（2-1绝杀柏林联、客场3-1莱比锡）都是靠替补后段进球，属于\"结果好于过程\"，一旦被弗赖堡先进球把比赛压成慢节奏，主胜最容易死在一场1-1或0-1。",
+    "verify": "美因茨三中卫（达科斯塔是否仍被摆在右中卫、格鲁伯是否继续首发）、美因茨后腰（科赫尔是否如菲舍尔所说进入大名单、以及他若首发是否顶掉佐野或马特尔）、弗赖堡右路（贝斯特是否真首发，还是继续用伊利希让贝斯特打替补）",
+    "conflict": "api-football 标注美因茨 D. Kohr(脚)、Silas(胫骨骨折)缺阵，但美因茨官网周五发布会菲舍尔原话是\"科赫尔重新进入大名单竞争，周六最后一练后做最终决定\"、\"Silas 还需一点时间但在好转\"；德甲官网则仍把 Kohr 列为 Out(ankle)。Silas 官方口径是\"比赛状态\"而非胫骨骨折。另：FotMob 另列美因茨 Otto Ruoppi 伤缺（api-football 与德甲官网均未列，无法交叉验证）；弗赖堡除 Scherhant(脚趾)外，德甲官网另列中卫 Muslija(膝)缺阵，api-football 未列。",
+    "sources": [
+     {
+      "title": "Bundesliga Matchday 13 probable teams（含 Mainz vs Freiburg 预测首发与 Out 名单）",
+      "url": "https://www.bundesliga.com/en/bundesliga/news/team-news-line-ups-2026-27-bayern-dortmund-fantasy-20707?refresh=20261211"
+     },
+     {
+      "title": "1. FSV Mainz 05 - \"Take the initiative, put in the effort and take risks\"（菲舍尔周五发布会全文）",
+      "url": "https://www.mainz05.de/en/news-en/take-the-initiative,-put-in-the-effort-and-take-risks"
+     },
+     {
+      "title": "A question of energy | SC Freiburg（弗赖堡官方赛前预览，含 Eggestein/Schuster 表态）",
+      "url": "https://www.scfreiburg.com/en/latest/first-team/match-previews/2026-27/a-question-of-energy/"
+     },
+     {
+      "title": "SC come from behind to beat Panathinaikos | SC Freiburg（周四轮换名单：山本理仁顶恩格尔哈特、屈布勒顶特鲁伊）",
+      "url": "https://www.scfreiburg.com/en/latest/first-team/match-reports/2026-27/sc-come-from-behind-to-beat-panathinaikos/"
+     },
+     {
+      "title": "踢球者：弗赖堡对阵帕纳辛奈科斯，贝斯特复出（负荷管理、留力对美因茨）",
+      "url": "http://news.qq.com/rain/a/20261210A0FL7J00"
+     }
+    ]
+   },
+   "form_home": {
+    "n": 5,
+    "pts": 6,
+    "gf": 8,
+    "ga": 11,
+    "last": "2026-12-05"
+   },
+   "form_away": {
+    "n": 5,
+    "pts": 11,
+    "gf": 8,
+    "ga": 5,
+    "last": "2026-12-11"
+   }
+  },
+  {
+   "num": "周日012",
+   "league": "西甲",
+   "home": "拉科",
+   "away": "毕尔巴鄂",
+   "date": "2026-12-13",
+   "time": "23:15",
+   "official": {
+    "H": 3.2,
+    "D": 3.2,
+    "A": 1.95
+   },
+   "books": {
+    "William Hill": {
+     "H": 3.2,
+     "D": 3.25,
+     "A": 2.2
+    },
+    "Bet365": {
+     "H": 3.4,
+     "D": 3.4,
+     "A": 2.15
+    },
+    "Marathonbet": {
+     "H": 3.3,
+     "D": 3.44,
+     "A": 2.23
+    },
+    "Betfair": {
+     "H": 3.4,
+     "D": 3.4,
+     "A": 2.15
+    },
+    "BetVictor": {
+     "H": 3.13,
+     "D": 3.4,
+     "A": 2.1
+    },
+    "Pinnacle": {
+     "H": 3.39,
+     "D": 3.53,
+     "A": 2.21
+    },
+    "SBO": {
+     "H": 2.96,
+     "D": 3.08,
+     "A": 2.14
+    },
+    "1xBet": {
+     "H": 3.38,
+     "D": 3.53,
+     "A": 2.29
+    },
+    "Betano": {
+     "H": 3.35,
+     "D": 3.4,
+     "A": 2.2
+    }
+   },
+   "injuries_home": [
+    {
+     "player": "N. Carrillo",
+     "type": "Missing Fixture",
+     "reason": "Thigh Injury"
+    },
+    {
+     "player": "B. Ede",
+     "type": "Missing Fixture",
+     "reason": "Hamstring Injury"
+    }
+   ],
+   "injuries_away": [
+    {
+     "player": "U. Egiluz",
+     "type": "Missing Fixture",
+     "reason": "Knee Injury"
+    },
+    {
+     "player": "G. Guruzeta",
+     "type": "Missing Fixture",
+     "reason": "Knee Injury - ACL"
+    },
+    {
+     "player": "M. Sannadi",
+     "type": "Questionable",
+     "reason": "Muscle Injury"
+    },
+    {
+     "player": "D. Vivian",
+     "type": "Questionable",
+     "reason": "Muscle Injury"
+    }
+   ],
+   "venue": "Estadio de Riazor",
+   "referee": "Carlos Muñiz Muñoz",
+   "api_league": "La Liga",
+   "api_country": "Spain",
+   "p_market": [
+    0.2845167043898074,
+    0.2762990502279257,
+    0.4391842453822669
+   ],
+   "p_model": [
+    0.28451670438980736,
+    0.2762990502279257,
+    0.4391842453822669
+   ],
+   "market_sd": [
+    0.005962809461027984,
+    0.004039223834944541,
+    0.00752457462775008
+   ],
+   "ev": {
+    "H": -0.08954654595261635,
+    "D": -0.11584303927063766,
+    "A": -0.14359072150457952
+   },
+   "contrib": {
+    "market": 0.0,
+    "injury": 0.0,
+    "rest": 0.0,
+    "form": 0.0,
+    "llm": 0.5
+   },
+   "llm_raw": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "raw_factors": {
+    "injury_diff": 2.0,
+    "rest_diff": 7.0,
+    "form_diff": 0.0
+   },
+   "divergence": 5.551115123125783e-17,
+   "intel": {
+    "direction": "客胜",
+    "confidence": "中",
+    "basis": "发布会表态（毕巴）：特尔齐奇周五确认维维安与萨纳迪已康复、进入23人大名单，\"唯一的伤员是格尔乌塞塔\"；预计两名主力边后卫鲁因孔与尤里回归，贝伦格尔（6球5助）与桑塞特、尼科+伊尼亚基·威廉姆斯组成前场四重奏。发布会表态（拉科）：伊达尔戈明确\"唯一缺阵是布莱特·埃德\"，全队主力框架完整，但强调这是\"一周三赛\"的第一场（周三国王杯对米兰德斯、下周日主场对皇马）。位置含义：毕巴中卫组合（拉波尔特/帕雷德斯/维维安）身前原本由格雷纳巴雷纳做屏障，本场他停赛，双后腰要在贝尼亚特·普拉多斯与19岁的佩奥·卡纳莱斯之间二选一搭档鲁伊斯·德加拉雷塔——屏障强度下降正好对上拉科4-4-2的双前锋（奥巴梅扬本季7球+比勒·恩松戈）。阵型对位：拉科4-4-2两条边（梅利亚、索里亚诺）对毕巴4-2-3-1压上的边后卫身后，是拉科最现实的进球路径；但特尔齐奇自己点明近两场进3球全部来自定位球，拉科中卫希门尼斯/洛雷罗在禁区内的盯人一旦出疏漏就会被惩罚。动机：毕巴23分第7、距第5的塞维利亚仅2分，正在争欧战；拉科18分第12、距降级区不远且近6轮有5轮先丢球。",
+    "risk": "毕巴自己的死穴是平局——特尔齐奇公开抱怨\"平局太多\"（本季5平，近9场只输1场但也只赢4场），客场近5场不败但其中2场是0-0/1-1；Riazor 历史上对毕巴是主队占优（53战27胜），一旦拉科先进球把比赛拖成低节奏消耗战，客胜最容易死在一场1-1或0-0。",
+    "verify": "毕巴中卫（维维安是否直接首发，还是拉波尔特+帕雷德斯）、毕巴后腰（普拉多斯还是卡纳莱斯顶替停赛的格雷纳巴雷纳）、拉科中锋（奥巴梅扬是否首发，恩松戈还是卡里略搭档）",
+    "conflict": "api-football 标注毕巴 D. Vivian(肌肉)、M. Sannadi(肌肉)缺阵，实际两人已康复并进入官方23人大名单（名单含 Vivian 与 Maroan）。api-football 标注拉科 N. Carrillo(大腿)缺阵，但拉科官网口径是\"唯一缺阵是 Bright Ede\"。U. Egiluz、G. Guruzeta 缺阵属实（格尔乌塞塔膝伤为唯一伤员）。另有口径冲突：naiz 称格雷纳巴雷纳停赛，但毕巴官方12/12公布的23人名单里仍有他。",
+    "sources": [
+     {
+      "title": "El Dépor se mide este domingo 13 en ABANCA-RIAZOR al Athletic Club con la única baja de Bright Ede（拉科官网，含伊达尔戈发布会与毕巴近况）",
+      "url": "https://www.rcdeportivo.es/es/noticias/el-depor-se-mide-este-domingo-13-en-abanca-riazor-al-athletic-club-con-la-unica-baja-de-bright-e"
+     },
+     {
+      "title": "Convocatoria: RC Deportivo-Athletic Club (LaLiga 2026-27, J16)（毕巴官方23人名单）",
+      "url": "https://www.athletic-club.eus/noticias/2026/12/12/convocatoria-rc-deportivo-athletic-club-laliga-2026-27-j16/"
+     },
+     {
+      "title": "El Athletic pone a prueba sus aspiraciones europeas en Riazor（naiz：格雷纳巴雷纳停赛、维维安/萨纳迪康复、预计首发）",
+      "url": "https://www.naiz.eus/es/info/noticia/20261212/el-athletic-pone-a-prueba-sus-aspiraciones-europeas-en-riazor"
+     },
+     {
+      "title": "Deportivo vs Athletic Bilbao: Predicción, Noticias de Equipos y Alineaciones (LaLiga 13/12)（双方预测首发与战绩数据）",
+      "url": "https://www.ceroacero.es/noticias/deportivo-vs-athletic-bilbao-prediccion-noticias-de-equipos-y-alineaciones-laliga-13-12/1284457"
+     }
+    ]
+   },
+   "form_home": {
+    "n": 5,
+    "pts": 9,
+    "gf": 5,
+    "ga": 8,
+    "last": "2026-12-05"
+   },
+   "form_away": {
+    "n": 5,
+    "pts": 9,
+    "gf": 8,
+    "ga": 6,
+    "last": "2026-11-21"
+   }
+  },
+  {
+   "num": "周日013",
+   "league": "葡超",
+   "home": "卡萨皮亚",
+   "away": "葡国民",
+   "date": "2026-12-13",
+   "time": "23:30",
+   "official": {
+    "H": 2.02,
+    "D": 3.02,
+    "A": 3.2
+   },
+   "books": {
+    "William Hill": {
+     "H": 2.2,
+     "D": 3.1,
+     "A": 3.2
+    },
+    "Bet365": {
+     "H": 2.2,
+     "D": 3.3,
+     "A": 3.25
+    },
+    "Marathonbet": {
+     "H": 2.2,
+     "D": 3.22,
+     "A": 3.22
+    },
+    "Betfair": {
+     "H": 2.2,
+     "D": 3.1,
+     "A": 3.4
+    },
+    "BetVictor": {
+     "H": 2.15,
+     "D": 3.13,
+     "A": 3.25
+    },
+    "Pinnacle": {
+     "H": 2.24,
+     "D": 3.16,
+     "A": 3.67
+    },
+    "SBO": {
+     "H": 2.2,
+     "D": 2.94,
+     "A": 2.99
+    },
+    "1xBet": {
+     "H": 2.3,
+     "D": 3.36,
+     "A": 3.36
+    },
+    "Betano": {
+     "H": 2.3,
+     "D": 3.25,
+     "A": 3.25
+    }
+   },
+   "injuries_home": [],
+   "injuries_away": [],
+   "venue": "Estadio Municipal de Rio Maior",
+   "referee": "Gustavo Fernandes Correia",
+   "api_league": "Primeira Liga",
+   "api_country": "Portugal",
+   "p_market": [
+    0.42808660926721376,
+    0.29428895951321493,
+    0.27762443121957137
+   ],
+   "p_model": [
+    0.42808660926721376,
+    0.29428895951321493,
+    0.27762443121957137
+   ],
+   "market_sd": [
+    0.006775800772891267,
+    0.007935820475127009,
+    0.011200505644245158
+   ],
+   "ev": {
+    "H": -0.1352650492802282,
+    "D": -0.11124734227009092,
+    "A": -0.11160182009737163
+   },
+   "contrib": {
+    "market": 0.0,
+    "injury": 0.0,
+    "rest": 0.0,
+    "form": 0.0,
+    "llm": 0.5
+   },
+   "llm_raw": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "raw_factors": {
+    "injury_diff": 0.0,
+    "rest_diff": null,
+    "form_diff": null
+   },
+   "divergence": 0.0,
+   "intel": {
+    "direction": "不确定",
+    "confidence": "低",
+    "basis": "明确的保级六分战：卡萨皮亚15位10分、葡国民13位13分，只差3分。位置含义：卡萨皮亚门将安德烈·戈麦斯自9月初对吉马良斯起长期伤缺，门前由哥斯达黎加国门帕特里克·塞凯拉把关；更关键的是中卫大卫·苏萨因累计第5张黄牌停赛——zerozero 12/12深夜发布的预计首发仍把他排进三中卫（同一页面又把他列在\"缺阵\"栏），说明后防结构实际未定，顶替人选与是否改四后卫都无定论。葡国民方面，周六最后一练官方口径是\"唯一缺阵是后卫莱奥·桑托斯\"，恩里克斯说脚踝骨折的菲利佩·索阿雷斯\"已正常跟训、还在做季前式恢复\"，本场不可用。阵型对位：卡萨皮亚3-4-3（塞凯拉；热拉尔德斯、大卫·苏萨/顶替者、古拉尔特；雷戈、克卢阿、塞巴斯蒂安·佩雷斯、罗萨斯；穆罕默德·萨拉赫、恩里克·阿劳若、利沃朗）对葡国民4-1-2-3（雷纳托·马林；延森、若泽·维托尔、奇科·贡萨尔维斯、科科洛；马特乌斯·迪亚斯；巴埃萨、拉比迪；巴勃罗·鲁安、恩乔亚·阿卜杜勒、宋珉圭），国民单后腰迪亚斯身前是两名内切型攻击手，卡萨皮亚三中卫的两肋是主要被打点。动机：双方都是\"需要赢但更怕输\"的球队，教练口径一致（科埃略\"我们要拿三分\"、恩里克斯\"一分不嫌少但我们冲着三分去\"）。",
+    "risk": "主胜方向最大的死法是卡萨皮亚的主场——本季主场6战0胜1平5负、主场只进2球丢16球（其中0-7本菲卡、1-4波尔图、0-2里斯本竞技），而竞彩口径把主胜定在约43%；反方向的风险是葡国民客场6战1胜1平4负、且刚在主场0-4惨败本菲卡，心气与后防（中卫是若泽·维托尔+22岁的奇科·贡萨尔维斯，无莱奥·桑托斯轮换）都不可靠。17家机构平均欧赔2.20/3.14/3.15（初赔2.26/3.18/3.01）去水后约41.7%/29.2%/29.1%，澳门亚盘平/半、大小球2/2.5、最可能比分1-1——资金方向是往主队走，所以我不认为主胜被明显错价，两头都不押。",
+    "verify": "卡萨皮亚中卫（顶替停赛的大卫·苏萨的人选，以及是否放弃三中卫改四后卫）、葡国民双中卫（若泽·维托尔与奇科·贡萨尔维斯是否继续搭档）、葡国民单后腰（马特乌斯·迪亚斯是否继续打单后腰）",
+    "conflict": "api-football 标注两队均无伤停，实际卡萨皮亚缺门将安德烈·戈麦斯（伤，自9月起）与中卫大卫·苏萨（累计第5黄停赛，FotMob 明确标注 Suspended 13 December 2026）；葡国民缺中卫莱奥·桑托斯（膝伤长期）与中场菲利佩·索阿雷斯（脚踝骨折，已跟训但未进入可用名单）。zerozero 的预计首发与自身\"缺阵\"栏自相矛盾（仍把大卫·苏萨排进首发），该名单不可直接采用。",
+    "sources": [
+     {
+      "title": "Casa Pia AC x Nacional: antevisão, ausências e onzes prováveis（zerozero，含科埃略/恩里克斯发布会、预计首发、Impedimentos）",
+      "url": "https://www.zerozero.pt/noticias/casa-pia-ac-x-nacional-antevisao-ausencias-e-onzes-provaveis/1285560"
+     },
+     {
+      "title": "João Henriques: \"Será um jogo muito competitivo\"（葡国民官网：周六最后一练唯一缺阵为莱奥·桑托斯）",
+      "url": "https://www.cdnacional.pt/joao-henriques-sera-um-jogo-muito-competitivo/"
+     },
+     {
+      "title": "João Henriques aponta ao Casa Pia: \"Se baixarmos o nível, poderemos ter dissabores\"（恩里克斯发布会：索阿雷斯恢复情况）",
+      "url": "https://cnnportugal.iol.pt/nacional/nacional-da-madeira/joao-henriques-aponta-ao-casa-pia-se-baixarmos-o-nivel-poderemos-ter-dissabores"
+     },
+     {
+      "title": "周日013 葡超 卡萨皮亚vs马德拉国民：赔率、同赔、交锋、近况数据分析（17家机构欧赔、主客场分项、近5场、交锋）",
+      "url": "https://m.dongqiudi.com/bdbifen/54506864"
+     },
+     {
+      "title": "Casa Pia Atlético Clube - Resultados（俱乐部官网本季赛果，用于核对主场0胜1平5负）",
+      "url": "https://casapiaac.pt/resultados"
+     }
+    ]
+   },
+   "form_home": {
+    "n": 4,
+    "pts": 7,
+    "gf": 4,
+    "ga": 4,
+    "last": "2026-12-01"
+   },
+   "form_away": null
+  },
+  {
+   "num": "周日014",
+   "league": "挪超",
+   "home": "利勒斯特",
+   "away": "特罗姆瑟",
+   "date": "2026-12-14",
+   "time": "00:00",
+   "official": {
+    "H": 2.53,
+    "D": 3.55,
+    "A": 2.16
+   },
+   "books": {
+    "William Hill": {
+     "H": 2.5,
+     "D": 3.5,
+     "A": 2.45
+    },
+    "Bet365": {
+     "H": 2.55,
+     "D": 3.7,
+     "A": 2.5
+    },
+    "Marathonbet": {
+     "H": 2.54,
+     "D": 3.62,
+     "A": 2.47
+    },
+    "Betfair": {
+     "H": 2.55,
+     "D": 3.6,
+     "A": 2.45
+    },
+    "BetVictor": {
+     "H": 2.45,
+     "D": 3.5,
+     "A": 2.4
+    },
+    "Pinnacle": {
+     "H": 2.53,
+     "D": 3.8,
+     "A": 2.58
+    },
+    "SBO": {
+     "H": 2.38,
+     "D": 3.35,
+     "A": 2.43
+    },
+    "1xBet": {
+     "H": 2.61,
+     "D": 3.72,
+     "A": 2.54
+    },
+    "Betano": {
+     "H": 2.52,
+     "D": 3.55,
+     "A": 2.55
+    }
+   },
+   "injuries_home": [
+    {
+     "player": "E. B. Garnas",
+     "type": "Missing Fixture",
+     "reason": "Knee Injury"
+    },
+    {
+     "player": "D. Bassi",
+     "type": "Questionable",
+     "reason": "Injury"
+    },
+    {
+     "player": "Felix Va",
+     "type": "Questionable",
+     "reason": "Injury"
+    },
+    {
+     "player": "T. Olsen",
+     "type": "Questionable",
+     "reason": "Injury"
+    }
+   ],
+   "injuries_away": [
+    {
+     "player": "D. Braut",
+     "type": "Missing Fixture",
+     "reason": "Ankle Injury"
+    },
+    {
+     "player": "D. Edvardsson",
+     "type": "Missing Fixture",
+     "reason": "Yellow Cards"
+    },
+    {
+     "player": "T. Nyhammer",
+     "type": "Missing Fixture",
+     "reason": "Leg Injury"
+    },
+    {
+     "player": "S. Prestmo",
+     "type": "Missing Fixture",
+     "reason": "Injury"
+    }
+   ],
+   "venue": "Åråsen Stadion",
+   "referee": "Ola Hobber Nilsen",
+   "api_league": "Eliteserien",
+   "api_country": "Norway",
+   "p_market": [
+    0.3715909597670536,
+    0.252378457374429,
+    0.3760305828585175
+   ],
+   "p_model": [
+    0.3715909597670536,
+    0.252378457374429,
+    0.3760305828585174
+   ],
+   "market_sd": [
+    0.00513654238211483,
+    0.0030499794857035134,
+    0.004727438071368307
+   ],
+   "ev": {
+    "H": -0.05987487178935447,
+    "D": -0.10405647632077719,
+    "A": -0.1877739410256023
+   },
+   "contrib": {
+    "market": 0.0,
+    "injury": 0.0,
+    "rest": 0.0,
+    "form": 0.0,
+    "llm": 0.5
+   },
+   "llm_raw": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "raw_factors": {
+    "injury_diff": 0.0,
+    "rest_diff": 7.0,
+    "form_diff": 4.0
+   },
+   "divergence": 5.551115123125783e-17,
+   "intel": {
+    "direction": "不确定",
+    "confidence": "低",
+    "basis": "挪超末轮（第30轮）全部同时开球。动机结构不对称：利勒斯特51分与罗森堡同分争铜牌（罗森堡净胜球+22 vs 利勒斯特+4，需罗森堡对KFUM丢分才有戏），但NTB已明确\"无论第3还是第4，两队下季欧战资格都已锁定\"——铜牌只剩奖金与荣誉；特罗姆瑟47分争第五（莫尔德44分且净胜球更好），拿1分就锁第五，也争不到奖牌。两队主帅口径都是\"有东西可争、紧张感很好\"。真正的结构性差异在赛程：利勒斯特周四21:00客场3-3打莱夫斯基（欧联联赛阶段第6轮，第89分钟被绝平、鲁本·加布里埃尔森还罚丢点球），距周日17:00开球只有68小时，且是保加利亚往返；特罗姆瑟两场联赛之间有整整一周——tvkampen 明确指出\"这在比赛仍僵持时的下半场会有影响\"。场地层面：Åråsen 为人工草，12月挪威低温；更特殊的是NFF因利勒斯特球迷在对萨尔普斯堡时违规使用烟花并把信号弹扔进场，罚款10.95万克朗并把本场容量砍半——只放5270人，客队区仅263席（12/8公布，已售罄的票被迫重排）。位置含义：利勒斯特中卫埃斯彭·加尔诺斯膝伤赛季报销，防线搭档需重组；特罗姆瑟的布拉特（踝）、尼哈默、普雷斯莫缺阵，爱德华松停赛。阵型上利勒斯特主场8胜/14场、特罗姆瑟客场仅4胜/14且客场丢30球，两头都站不住。",
+    "risk": "这场最可能的死法是\"末轮战意不透明\"：利勒斯特欧联基本出局（6轮3分，需连赢伯恩茅斯和塞尔塔）、欧战资格已锁，铜牌又依赖别人丢分；特罗姆瑟只要1分、且近两次作客Åråsen都1-0带走三分（首回合0-0）。双方都没有必须搏命的理由，市场给的0.372/0.252/0.376本身就是抛硬币，我没有任何能偏离它的临场信息。",
+    "verify": "利勒斯特中卫（顶替加尔诺斯的搭档是谁）、利勒斯特中前场（周四欧联首发的攻击手是否连打、是否有轮换）、特罗姆瑟后腰/边路（爱德华松停赛后由谁顶替）",
+    "conflict": "api-football 标注利勒斯特 T. Olsen 伤缺，但托马斯·莱内·奥尔森周四对莱夫斯基首发出场并打进21分钟的那一球，实际可用（api-football 该条已过期）。api-football 完全未反映：利勒斯特因对萨尔普斯堡的违规烟花被NFF罚款并把本场主场容量砍半（5270人，客队区263席），这是本场主队的主场优势变量。另 api-football 的 D. Bassi、Felix Va 两条我未能找到独立来源交叉验证。",
+    "sources": [
+     {
+      "title": "Lillestrøm – Tromsø på TV: LSK jakter bronse med ett øye på Lerkendal（积分形势、68小时恢复时间、特罗姆瑟客场数据、Åråsen交锋）",
+      "url": "https://www.tvkampen.com/sport/fotball/lillestrom-tromso-13-desember-2026/"
+     },
+     {
+      "title": "Halvvert kapasitet i årets siste hjemmekamp / Lillestrøm（NFF处罚：容量砍半至5270人、客队区263席）",
+      "url": "https://www.lsk.no/nyheter/halvvert-kapasitet-i-arets-siste-hjemmekamp"
+     },
+     {
+      "title": "Rosenborg rotet bort seieren mot Vålerenga（NTB：罗森堡与利勒斯特下季欧战资格均已锁定）",
+      "url": "https://www.abcnyheter.no/sport/rosenborg-rotet-bort-seieren-mot-valerenga-en-av-de-sykeste-avslutningene/1755142"
+     },
+     {
+      "title": "Espen Garnås (Lillestrom) - Bio, stats and news（膝伤，Out For Season）",
+      "url": "https://www.365scores.com/en-uk/football/player/espen-garnas-91958"
+     },
+     {
+      "title": "Levski Sofia vs Lillestrøm | UEFA Europa League 2026/27 | UEFA.com（周四3-3赛果与进球者）",
+      "url": "https://de.uefa.com/uefaeuropaleague/match/2050163--levski-sofia-vs-lillestrom/"
+     }
+    ]
+   },
+   "form_home": {
+    "n": 5,
+    "pts": 7,
+    "gf": 6,
+    "ga": 11,
+    "last": "2026-12-01"
+   },
+   "form_away": {
+    "n": 3,
+    "pts": 3,
+    "gf": 2,
+    "ga": 6,
+    "last": "2026-11-08"
+   }
+  },
+  {
+   "num": "周日015",
+   "league": "英超",
+   "home": "考文垂",
+   "away": "维拉",
+   "date": "2026-12-14",
+   "time": "00:30",
+   "official": {
+    "H": 3.55,
+    "D": 3.55,
+    "A": 1.74
+   },
+   "books": {
+    "William Hill": {
+     "H": 3.4,
+     "D": 3.7,
+     "A": 1.91
+    },
+    "Bet365": {
+     "H": 3.9,
+     "D": 3.6,
+     "A": 1.9
+    },
+    "Marathonbet": {
+     "H": 3.95,
+     "D": 3.6,
+     "A": 1.95
+    },
+    "Betfair": {
+     "H": 3.9,
+     "D": 3.6,
+     "A": 1.95
+    },
+    "BetVictor": {
+     "H": 3.6,
+     "D": 3.8,
+     "A": 1.87
+    },
+    "Pinnacle": {
+     "H": 4.12,
+     "D": 3.62,
+     "A": 1.95
+    },
+    "SBO": {
+     "H": 3.25,
+     "D": 3.36,
+     "A": 1.91
+    },
+    "1xBet": {
+     "H": 4.06,
+     "D": 3.7,
+     "A": 2.01
+    },
+    "Betano": {
+     "H": 4.1,
+     "D": 3.7,
+     "A": 1.95
+    }
+   },
+   "injuries_home": [
+    {
+     "player": "T. Awoniyi",
+     "type": "Missing Fixture",
+     "reason": "Ankle Injury"
+    },
+    {
+     "player": "J. Eccles",
+     "type": "Missing Fixture",
+     "reason": "Ankle Injury"
+    },
+    {
+     "player": "H. Wright",
+     "type": "Missing Fixture",
+     "reason": "Muscle Injury"
+    }
+   ],
+   "injuries_away": [
+    {
+     "player": "A. Onana",
+     "type": "Missing Fixture",
+     "reason": "Knee Injury - ACL"
+    }
+   ],
+   "venue": "Coventry Building Society Arena",
+   "referee": "Jarred Gillett",
+   "api_league": "Premier League",
+   "api_country": "England",
+   "p_market": [
+    0.24226135770238955,
+    0.2597708268225365,
+    0.49796781547507396
+   ],
+   "p_model": [
+    0.24226135770238955,
+    0.2597708268225365,
+    0.4979678154750739
+   ],
+   "market_sd": [
+    0.010499922310856039,
+    0.007901859061570456,
+    0.007052195336264809
+   ],
+   "ev": {
+    "H": -0.13997218015651713,
+    "D": -0.07781356477999546,
+    "A": -0.13353600107337138
+   },
+   "contrib": {
+    "market": 0.0,
+    "injury": -0.0,
+    "rest": -0.0,
+    "form": -0.0,
+    "llm": 0.5
+   },
+   "llm_raw": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "raw_factors": {
+    "injury_diff": -2.0,
+    "rest_diff": -4.0,
+    "form_diff": -2.0
+   },
+   "divergence": 5.551115123125783e-17,
+   "intel": {
+    "direction": "客胜",
+    "confidence": "中",
+    "basis": "发布会表态（维拉）：埃梅里周五明确\"现在只有奥纳纳一人缺阵\"（膝伤为世界杯留下的十字韧带伤，目标春季复出），伤停两个月的左后卫鲁杰里已恢复合练可出场，17岁前锋马乔因欧冠对巴黎停赛本场回归；埃梅里还说\"今天有24名球员加门将一起训练，选首发不容易\"。维拉周中主场1-1逼平巴黎圣日耳曼是12月8日（周二），到周日有5天恢复，体能不是问题。位置含义：考文垂两名正统中锋同时缺阵——阿沃尼伊（踝）与哈吉·赖特（世界杯后至今未恢复合练，兰帕德原话\"还没到，希望下周开始逐步回归完整训练\"），预计由托马斯-阿桑特单箭头顶在最前，替补席上没有第二个中锋；埃克尔斯已接受脚踝手术。维拉防线的错位风险在右后卫：哈伍德-贝利斯（中卫）近两场被摆在右后卫顶替马蒂·卡什，英超官网称\"换回卡什也不意外\"，若继续由中卫客串右后卫，考文垂左路（格博霍+左后卫）会持续打这一点。阵型对位：双方都是4-2-3-1，考文垂双后腰格里姆斯+托普对维拉卡马拉+格雷茨卡（格雷茨卡对巴黎进球），若昂·戈麦斯是可能的轮换人选。动机：西米德兰兹德比，是两队自2000-01赛季收官战以来首次英超德比，且9月联赛杯维拉已在同一球场3-1赢过；维拉联赛10场不败（英超现存最长），考文垂15分要靠主场保级。",
+    "risk": "考文垂的主场不是软柿子——7个主场4胜、占全队15分里的12分，主场三连胜击败桑德兰/水晶宫/伊普斯维奇，全英超只有阿森纳、曼城、切尔西主场胜场比他们多；而且考文垂是全英超唯一至今没有平局的球队（5胜9负），维拉则14轮平了7场、近5场平4场——\"德比+主队死拼+客队平局倾向\"最容易把客胜打成一场1-1。",
+    "verify": "考文垂中锋（托马斯-阿桑特是否首发、替补席有无第二前锋）、维拉右后卫（卡什回归还是哈伍德-贝利斯继续客串）、维拉后腰（卡马拉是否继续首发，还是若昂·戈麦斯轮换格雷茨卡）",
+    "conflict": "api-football 标注考文垂 T. Awoniyi(踝)、J. Eccles(踝)、H. Wright(肌肉)缺阵，其中埃克尔斯已做脚踝手术、赖特尚未恢复合练，基本属实；但 api-football 未列考文垂的 Yirenkyi(踝)、Amenda(小腿)——兰帕德周五确认两人本周已恢复合练、进入可用名单（Yirenkyi 自11月初缺阵，只练了两天，预计替补）。维拉方面 api-football 只列 A. Onana(膝ACL)，与俱乐部口径完全一致（鲁杰里、马乔均已可用）。",
+    "sources": [
+     {
+      "title": "Team news for Coventry clash | Aston Villa（埃梅里发布会：仅奥纳纳缺阵，鲁杰里与马乔可用）",
+      "url": "https://www.avfc.co.uk/news/2026/december/11/prematch-team-news-for-coventry-clash"
+     },
+     {
+      "title": "Predicted line-ups for Premier League teams in Matchweek 15（英超官网：Coventry v Aston Villa 预测首发与哈伍德-贝利斯右后卫问题）",
+      "url": "https://www.premierleague.com/en/news/4790314/predicted-line-ups-for-premier-league-teams-in-matchweek-15"
+     },
+     {
+      "title": "Coventry vs Aston Villa prediction: Points to be shared in the West Midlands derby（双方伤停、赔率、主客场数据）",
+      "url": "https://www.football365.com/match-preview/coventry-vs-aston-villa-prediction-points-to-be-shared-in-the-west-midlands-derby"
+     },
+     {
+      "title": "Frank Lampard reveals major Coventry City boost for Aston Villa as two players return（兰帕德发布会：Yirenkyi 与 Amenda 回归）",
+      "url": "https://www.birminghammail.co.uk/sport/football/football-news/frank-lampard-reveals-major-coventry-35047155"
+     },
+     {
+      "title": "Coventry vs Aston Villa Lineups and Team News: Mbaye Due First League Start（双方预计首发与阵型）",
+      "url": "https://thefalse9.com/2026/12/coventry-vs-aston-villa-lineups-team-news-mbaye-13-december.html"
+     }
+    ]
+   },
+   "form_home": {
+    "n": 5,
+    "pts": 6,
+    "gf": 7,
+    "ga": 11,
+    "last": "2026-12-05"
+   },
+   "form_away": {
+    "n": 5,
+    "pts": 8,
+    "gf": 8,
+    "ga": 8,
+    "last": "2026-12-09"
+   }
+  },
+  {
+   "num": "周日016",
+   "league": "德甲",
+   "home": "霍芬海姆",
+   "away": "拜仁",
+   "date": "2026-12-14",
+   "time": "00:30",
+   "official": {
+    "H": 3.71,
+    "D": 4.15,
+    "A": 1.59
+   },
+   "books": {
+    "William Hill": {
+     "H": 3.6,
+     "D": 4.0,
+     "A": 1.8
+    },
+    "Bet365": {
+     "H": 3.8,
+     "D": 4.2,
+     "A": 1.8
+    },
+    "Marathonbet": {
+     "H": 3.84,
+     "D": 4.45,
+     "A": 1.83
+    },
+    "Betfair": {
+     "H": 3.9,
+     "D": 4.2,
+     "A": 1.85
+    },
+    "BetVictor": {
+     "H": 3.3,
+     "D": 4.1,
+     "A": 1.8
+    },
+    "Pinnacle": {
+     "H": 3.7,
+     "D": 4.35,
+     "A": 1.88
+    },
+    "SBO": {
+     "H": 3.21,
+     "D": 3.71,
+     "A": 1.82
+    },
+    "1xBet": {
+     "H": 3.9,
+     "D": 4.51,
+     "A": 1.86
+    },
+    "Betano": {
+     "H": 3.85,
+     "D": 4.3,
+     "A": 1.87
+    },
+    "Dafabet": {
+     "H": 2.2,
+     "D": 4.1,
+     "A": 2.49
+    }
+   },
+   "injuries_home": [
+    {
+     "player": "Bernardo",
+     "type": "Missing Fixture",
+     "reason": "Muscle Injury"
+    },
+    {
+     "player": "N. De Cat",
+     "type": "Missing Fixture",
+     "reason": "Knee Injury"
+    },
+    {
+     "player": "V. Gendrey",
+     "type": "Missing Fixture",
+     "reason": "Ankle Injury"
+    },
+    {
+     "player": "A. Hajdari",
+     "type": "Missing Fixture",
+     "reason": "Foot Injury"
+    },
+    {
+     "player": "O. Kabak",
+     "type": "Missing Fixture",
+     "reason": "Red Card"
+    },
+    {
+     "player": "A. Kramaric",
+     "type": "Missing Fixture",
+     "reason": "Injury"
+    }
+   ],
+   "injuries_away": [
+    {
+     "player": "H. Kane",
+     "type": "Missing Fixture",
+     "reason": "Ankle Injury"
+    },
+    {
+     "player": "J. Kimmich",
+     "type": "Missing Fixture",
+     "reason": "Red Card"
+    },
+    {
+     "player": "K. Laimer",
+     "type": "Missing Fixture",
+     "reason": "Ankle Injury"
+    },
+    {
+     "player": "J. Musiala",
+     "type": "Missing Fixture",
+     "reason": "Muscle Injury"
+    },
+    {
+     "player": "M. Neuer",
+     "type": "Missing Fixture",
+     "reason": "Foot Injury"
+    },
+    {
+     "player": "M. Olise",
+     "type": "Missing Fixture",
+     "reason": "Foot Injury"
+    },
+    {
+     "player": "I. Saibari",
+     "type": "Missing Fixture",
+     "reason": "Ankle Injury"
+    }
+   ],
+   "venue": "Prezero Arena",
+   "referee": "Felix Zwayer",
+   "api_league": "Bundesliga",
+   "api_country": "Germany",
+   "p_market": [
+    0.26074149096665666,
+    0.22055291189941312,
+    0.5187055971339303
+   ],
+   "p_model": [
+    0.2607414909666566,
+    0.22055291189941312,
+    0.5187055971339303
+   ],
+   "market_sd": [
+    0.03508821327034114,
+    0.0049933960772740316,
+    0.033573671539601585
+   ],
+   "ev": {
+    "H": -0.03264906851370397,
+    "D": -0.0847054156174355,
+    "A": -0.17525810055705082
+   },
+   "contrib": {
+    "market": 0.0,
+    "injury": 0.0,
+    "rest": 0.0,
+    "form": 0.0,
+    "llm": 0.5
+   },
+   "llm_raw": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "raw_factors": {
+    "injury_diff": 1.0,
+    "rest_diff": 2.0,
+    "form_diff": 6.0
+   },
+   "divergence": 5.551115123125783e-17,
+   "intel": {
+    "direction": "客胜",
+    "confidence": "中",
+    "basis": "拜仁这份超长伤停名单经交叉核实为真：凯恩（踝）、穆西亚拉（肌肉再伤、无复出时间表）、莱默尔（踝）、诺伊尔（脚）、萨伊巴里（踝）伤缺，基米希联赛停赛，奥利塞被孔帕尼周六明确表态\"迈克尔大概无法出场\"（脚部疼痛、非肌肉伤），再加上门将乌尔比希颅骨挫伤后预防性缺席、由37岁的第三门将乌尔赖希首发。位置含义：没有中锋——媒体预测的9号位是19岁的科乔-埃沃拉，他本行是地区联赛边锋，禁区支点与背身做球消失；没有拦截型后腰——基米希与莱默尔同时缺阵，双后腰是帕夫洛维奇+比朔夫（均21-22岁），对霍芬海姆双前腰孔特/阿斯拉尼身后的保护强度下降。阵型对位：霍芬海姆3-4-2-1（鲍曼；库法尔、町田、罗斯；达吉姆、阿夫杜拉胡、普拉斯、维默尔；孔特、阿斯拉尼；赫洛热克/伦佩勒）——卡巴克停赛（申诉已撤回、4场禁赛）、哈伊达里与贝尔纳多缺阵后右中卫由右后卫库法尔客串，而两名正统翼卫贝尔纳多与让德雷（断腿）都不在，两翼只能由前锋出身的达吉姆与维默尔打；拜仁4-2-3-1（乌尔赖希；斯塔尼希奇、塔、于帕梅卡诺、布朗；帕夫洛维奇、比朔夫；卡尔/奥利塞、卡尔、迪亚斯；科乔-埃沃拉）。发布会表态：伊尔泽说\"我们迎来的是最强版本的拜仁\"、\"他们因为欧冠失利而更加锋利\"，同时承认霍芬海姆本季输球场次已创队史同期新高、且对拜仁近4场合计2:18；孔帕尼则强调霍芬海姆\"大量前插身后、传中出色、强度很高\"。动机：多特30分领跑、拜仁26分少赛一场落后4分，客队是必须拿分的一方；主队周四欧联客场4-1胜安德莱赫特后只有约71小时恢复且有比利时往返，拜仁是周二主场踢完欧冠。修正为0：乌尔比希与奥利塞的最终决定都在周六发布，已在周日早间的赔率中，官方3.71/4.15/1.59本身已把拜仁残阵的折价打进去。",
+    "risk": "拜仁近6场只赢2场、近5轮德甲只拿9分，周中主场3-5输给布拉格斯拉维亚（丢5球），防线在频繁变动中已有结构性松动；霍芬海姆近5个主场4胜，且两队近4次交手场场至少丢4球但主队也都能进球。一旦霍芬海姆先进球把比赛拖成对攻，1-1或2-1这种\"残阵拜仁被拖住\"的比分是最可能的死法。",
+    "verify": "拜仁中锋（科乔-埃沃拉是否真打9号位，还是格纳布里/卡尔顶在最前）、拜仁双后腰（帕夫洛维奇+比朔夫是否如媒体预测，还是改打单后腰）、霍芬海姆右中卫与右翼卫（库法尔是否继续客串右中卫、达吉姆是否继续打右翼卫）",
+    "conflict": "拜仁7人名单与 sport1、zerozero、livesoccertv、德甲官网、DAZN 的口径完全一致（基米希是停赛不是伤；奥利塞是\"极大概率缺席\"，孔帕尼说是脚部疼痛而非肌肉伤），因此 api-football 这份名单为真；它唯一漏掉的是门将乌尔比希（颅骨挫伤、预防性缺席，乌尔赖希首发）。霍芬海姆一侧有口径差异：德甲官网列 Gendrey 为 broken leg（thehardtackle 称伤到新年），api-football 记为踝；卡巴克是4场停赛（俱乐部撤回申诉）而非红牌；克拉马里奇德甲官网列为\"存疑\"、踢球者把他放在替补席（他缺席了周四欧联客场），不是确定缺阵；贝尔纳多德甲官网列为缺阵、thehardtackle 列为存疑。",
+    "sources": [
+     {
+      "title": "Bundesliga Matchday 13 probable teams（含 Hoffenheim vs Bayern 预测首发与 Out/Doubtful 名单）",
+      "url": "https://www.bundesliga.com/en/bundesliga/news/team-news-line-ups-2026-27-bayern-dortmund-fantasy-20707?refresh=20261211"
+     },
+     {
+      "title": "拜仁客战霍芬海姆前，乌尔比希伤缺乌尔赖希首发（编译自 FCBinside）",
+      "url": "https://m.dongqiudi.com/xinwen/407967"
+     },
+     {
+      "title": "拜仁客战霍芬海姆前，孔帕尼谈奥利塞伤情与于帕回归（编译自 Bavarian Football Works，含发布会原文）",
+      "url": "https://m.dongqiudi.com/xinwen/409301"
+     },
+     {
+      "title": "Nutzt Hoffenheim gegen Bayern die Gunst der Stunde?（kicker/DAZN：伊尔泽发布会全文、2:18 交锋、输球纪录）",
+      "url": "https://www.dazn.com/de-DE/news/fussball/nutzt-hoffenheim-gegen-bayern-die-gunst-der-stunde/1ru72kkqtlagf1o6831rau9r29"
+     },
+     {
+      "title": "Hoffenheim vs Bayern Munich Preview: Prediction, Probable Lineups, Team News & Key Stats（拜仁落后多特4分少赛一场、霍芬海姆距降级区6分）",
+      "url": "https://thehardtackle.com/round-up/2026/12/12/hoffenheim-vs-bayern-munich-preview-prediction-probable-lineups-team-news-key-stats/"
+     },
+     {
+      "title": "Kompanys neuer Neuner: Was der FC Bayern an Noah Codjo-Evora schätzt（19岁科乔-埃沃拉本行是地区联赛边锋）",
+      "url": "https://www.abendzeitung-muenchen.de/sport/fcbayern/kompanys-neuer-neuner-was-der-fc-bayern-an-noah-codjo-evora-schaetzt-art-1177377,PRINT?_FRAME=33"
+     },
+     {
+      "title": "FC Bayern: Jonas Urbig fällt wohl gegen TSG Hoffenheim aus（sport1：乌尔比希、奥利塞缺阵，格纳布里在列）",
+      "url": "https://www.sport1.de/news/fussball/bundesliga/2026/12/fc-bayern-jonas-urbig-faellt-wohl-gegen-tsg-hoffenheim-aus"
+     }
+    ]
+   },
+   "form_home": {
+    "n": 5,
+    "pts": 9,
+    "gf": 8,
+    "ga": 8,
+    "last": "2026-12-11"
+   },
+   "form_away": {
+    "n": 5,
+    "pts": 3,
+    "gf": 6,
+    "ga": 8,
+    "last": "2026-12-09"
+   }
+  },
+  {
+   "num": "周日017",
+   "league": "意甲",
+   "home": "帕尔马",
+   "away": "佛罗伦萨",
+   "date": "2026-12-14",
+   "time": "01:00",
+   "official": {
+    "H": 4.8,
+    "D": 3.85,
+    "A": 1.49
+   },
+   "books": {
+    "William Hill": {
+     "H": 5.0,
+     "D": 3.9,
+     "A": 1.6
+    },
+    "Bet365": {
+     "H": 5.5,
+     "D": 4.0,
+     "A": 1.62
+    },
+    "Marathonbet": {
+     "H": 5.5,
+     "D": 4.2,
+     "A": 1.6
+    },
+    "Betfair": {
+     "H": 5.5,
+     "D": 4.0,
+     "A": 1.62
+    },
+    "BetVictor": {
+     "H": 5.25,
+     "D": 4.0,
+     "A": 1.57
+    },
+    "Pinnacle": {
+     "H": 5.54,
+     "D": 4.18,
+     "A": 1.63
+    },
+    "SBO": {
+     "H": 4.63,
+     "D": 3.59,
+     "A": 1.58
+    },
+    "1xBet": {
+     "H": 5.66,
+     "D": 4.32,
+     "A": 1.65
+    },
+    "Betano": {
+     "H": 5.9,
+     "D": 4.15,
+     "A": 1.62
+    }
+   },
+   "injuries_home": [
+    {
+     "player": "S. Britschgi",
+     "type": "Missing Fixture",
+     "reason": "Thigh Injury"
+    },
+    {
+     "player": "G. Fabbian",
+     "type": "Missing Fixture",
+     "reason": "Red Card"
+    },
+    {
+     "player": "L. Valenti",
+     "type": "Missing Fixture",
+     "reason": "Coach's Decision"
+    }
+   ],
+   "injuries_away": [
+    {
+     "player": "F. Parisi",
+     "type": "Missing Fixture",
+     "reason": "Knee Injury - ACL"
+    },
+    {
+     "player": "M. Pongracic",
+     "type": "Missing Fixture",
+     "reason": "Muscle Injury"
+    },
+    {
+     "player": "R. Sottil",
+     "type": "Missing Fixture",
+     "reason": "Back Injury"
+    },
+    {
+     "player": "V. Valdepenas",
+     "type": "Missing Fixture",
+     "reason": "Muscle Injury"
+    },
+    {
+     "player": "N. Fagioli",
+     "type": "Questionable",
+     "reason": "Illness"
+    }
+   ],
+   "venue": "Ennio Tardini",
+   "referee": "Davide Massa",
+   "api_league": "Serie A",
+   "api_country": "Italy",
+   "p_market": [
+    0.16901755750644076,
+    0.22970602773111054,
+    0.6012764147624486
+   ],
+   "p_model": [
+    0.16901755750644076,
+    0.22970602773111054,
+    0.6012764147624486
+   ],
+   "market_sd": [
+    0.003629776526533208,
+    0.00401228458044616,
+    0.005415548109659803
+   ],
+   "ev": {
+    "H": -0.18871572396908431,
+    "D": -0.11563179323522443,
+    "A": -0.10409814200395151
+   },
+   "contrib": {
+    "market": 0.0,
+    "injury": 0.0,
+    "rest": -0.0,
+    "form": -0.0,
+    "llm": 0.5
+   },
+   "llm_raw": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "raw_factors": {
+    "injury_diff": 2.0,
+    "rest_diff": -1.0,
+    "form_diff": -1.0
+   },
+   "divergence": 0.0,
+   "intel": {
+    "direction": "客胜",
+    "confidence": "中",
+    "basis": "帕尔马周六下午最后一练折损中卫迭戈·卡洛斯（左腿肌肉不适），24人名单已把他剔除，而 DAZN、ViolaNews 的预计首发仍把他排进三中卫，Sky 与 ParmaLive 的更新版才是真实结构：队长德尔普拉托从右翼卫回撤打右中卫（与特罗伊洛、恩迪亚耶搭档），由攻击型中场克雷马斯基顶右翼卫——位置含义是右路从\"翼卫+中卫\"变成\"中场+边卫\"，边路保护与回追速度都会下降。佛罗伦萨是4-3-2-1\"圣诞树\"（德赫亚；希门尼斯、德拉古辛、拉涅利；若昂·马里奥；恩多尔、奥拉伊、布雷夏尼尼；马斯塔图奥诺、阿塔/贡萨尔维斯；佩莱格里诺），瓦诺利发布会明确\"维耶里和法乔利都可以出战\"、\"巴尔德佩尼亚斯伤情不轻\"、\"庞格拉契奇下周才恢复合练、帕里西还在跟训但没准备好\"；位置含义是左后卫只能由右脚的攻击手若昂·马里奥客串（意媒原话：左路唯一真正的选择就是若昂·马里奥），帕尔马右路会持续打这一点，但帕尔马已连续两轮零进球（0-3弗罗西诺内、0-1米兰）、四连败后积8分垫底。动机：两队都在保级区（帕尔马8分第20、佛罗伦萨12分第16），吉拉迪诺对旧主喊出\"要有饥饿感、带着健康的疯狂\"；佛罗伦萨刚3-1胜卡利亚里，但本季从未取得联赛两连胜，且周三还有意大利杯客场对那不勒斯。修正为0：卡洛斯的缺阵在周六傍晚公布、周日早间赔率已含，官方4.80/3.85/1.49已把主队压到17%以下。",
+    "risk": "佛罗伦萨本季场场失球、至今没有一场零封（12/8对卡利亚里是3-1），左后卫是客串、中卫是德拉古辛+拉涅利这条非主力组合；帕尔马是\"必须赢\"的一方且在主场，一旦先进球把比赛压成低节奏消耗战，客胜最容易死在一场1-1。",
+    "verify": "帕尔马三中卫（德尔普拉托是否真回撤打右中卫，还是卡尔博尼/德罗布尼奇）、帕尔马右翼卫（克雷马斯基是否首发）、佛罗伦萨左后卫（若昂·马里奥是否如瓦诺利所说打满左路，还是维耶里/多多改打左路）",
+    "conflict": "api-football 漏掉了本场最关键的一条：帕尔马中卫迭戈·卡洛斯在周六最后一练左腿肌肉不适、已不在24人名单（Fantacalcio/ParmaLive/FirenzeViola/LaViola 均报道）。api-football 标 Britschgi（大腿）缺阵，实际他已回到大名单（ParmaLive 明确\"torna Britschgi\"，但预计只能替补）；Fabbian 确实是停赛（Sky/ViolaNews 均写 squalificato，原因我未能独立核实是否为红牌）；Valenti 确实不在可用名单（ViolaNews 的 Indisponibili 列出 Valenti、De Martis），但\"教练决定\"这个理由无法核实。佛罗伦萨一侧：Fagioli 被 api-football 标为\"病\"缺阵，实际瓦诺利已确认他可以出战并进入官方20人名单（肠胃不适已恢复）——这是错的；R. Sottil 在任何来源的名单里都不存在（佛罗伦萨官方20人名单无此人），该条无法交叉验证；Parisi/Pongracic/Valdepeñas 三条属实；另 api-football 未列维耶里（已复出、进入名单）。",
+    "sources": [
+     {
+      "title": "帕尔马公布对阵佛罗伦萨名单 迭戈·卡洛斯伤缺（编译自 Fantacalcio，含24人名单）",
+      "url": "https://m.dongqiudi.com/xinwen/409494"
+     },
+     {
+      "title": "I convocati di Gilardino per Parma-Fiorentina: torna Britschgi. Assente Diego Carlos（ParmaLive）",
+      "url": "https://m.parmalive.com/primo-piano/convocati-gilardino-parma-fiorentina-257681"
+     },
+     {
+      "title": "Verso Parma-Fiorentina: Gila con Cremaschi a destra. Chi tra Lontani e Touré?（ParmaLive：队长回撤三中卫、克雷马斯基打右翼卫）",
+      "url": "https://m.parmalive.com/primo-piano/i-verso-i-parma-fiorentina-gila-cremaschi-destra-lontani-toure-257696"
+     },
+     {
+      "title": "Parma Fiorentina, le probabili formazioni della partita di Serie A（Sky Sport：卡洛斯伤缺后的更新版预计首发）",
+      "url": "https://sport.sky.it/calcio/serie-a/2026/12/12/parma-fiorentina-probabili-formazioni-15-giornata"
+     },
+     {
+      "title": "Parma-Fiorentina, le probabili formazioni: le conferme di Vanoli, un dubbio davanti（ViolaNews：若昂·马里奥左后卫、双方 Indisponibili）",
+      "url": "https://www.violanews.com/formazioni/parma-fiorentina-le-probabili-formazioni-le-conferme-di-vanoli-un-dubbio-davanti/"
+     },
+     {
+      "title": "瓦诺利：维耶里和法乔利可出战帕尔马；巴尔德佩尼亚斯伤情不轻（编译自《米兰体育报》发布会）",
+      "url": "http://news.qq.com/rain/a/20261212A00ZIK00"
+     },
+     {
+      "title": "帕尔马迎战佛罗伦萨前，吉拉迪诺：球队需要饥饿感（编译自 TuttoMercatoWeb 发布会全文）",
+      "url": "https://m.dongqiudi.com/xinwen/405536"
+     },
+     {
+      "title": "帕尔马连续两场未进球，主场迎战佛罗伦萨（帕尔马8分垫底、佛罗伦萨12分）",
+      "url": "https://m.dongqiudi.com/xinwen/410318"
+     },
+     {
+      "title": "帕尔马主场迎战佛罗伦萨，紫百合本赛季从未连胜",
+      "url": "https://m.dongqiudi.com/xinwen/409168"
+     },
+     {
+      "title": "Parma - Fiorentina: i convocati（佛罗伦萨官方20人名单）",
+      "url": "https://www.acffiorentina.com/news/convocati-121226"
+     }
+    ]
+   },
+   "form_home": {
+    "n": 5,
+    "pts": 6,
+    "gf": 5,
+    "ga": 11,
+    "last": "2026-12-07"
+   },
+   "form_away": {
+    "n": 5,
+    "pts": 7,
+    "gf": 9,
+    "ga": 9,
+    "last": "2026-12-08"
+   }
+  },
+  {
+   "num": "周日018",
+   "league": "英超",
+   "home": "水晶宫",
+   "away": "曼联",
+   "date": "2026-12-14",
+   "time": "03:00",
+   "official": {
+    "H": 2.8,
+    "D": 3.5,
+    "A": 2.02
+   },
+   "books": {
+    "William Hill": {
+     "H": 3.0,
+     "D": 3.6,
+     "A": 2.1
+    },
+    "Bet365": {
+     "H": 3.2,
+     "D": 3.8,
+     "A": 2.1
+    },
+    "Marathonbet": {
+     "H": 3.18,
+     "D": 3.86,
+     "A": 2.18
+    },
+    "Betfair": {
+     "H": 3.3,
+     "D": 3.75,
+     "A": 2.1
+    },
+    "BetVictor": {
+     "H": 3.1,
+     "D": 3.8,
+     "A": 2.05
+    },
+    "Pinnacle": {
+     "H": 3.2,
+     "D": 3.95,
+     "A": 2.15
+    },
+    "SBO": {
+     "H": 2.86,
+     "D": 3.42,
+     "A": 2.05
+    },
+    "1xBet": {
+     "H": 3.23,
+     "D": 3.92,
+     "A": 2.22
+    },
+    "Betano": {
+     "H": 3.15,
+     "D": 3.8,
+     "A": 2.12
+    }
+   },
+   "injuries_home": [
+    {
+     "player": "B. Chilwell",
+     "type": "Missing Fixture",
+     "reason": "Illness"
+    },
+    {
+     "player": "C. Riad",
+     "type": "Missing Fixture",
+     "reason": "Knee Injury - ACL"
+    },
+    {
+     "player": "J. Larsen",
+     "type": "Questionable",
+     "reason": "Ankle Injury"
+    },
+    {
+     "player": "T. Mitchell",
+     "type": "Questionable",
+     "reason": "Knee Injury"
+    },
+    {
+     "player": "I. Sarr",
+     "type": "Questionable",
+     "reason": "Groin Injury"
+    }
+   ],
+   "injuries_away": [
+    {
+     "player": "C. Baleba",
+     "type": "Missing Fixture",
+     "reason": "Thigh Injury"
+    },
+    {
+     "player": "K. Mainoo",
+     "type": "Missing Fixture",
+     "reason": "Illness"
+    },
+    {
+     "player": "L. Martinez",
+     "type": "Missing Fixture",
+     "reason": "Injury"
+    },
+    {
+     "player": "M. Rashford",
+     "type": "Missing Fixture",
+     "reason": "Hip Injury"
+    },
+    {
+     "player": "B. Sesko",
+     "type": "Missing Fixture",
+     "reason": "Leg Injury"
+    },
+    {
+     "player": "M. Ugarte",
+     "type": "Missing Fixture",
+     "reason": "Knee Injury - ACL"
+    },
+    {
+     "player": "L. Yoro",
+     "type": "Missing Fixture",
+     "reason": "Hamstring Injury"
+    }
+   ],
+   "venue": "Selhurst Park",
+   "referee": null,
+   "api_league": "Premier League",
+   "api_country": "England",
+   "p_market": [
+    0.299088117159814,
+    0.24752704703724454,
+    0.4533848358029416
+   ],
+   "p_model": [
+    0.299088117159814,
+    0.2475270470372445,
+    0.4533848358029416
+   ],
+   "market_sd": [
+    0.006235133451018712,
+    0.0036720167960861746,
+    0.006139604548057136
+   ],
+   "ev": {
+    "H": -0.1625532719525209,
+    "D": -0.13365533536964425,
+    "A": -0.08416263167805793
+   },
+   "contrib": {
+    "market": 0.0,
+    "injury": 0.0,
+    "rest": 0.0,
+    "form": 0.0,
+    "llm": 0.5
+   },
+   "llm_raw": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "raw_factors": {
+    "injury_diff": 2.0,
+    "rest_diff": 2.0,
+    "form_diff": 2.0
+   },
+   "divergence": 2.7755575615628914e-17,
+   "intel": {
+    "direction": "客胜",
+    "confidence": "低",
+    "basis": "赛程与轮换的不对称是本场核心事实：水晶宫周四欧联客场2-2平雅盖隆（波兰），弗兰克轮换8人——马特塔、沃顿、镰田大地、卡诺特全部替补或未出场，首发是亨德森、迪萨西、阿哈诺尔、卡莱利、蒂姆伯、麦克尼尔、奥索里奥、斯特兰德·拉森、恩凯蒂亚；但弗兰克自己仍在抱怨\"任何教练都更想要4天而不是2天\"、并强调波兰往返导致无法训练——市场如果按\"周四欧战客场\"给主队折价，折价打在了已经被提前轮休过的阵容上。位置含义：左翼卫是水晶宫真正的空缺——奇尔韦尔（病，FotMob 与 betfootball 已列缺阵）、米切尔（膝，约50%）、富安健洋（小腿/跟腱，刚复出又是疑问），媒体预测的3-4-2-1左翼卫仍是奇尔韦尔，一旦三人都上不了，只能由边锋麦克尼尔或中卫客串，曼联右路（姆贝乌莫+达洛特）会直接打这一点。曼联方面波切蒂诺确认利桑德罗·马丁内斯与约罗缺阵（\"我们有足够的人手应付中卫位置\"），预计是马奎尔+德里赫特/海文这条偏慢的组合，而水晶宫最有效的路径正是马特塔对马奎尔的第一点争抢加皮诺/奥索里奥的第二落点；泰勒曼斯欧冠停赛复出、体能充沛，拉什福德已随队训练三周、可能进入名单。动机：这是第19名对第20名的保级六分战（曼联11分、水晶宫8分），波切蒂诺要带队首次脱离降级区，弗兰克则还在等个人英超首胜（近两轮对切尔西、维拉都是终场前被绝平/逆转）。修正为0：以上均为周六至周日早间的公开信息，已在赔率中。",
+    "risk": "水晶宫2胜2平10负、净胜球-17，弗兰克治下\"终场前丢分\"是结构性风险，媒体预测阵容里左翼卫与第二中锋（斯特兰德·拉森脚踝存疑）同时不确定；反过来说，曼联中卫缺人、9号位只能由库尼亚客串（舍什科伤缺），一旦被马特塔先进球，客胜同样容易死在一场2-1或1-1。",
+    "verify": "水晶宫左翼卫（奇尔韦尔/米切尔/富安健洋谁能上，或是否由麦克尼尔/卡诺特客串）、水晶宫中锋（斯特兰德·拉森脚踝伤是否影响马特塔的搭档与弗兰克提到的3-5-2双前锋方案）、曼联中卫（德里赫特还是海文搭档马奎尔）",
+    "conflict": "曼联7人名单中6条属实（巴莱巴、乌加特、舍什科仍缺阵；马丁内斯与约罗确认缺阵；梅努因病缺席近两场、仍是疑问），但 M. Rashford（髋）这条是错的：拉什福德已随队训练三周，波切蒂诺表示\"明天评估后可能进入比赛名单\"。api-football 未反映泰勒曼斯已服完欧冠停赛、可以首发。水晶宫5条（奇尔韦尔、里亚德、拉森、米切尔、萨尔）与我查到的口径一致，但强弱不同：里亚德与萨尔是确定缺阵，奇尔韦尔按 FotMob/betfootball 已缺阵，米切尔约50%，拉森在 betfootball 是存疑、FotMob 已列缺阵；api-football 漏了 Evann Guessand（确定缺阵）与富安健洋（小腿/跟腱存疑）。",
+    "sources": [
+     {
+      "title": "Team news for United's Palace clash（曼联官网：波切蒂诺发布会、水晶宫周四8人轮换、奇尔韦尔生病、3-5-2 变阵提示）",
+      "url": "https://www.manutd.com/en/news/team-news-crystal-palace-v-man-united-13-dec-2027"
+     },
+     {
+      "title": "Frank: The fans will play a huge part（水晶宫官网：弗兰克发布会，2天对4天、波兰往返、首个英超胜）",
+      "url": "https://www.cpfc.co.uk/news/first-team/thomas-frank-previews-manchester-united-the-fans-will-play-a-huge-part/"
+     },
+     {
+      "title": "The Opposite View: Pochettino prepares for Palace（水晶宫官网：波切蒂诺\"race to believe\"、曼联第19名）",
+      "url": "https://www.cpfc.co.uk/news/match-previews/the-opposite-view-palace-manchester-united-pochettino-frank/"
+     },
+     {
+      "title": "Predicted line-ups for Premier League teams in Matchweek 15（英超官网：水晶宫左翼卫与第二个前腰悬念、曼联中卫悬念）",
+      "url": "https://www.premierleague.com/en/news/4790314/predicted-line-ups-for-premier-league-teams-in-matchweek-15"
+     },
+     {
+      "title": "Jagiellonia Białystok vs Crystal Palace（FotMob：周四轮换后的实际首发与不可用名单）",
+      "url": "https://www.fotmob.com/en-GB/matches/jagiellonia-biaystok-vs-crystal-palace/15c8la"
+     },
+     {
+      "title": "Crystal Palace vs Manchester United Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats（马特塔对马奎尔的第一点对位）",
+      "url": "https://footby.one/en/news/post/2026-12-13-crystal-palace-vs-manchester-united-preview-prediction-probable-lineups-tactics-team-news--key-stats"
+     },
+     {
+      "title": "Crystal Palace vs Manchester United Prediction, Stats & Lineups（积分、净胜球、双方预测首发）",
+      "url": "https://www.squawka.com/us/news/premier-league/match-preview-crystal-palace-vs-manchester-united-13-12-26-premier-league/"
+     },
+     {
+      "title": "Crystal Palace v Man Utd Prediction, Line-ups & Tips（奇尔韦尔因病缺阵，拉森/米切尔/萨尔存疑）",
+      "url": "https://betfootball.com/predictions/crystal-palace-vs-manchester-united-2026-12-13"
+     }
+    ]
+   },
+   "form_home": {
+    "n": 5,
+    "pts": 9,
+    "gf": 10,
+    "ga": 11,
+    "last": "2026-12-11"
+   },
+   "form_away": {
+    "n": 5,
+    "pts": 7,
+    "gf": 7,
+    "ga": 10,
+    "last": "2026-12-09"
+   }
+  },
+  {
+   "num": "周日019",
+   "league": "意甲",
+   "home": "那不勒斯",
+   "away": "AC米兰",
+   "date": "2026-12-14",
+   "time": "03:45",
+   "official": {
+    "H": 2.06,
+    "D": 3.25,
+    "A": 2.9
+   },
+   "books": {
+    "William Hill": {
+     "H": 2.25,
+     "D": 3.3,
+     "A": 3.0
+    },
+    "Bet365": {
+     "H": 2.3,
+     "D": 3.4,
+     "A": 3.1
+    },
+    "Marathonbet": {
+     "H": 2.31,
+     "D": 3.52,
+     "A": 3.18
+    },
+    "Betfair": {
+     "H": 2.3,
+     "D": 3.4,
+     "A": 3.1
+    },
+    "BetVictor": {
+     "H": 2.25,
+     "D": 3.3,
+     "A": 3.1
+    },
+    "Pinnacle": {
+     "H": 2.34,
+     "D": 3.52,
+     "A": 3.14
+    },
+    "SBO": {
+     "H": 2.28,
+     "D": 3.11,
+     "A": 2.71
+    },
+    "1xBet": {
+     "H": 2.35,
+     "D": 3.58,
+     "A": 3.23
+    },
+    "Betano": {
+     "H": 2.32,
+     "D": 3.45,
+     "A": 3.05
+    }
+   },
+   "injuries_home": [
+    {
+     "player": "A. Buongiorno",
+     "type": "Missing Fixture",
+     "reason": "Knee Injury"
+    },
+    {
+     "player": "David Neres",
+     "type": "Missing Fixture",
+     "reason": "Muscle Injury"
+    },
+    {
+     "player": "A. Meret",
+     "type": "Missing Fixture",
+     "reason": "Back Injury"
+    },
+    {
+     "player": "A. Vergara",
+     "type": "Missing Fixture",
+     "reason": "Injury"
+    }
+   ],
+   "injuries_away": [
+    {
+     "player": "S. Chukwueze",
+     "type": "Missing Fixture",
+     "reason": "Hip Injury"
+    },
+    {
+     "player": "P. Estupinan",
+     "type": "Missing Fixture",
+     "reason": "Knee Injury"
+    },
+    {
+     "player": "M. Gabbia",
+     "type": "Missing Fixture",
+     "reason": "Thigh Injury"
+    },
+    {
+     "player": "R. Loftus-Cheek",
+     "type": "Missing Fixture",
+     "reason": "Thigh Injury"
+    },
+    {
+     "player": "A. Rabiot",
+     "type": "Missing Fixture",
+     "reason": "Thigh Injury"
+    },
+    {
+     "player": "A. Saelemaekers",
+     "type": "Missing Fixture",
+     "reason": "Ankle Injury"
+    },
+    {
+     "player": "P. Terracciano",
+     "type": "Questionable",
+     "reason": "Shoulder Injury"
+    }
+   ],
+   "venue": "Maradona Stadium",
+   "referee": "Matteo Marcenaro",
+   "api_league": "Serie A",
+   "api_country": "Italy",
+   "p_market": [
+    0.41619730306213637,
+    0.2761640385892018,
+    0.30763865834866194
+   ],
+   "p_model": [
+    0.4161973030621363,
+    0.2761640385892018,
+    0.3076386583486619
+   ],
+   "market_sd": [
+    0.0065906188493050945,
+    0.0020394976435184346,
+    0.005891060828738158
+   ],
+   "ev": {
+    "H": -0.1426335556919992,
+    "D": -0.10246687458509418,
+    "A": -0.10784789078888057
+   },
+   "contrib": {
+    "market": 0.0,
+    "injury": 0.0,
+    "rest": -0.0,
+    "form": -0.0,
+    "llm": 0.5
+   },
+   "llm_raw": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "raw_factors": {
+    "injury_diff": 3.0,
+    "rest_diff": -2.0,
+    "form_diff": -2.0
+   },
+   "divergence": 5.551115123125783e-17,
+   "intel": {
+    "direction": "不确定",
+    "confidence": "低",
+    "basis": "本季两队身份与状态差距是最大事实：那不勒斯主帅是阿莱格里（对旧主米兰），球队19分排第9，近5轮联赛1胜1平3负、连续两轮零进球（主场0-1莱切、客场0-0萨索洛）；米兰主帅是阿莫林，33分排第4（10胜3平1负、进30丢14），各项赛事近5场全胜（5-1弗罗西诺内、4-2奥林匹亚科斯、1-0卡利亚里、1-0帕尔马、3-0桑德兰），本季意甲领先时长671分钟全联赛第一。位置含义集中在米兰一侧：拉比奥（大腿后侧肌纤维撕裂，1月才回）缺阵后中场只剩穆萨+41岁的莫德里奇，贾沙里与西塞都被意媒排在替补席；同时埃斯图皮尼安周六训练中膝伤离场、萨勒马克尔斯踝部手术长期缺阵，翼卫只能由中卫托莫里和边锋莫雷拉/迪亚瓦拉客串，3-4-2-1（落防5-4-1）两侧的横向保护是结构性弱点，正好对上波利塔诺与朗的边路以及德布劳内/麦克托米奈的插上。那不勒斯一侧：米林科维奇-萨维奇顶替背伤缺阵的梅雷特，布翁乔尔诺、内雷斯、维尔加拉长期缺阵，洛博特卡刚恢复合练但预计仍是吉尔莫首发；霍伊伦本季转化率仅9.7%（31射3球）。动机与发布会：阿莱格里被意媒称\"已无容错空间\"，周中欧冠2-1胜布鲁日才压下下课传闻；米兰周四欧联主场3-0胜桑德兰后只有约3天恢复。修正为0：拉比奥缺阵的 Opta 数据（在场63%胜率/场均2.1分、缺阵33%/1.4分）与埃斯图皮尼安伤情均在周六发布并被赔率吸收，官方2.06/3.25/2.90已把主队定在41.6%，我没有能证明市场错价的临场信息。",
+    "risk": "这场最可能的死法是\"状态与定价的背离\"：米兰带着五连胜与33分来客场，市场仍把主队定在41.6%；但那不勒斯近4次联赛交手赢下3次（含最近两次马拉多纳），且米兰左路（拉比奥+埃斯图皮尼安同时缺阵）是最容易被针对的一侧。另一层风险是那不勒斯进攻端本季极不稳定，一旦先丢球，主胜方向会直接死在一场0-1或1-1。",
+    "verify": "米兰翼卫（托莫里是否打右翼卫、莫雷拉/迪亚瓦拉分居哪一侧）、米兰后腰（穆萨+莫德里奇是否锁定，贾沙里是否如 MilanNews 所说替补）、那不勒斯中场（洛博特卡是否进入首发顶掉吉尔莫）",
+    "conflict": "api-football 的米兰7人名单与 MilanNews/areanapoli/SempreMilan 的口径完全一致（拉比奥、丘库埃泽、洛夫图斯-奇克、加比亚、萨勒马克尔斯、泰拉恰诺、埃斯图皮尼安），那不勒斯4人（布翁乔尔诺、梅雷特、内雷斯、维尔加拉）也一致。api-football 未反映的是：洛博特卡与阿利松·桑托斯已恢复合练；以及\"吉拉\"（Mario Gila，膝伤）与加比亚是两个不同球员——吉拉已康复并进入大名单、预计首发，加比亚则是累及肌腱的肌肉伤、1月才回。",
+    "sources": [
+     {
+      "title": "Napoli Milan, le probabili formazioni della partita di Serie A（Sky Sport：那不勒斯4-3-3、米兰3-4-3、托莫里打右翼卫）",
+      "url": "https://sport.sky.it/calcio/serie-a/2026/12/12/napoli-milan-probabili-formazioni-15-giornata"
+     },
+     {
+      "title": "Napoli-Milan: probabili formazioni. De Bruyne titolare, ballottaggio a sinistra（AreaNapoli：双方积分、伤停细节、拉比奥 Opta 数据、霍伊伦转化率）",
+      "url": "https://www.areanapoli.it/campionato/napoli-milan-probabili-formazioni_643832.html"
+     },
+     {
+      "title": "米兰对阵那不勒斯：吉拉复出，拉比奥缺阵（编译自 SempreMilan：埃斯图皮尼安训练中膝伤离场、三方案、伤病名单）",
+      "url": "https://m.dongqiudi.com/xinwen/409414"
+     },
+     {
+      "title": "米兰公布大名单：希拉入选，埃斯图皮尼安因膝伤缺席（跟队记者 Vitiello）",
+      "url": "https://m.dongqiudi.com/xinwen/410461"
+     },
+     {
+      "title": "AC米兰客战那不勒斯前，拉比奥缺阵胜率下滑（Opta：63%对33%、2.1分对1.4分）",
+      "url": "https://m.dongqiudi.com/xinwen/411485"
+     },
+     {
+      "title": "PROBABILE FORMAZIONE - Verso Napoli-Milan: riecco Gila! Panchina per Jashari e Cisse（MilanNews：米兰3-4-3）",
+      "url": "https://m.milannews.it/news/napoli-milan-probabili-formazioni-dove-vederla-tv-arbitro-serie-a-639184"
+     },
+     {
+      "title": "SKY - Napoli, la probabile formazione contro il Milan: ballottaggio Spinazzola-Olivera（Napoli Magazine）",
+      "url": "https://www.napolimagazine.com/in-evidenza/articolo/sky-napoli-la-probabile-formazione-contro-il-milan-ballottaggio-olivera-spinazzola-de-bruyne-gilmou-12-12-2026"
+     }
+    ]
+   },
+   "form_home": {
+    "n": 5,
+    "pts": 10,
+    "gf": 6,
+    "ga": 8,
+    "last": "2026-12-09"
+   },
+   "form_away": {
+    "n": 5,
+    "pts": 12,
+    "gf": 14,
+    "ga": 3,
+    "last": "2026-12-11"
+   }
+  },
+  {
+   "num": "周日020",
+   "league": "法甲",
+   "home": "里昂",
+   "away": "马赛",
+   "date": "2026-12-14",
+   "time": "03:45",
+   "official": {
+    "H": 1.87,
+    "D": 3.35,
+    "A": 3.27
+   },
+   "books": {
+    "William Hill": {
+     "H": 2.1,
+     "D": 3.4,
+     "A": 3.2
+    },
+    "Bet365": {
+     "H": 2.15,
+     "D": 3.5,
+     "A": 3.3
+    },
+    "Marathonbet": {
+     "H": 2.21,
+     "D": 3.68,
+     "A": 3.25
+    },
+    "Betfair": {
+     "H": 2.2,
+     "D": 3.5,
+     "A": 3.3
+    },
+    "BetVictor": {
+     "H": 2.1,
+     "D": 3.5,
+     "A": 3.0
+    },
+    "Pinnacle": {
+     "H": 2.19,
+     "D": 3.52,
+     "A": 3.43
+    },
+    "SBO": {
+     "H": 2.16,
+     "D": 3.14,
+     "A": 2.85
+    },
+    "1xBet": {
+     "H": 2.25,
+     "D": 3.74,
+     "A": 3.3
+    },
+    "Betano": {
+     "H": 2.2,
+     "D": 3.5,
+     "A": 3.2
+    }
+   },
+   "injuries_home": [
+    {
+     "player": "M. Bidstrup",
+     "type": "Missing Fixture",
+     "reason": "Foot Injury"
+    },
+    {
+     "player": "L. Diarra",
+     "type": "Missing Fixture",
+     "reason": "Injury"
+    },
+    {
+     "player": "J. Duranville",
+     "type": "Missing Fixture",
+     "reason": "Inactive"
+    },
+    {
+     "player": "A. Gomes Rodriguez",
+     "type": "Missing Fixture",
+     "reason": "Muscle Injury"
+    },
+    {
+     "player": "C. Mata",
+     "type": "Missing Fixture",
+     "reason": "Muscle Injury"
+    },
+    {
+     "player": "T. Morton",
+     "type": "Missing Fixture",
+     "reason": "Groin Injury"
+    },
+    {
+     "player": "L. Openda",
+     "type": "Missing Fixture",
+     "reason": "Leg Injury"
+    },
+    {
+     "player": "M. Ouedraogo",
+     "type": "Missing Fixture",
+     "reason": "Knee Injury - ACL"
+    },
+    {
+     "player": "P. Sulc",
+     "type": "Missing Fixture",
+     "reason": "Knee Injury"
+    }
+   ],
+   "injuries_away": [
+    {
+     "player": "D. Cornelius",
+     "type": "Missing Fixture",
+     "reason": "Hip Injury"
+    },
+    {
+     "player": "Emerson",
+     "type": "Missing Fixture",
+     "reason": "Knee Injury"
+    },
+    {
+     "player": "P. Hojbjerg",
+     "type": "Missing Fixture",
+     "reason": "Back Injury"
+    }
+   ],
+   "venue": "Groupama Stadium",
+   "referee": "Clement Turpin",
+   "api_league": "Ligue 1",
+   "api_country": "France",
+   "p_market": [
+    0.44071401003371685,
+    0.26858029230863334,
+    0.2907056976576498
+   ],
+   "p_model": [
+    0.4407140100337169,
+    0.26858029230863334,
+    0.29070569765764986
+   ],
+   "market_sd": [
+    0.007407115952877968,
+    0.005615836166168064,
+    0.00811641396264846
+   ],
+   "ev": {
+    "H": -0.17586480123694936,
+    "D": -0.10025602076607831,
+    "A": -0.04939236865948493
+   },
+   "contrib": {
+    "market": 0.0,
+    "injury": -0.0,
+    "rest": 0.0,
+    "form": -0.0,
+    "llm": 0.5
+   },
+   "llm_raw": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "raw_factors": {
+    "injury_diff": -6.0,
+    "rest_diff": 0.0,
+    "form_diff": -3.0
+   },
+   "divergence": 5.551115123125783e-17,
+   "intel": {
+    "direction": "不确定",
+    "confidence": "低",
+    "basis": "里昂的长伤停名单经俱乐部周六公布的21人大名单核实为真：奥彭达（腓骨骨裂，《队报》确认）、舒尔茨（膝）、莫顿（腹股沟）、马塔（肌肉）、比斯特鲁普、杜兰维尔、韦德拉奥戈（膝ACL）、戈麦斯·罗德里格斯（大腿）全部不在名单里，且\"没有任何伤员复出\"，维森斯只能原样沿用周四欧联2-2平圣吉罗斯联合的那套阵容（只因联赛名单上限把安赫尔·加西亚下放预备队）。位置含义是本场核心变量：名单里唯一的中锋是年轻的伊姆贝尔，媒体预测的4-3-3（格雷夫；阿布内尔、尼亚卡特、巴谢尔、阿特卡梅；泰斯曼、托利索、梅拉；努阿马、中村、博达什）是把边锋博达什顶在最前面——禁区支点消失后里昂只能靠托利索前插与两翼内切，马赛中卫阿格尔与埃甘-莱利不必再盯人、可以把防线前提压缩托利索的接球空间；betfootball 统计奥彭达、舒尔茨、莫顿三人合计约占里昂本季进球与射门的24%。阵型对位：马赛4-2-3-1（德朗热；维阿、埃甘-莱利、阿格尔、加西亚；纳迪、孔多比亚/赫伊别尔；阿卜德利、哈里特、伊戈尔·派尚；古伊里），派尚打里昂右后卫阿特卡梅（马塔缺阵后的顶替者）这一点是马赛最现实的进球路径；里昂周四两球领先被追平、欧联四轮不胜，\"守不住优势\"的老毛病对上马赛近4场只丢1球、联赛连续9场进球。动机：马赛主帅热内西奥是里昂旧帅（托利索称\"感觉很奇怪\"），这是法甲第2对第4、只差1分的奥林匹克德比；里昂12月17日还要赴巴黎接受 DNCG 听证（主席康已提供覆盖本季的银行担保，预计无新增限制）。修正为0：奥彭达与舒尔茨的缺阵在周六晚的名单与《队报》报道中已公开，周日早间赔率（1xBet 2.25/3.72/3.31，与市场0.441/0.269/0.291一致）已含。",
+    "risk": "市场把里昂定在44%主要靠主场（近4个法甲主场进9球、近3次主场对马赛赢2次），但主场\"守不住领先\"是结构性问题；反方向的风险是马赛进攻端偏软（古伊里、派尚、哈里特都不是高效射手）且赫伊别尔（坐骨神经痛）未必能上，一旦里昂先进球，1-1是最可能的死法。",
+    "verify": "里昂中锋（博达什是否真打9号位，还是伊姆贝尔/梅拉顶在最前）、马赛后腰（赫伊别尔能否进入大名单首发，还是孔多比亚+纳迪）、里昂右后卫（阿特卡梅是否继续顶替马塔，对位派尚）",
+    "conflict": "api-football 里昂9人名单中8人与俱乐部大名单一致，但\"L. Diarra(伤)\"这一条我在任何来源里都没查到（21人名单中无此人），无法交叉验证；奥彭达的伤是腓骨骨裂而非泛指的\"腿伤\"。api-football 把赫伊别尔标为\"背伤缺阵\"，实际是坐骨神经痛导致他缺席周四欧联，周六已恢复合练（前15分钟对媒体开放），能否出战里昂未定；科内利乌斯（髋）确实是疑问、埃默森·帕尔米耶里（膝）确认缺阵且预计下周才复出。",
+    "sources": [
+     {
+      "title": "里昂多人伤缺迎战马赛，德比大名单公布（编译自 Foot Mercato：8人缺阵、无一复出、几乎沿用周四阵容）",
+      "url": "https://m.dongqiudi.com/xinwen/409186"
+     },
+     {
+      "title": "OL – OM : un seul changement dans le groupe de Vicens（里昂21人完整名单，与周四欧联一致）",
+      "url": "https://www.olympique-et-lyonnais.com/ol-om-un-seul-changement-dans-le-groupe-de-vicens,416835.html"
+     },
+     {
+      "title": "马赛客战里昂前获利好，赫伊别尔恢复合练（编译自 Foot Mercato：坐骨神经痛、科内利乌斯与埃默森缺阵）",
+      "url": "https://m.dongqiudi.com/xinwen/408599"
+     },
+     {
+      "title": "Lyon vs Marseille : les compos probables avant le choc（226foot：博达什顶在最前、马赛4-2-3-1、1xBet 2.25/3.72/3.31）",
+      "url": "https://226foot.com/lyon-vs-marseille-les-compos-probables-avant-le-choc/"
+     },
+     {
+      "title": "Lyon vs Marseille Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats（里昂两球领先被追平、马赛4场只丢1球）",
+      "url": "https://www.footby.one/en/news/post/2026-12-12-lyon-vs-marseille-preview-prediction-probable-lineups-tactics-team-news--key-stats"
+     },
+     {
+      "title": "里昂将赴巴黎接受DNCG财务审查（12月17日听证、康提供银行担保）",
+      "url": "https://m.dongqiudi.com/xinwen/407587"
+     },
+     {
+      "title": "Lyon vs Marseille prediction and betting tips（唯一可用中锋是伊姆贝尔与梅拉）",
+      "url": "https://dailysports.net/predictions/lyon-ready-to-halt-in-form-marseille-lyon-vs-marseille-prediction/"
+     },
+     {
+      "title": "Lyon v Marseille Prediction, Line-ups & Tips（奥彭达、舒尔茨、莫顿合计约占进球与射门24%）",
+      "url": "https://betfootball.com/predictions/lyon-vs-marseille-2026-12-13"
+     }
+    ]
+   },
+   "form_home": {
+    "n": 5,
+    "pts": 7,
+    "gf": 6,
+    "ga": 10,
+    "last": "2026-12-11"
+   },
+   "form_away": {
+    "n": 5,
+    "pts": 10,
+    "gf": 7,
+    "ga": 5,
+    "last": "2026-12-11"
+   }
+  }
+ ],
+ "tickets_front": [
+  {
+   "variant": "base",
+   "alpha": 0,
+   "legs": [
+    {
+     "num": "周日006",
+     "league": "西甲",
+     "home": "马竞",
+     "away": "巴伦西亚",
+     "pick": "H",
+     "p": 0.702843033687442,
+     "o": 1.21
+    },
+    {
+     "num": "周日008",
+     "league": "英超",
+     "home": "阿森纳",
+     "away": "伯恩茅斯",
+     "pick": "H",
+     "p": 0.6018001398108843,
+     "o": 1.43
+    },
+    {
+     "num": "周日017",
+     "league": "意甲",
+     "home": "帕尔马",
+     "away": "佛罗伦萨",
+     "pick": "A",
+     "p": 0.6012764147624486,
+     "o": 1.49
+    },
+    {
+     "num": "周日016",
+     "league": "德甲",
+     "home": "霍芬海姆",
+     "away": "拜仁",
+     "pick": "A",
+     "p": 0.5187055971339303,
+     "o": 1.59
+    },
+    {
+     "num": "周日004",
+     "league": "澳超",
+     "home": "西悉尼",
+     "away": "惠灵顿",
+     "pick": "H",
+     "p": 0.5119977863928843,
+     "o": 1.68
+    },
+    {
+     "num": "周日015",
+     "league": "英超",
+     "home": "考文垂",
+     "away": "维拉",
+     "pick": "A",
+     "p": 0.4979678154750739,
+     "o": 1.74
+    },
+    {
+     "num": "周日007",
+     "league": "荷甲",
+     "home": "格罗宁根",
+     "away": "费耶诺德",
+     "pick": "A",
+     "p": 0.4860105799677271,
+     "o": 1.8
+    },
+    {
+     "num": "周日002",
+     "league": "日乙",
+     "home": "磐田喜悦",
+     "away": "新潟天鹅",
+     "pick": "H",
+     "p": 0.4843379844264622,
+     "o": 1.81
+    }
+   ],
+   "hit": 0.007917158572966052,
+   "odds": 39.040413644520285,
+   "ev": -0.6909108544221454
+  },
+  {
+   "variant": "base",
+   "alpha": 0.6,
+   "legs": [
+    {
+     "num": "周日006",
+     "league": "西甲",
+     "home": "马竞",
+     "away": "巴伦西亚",
+     "pick": "H",
+     "p": 0.702843033687442,
+     "o": 1.21
+    },
+    {
+     "num": "周日017",
+     "league": "意甲",
+     "home": "帕尔马",
+     "away": "佛罗伦萨",
+     "pick": "A",
+     "p": 0.6012764147624486,
+     "o": 1.49
+    },
+    {
+     "num": "周日008",
+     "league": "英超",
+     "home": "阿森纳",
+     "away": "伯恩茅斯",
+     "pick": "H",
+     "p": 0.6018001398108843,
+     "o": 1.43
+    },
+    {
+     "num": "周日004",
+     "league": "澳超",
+     "home": "西悉尼",
+     "away": "惠灵顿",
+     "pick": "H",
+     "p": 0.5119977863928843,
+     "o": 1.68
+    },
+    {
+     "num": "周日015",
+     "league": "英超",
+     "home": "考文垂",
+     "away": "维拉",
+     "pick": "A",
+     "p": 0.4979678154750739,
+     "o": 1.74
+    },
+    {
+     "num": "周日007",
+     "league": "荷甲",
+     "home": "格罗宁根",
+     "away": "费耶诺德",
+     "pick": "A",
+     "p": 0.4860105799677271,
+     "o": 1.8
+    },
+    {
+     "num": "周日002",
+     "league": "日乙",
+     "home": "磐田喜悦",
+     "away": "新潟天鹅",
+     "pick": "H",
+     "p": 0.4843379844264622,
+     "o": 1.81
+    },
+    {
+     "num": "周日018",
+     "league": "英超",
+     "home": "水晶宫",
+     "away": "曼联",
+     "pick": "A",
+     "p": 0.4533848358029416,
+     "o": 2.02
+    }
+   ],
+   "hit": 0.0069201482680420106,
+   "odds": 49.598512932032065,
+   "ev": -0.6567709366359391
+  },
+  {
+   "variant": "base",
+   "alpha": 0.8,
+   "legs": [
+    {
+     "num": "周日017",
+     "league": "意甲",
+     "home": "帕尔马",
+     "away": "佛罗伦萨",
+     "pick": "A",
+     "p": 0.6012764147624486,
+     "o": 1.49
+    },
+    {
+     "num": "周日006",
+     "league": "西甲",
+     "home": "马竞",
+     "away": "巴伦西亚",
+     "pick": "H",
+     "p": 0.702843033687442,
+     "o": 1.21
+    },
+    {
+     "num": "周日008",
+     "league": "英超",
+     "home": "阿森纳",
+     "away": "伯恩茅斯",
+     "pick": "H",
+     "p": 0.6018001398108843,
+     "o": 1.43
+    },
+    {
+     "num": "周日018",
+     "league": "英超",
+     "home": "水晶宫",
+     "away": "曼联",
+     "pick": "A",
+     "p": 0.4533848358029416,
+     "o": 2.02
+    },
+    {
+     "num": "周日009",
+     "league": "英超",
+     "home": "桑德兰",
+     "away": "诺丁汉",
+     "pick": "A",
+     "p": 0.458994903351474,
+     "o": 1.97
+    },
+    {
+     "num": "周日014",
+     "league": "挪超",
+     "home": "利勒斯特",
+     "away": "特罗姆瑟",
+     "pick": "H",
+     "p": 0.3715909597670536,
+     "o": 2.53
+    },
+    {
+     "num": "周日002",
+     "league": "日乙",
+     "home": "磐田喜悦",
+     "away": "新潟天鹅",
+     "pick": "H",
+     "p": 0.4843379844264622,
+     "o": 1.81
+    },
+    {
+     "num": "周日007",
+     "league": "荷甲",
+     "home": "格罗宁根",
+     "away": "费耶诺德",
+     "pick": "A",
+     "p": 0.4860105799677271,
+     "o": 1.8
+    }
+   ],
+   "hit": 0.004629339639349241,
+   "odds": 84.56621110582272,
+   "ev": -0.6085142867782389
+  },
+  {
+   "variant": "nofav",
+   "alpha": 0.8,
+   "legs": [
+    {
+     "num": "周日017",
+     "league": "意甲",
+     "home": "帕尔马",
+     "away": "佛罗伦萨",
+     "pick": "A",
+     "p": 0.6012764147624486,
+     "o": 1.49
+    },
+    {
+     "num": "周日008",
+     "league": "英超",
+     "home": "阿森纳",
+     "away": "伯恩茅斯",
+     "pick": "H",
+     "p": 0.6018001398108843,
+     "o": 1.43
+    },
+    {
+     "num": "周日018",
+     "league": "英超",
+     "home": "水晶宫",
+     "away": "曼联",
+     "pick": "A",
+     "p": 0.4533848358029416,
+     "o": 2.02
+    },
+    {
+     "num": "周日009",
+     "league": "英超",
+     "home": "桑德兰",
+     "away": "诺丁汉",
+     "pick": "A",
+     "p": 0.458994903351474,
+     "o": 1.97
+    },
+    {
+     "num": "周日014",
+     "league": "挪超",
+     "home": "利勒斯特",
+     "away": "特罗姆瑟",
+     "pick": "H",
+     "p": 0.3715909597670536,
+     "o": 2.53
+    },
+    {
+     "num": "周日002",
+     "league": "日乙",
+     "home": "磐田喜悦",
+     "away": "新潟天鹅",
+     "pick": "H",
+     "p": 0.4843379844264622,
+     "o": 1.81
+    },
+    {
+     "num": "周日007",
+     "league": "荷甲",
+     "home": "格罗宁根",
+     "away": "费耶诺德",
+     "pick": "A",
+     "p": 0.4860105799677271,
+     "o": 1.8
+    },
+    {
+     "num": "周日004",
+     "league": "澳超",
+     "home": "西悉尼",
+     "away": "惠灵顿",
+     "pick": "H",
+     "p": 0.5119977863928843,
+     "o": 1.68
+    }
+   ],
+   "hit": 0.0033723200404682245,
+   "odds": 117.41424351882827,
+   "ev": -0.6040415935450391
+  }
+ ],
+ "tickets_all": [
+  {
+   "variant": "base",
+   "alpha": 0,
+   "legs": [
+    {
+     "num": "周日006",
+     "league": "西甲",
+     "home": "马竞",
+     "away": "巴伦西亚",
+     "pick": "H",
+     "p": 0.702843033687442,
+     "o": 1.21
+    },
+    {
+     "num": "周日008",
+     "league": "英超",
+     "home": "阿森纳",
+     "away": "伯恩茅斯",
+     "pick": "H",
+     "p": 0.6018001398108843,
+     "o": 1.43
+    },
+    {
+     "num": "周日017",
+     "league": "意甲",
+     "home": "帕尔马",
+     "away": "佛罗伦萨",
+     "pick": "A",
+     "p": 0.6012764147624486,
+     "o": 1.49
+    },
+    {
+     "num": "周日016",
+     "league": "德甲",
+     "home": "霍芬海姆",
+     "away": "拜仁",
+     "pick": "A",
+     "p": 0.5187055971339303,
+     "o": 1.59
+    },
+    {
+     "num": "周日004",
+     "league": "澳超",
+     "home": "西悉尼",
+     "away": "惠灵顿",
+     "pick": "H",
+     "p": 0.5119977863928843,
+     "o": 1.68
+    },
+    {
+     "num": "周日015",
+     "league": "英超",
+     "home": "考文垂",
+     "away": "维拉",
+     "pick": "A",
+     "p": 0.4979678154750739,
+     "o": 1.74
+    },
+    {
+     "num": "周日007",
+     "league": "荷甲",
+     "home": "格罗宁根",
+     "away": "费耶诺德",
+     "pick": "A",
+     "p": 0.4860105799677271,
+     "o": 1.8
+    },
+    {
+     "num": "周日002",
+     "league": "日乙",
+     "home": "磐田喜悦",
+     "away": "新潟天鹅",
+     "pick": "H",
+     "p": 0.4843379844264622,
+     "o": 1.81
+    }
+   ],
+   "hit": 0.007917158572966052,
+   "odds": 39.040413644520285,
+   "ev": -0.6909108544221454
+  },
+  {
+   "variant": "base",
+   "alpha": 0.6,
+   "legs": [
+    {
+     "num": "周日006",
+     "league": "西甲",
+     "home": "马竞",
+     "away": "巴伦西亚",
+     "pick": "H",
+     "p": 0.702843033687442,
+     "o": 1.21
+    },
+    {
+     "num": "周日017",
+     "league": "意甲",
+     "home": "帕尔马",
+     "away": "佛罗伦萨",
+     "pick": "A",
+     "p": 0.6012764147624486,
+     "o": 1.49
+    },
+    {
+     "num": "周日008",
+     "league": "英超",
+     "home": "阿森纳",
+     "away": "伯恩茅斯",
+     "pick": "H",
+     "p": 0.6018001398108843,
+     "o": 1.43
+    },
+    {
+     "num": "周日004",
+     "league": "澳超",
+     "home": "西悉尼",
+     "away": "惠灵顿",
+     "pick": "H",
+     "p": 0.5119977863928843,
+     "o": 1.68
+    },
+    {
+     "num": "周日015",
+     "league": "英超",
+     "home": "考文垂",
+     "away": "维拉",
+     "pick": "A",
+     "p": 0.4979678154750739,
+     "o": 1.74
+    },
+    {
+     "num": "周日007",
+     "league": "荷甲",
+     "home": "格罗宁根",
+     "away": "费耶诺德",
+     "pick": "A",
+     "p": 0.4860105799677271,
+     "o": 1.8
+    },
+    {
+     "num": "周日002",
+     "league": "日乙",
+     "home": "磐田喜悦",
+     "away": "新潟天鹅",
+     "pick": "H",
+     "p": 0.4843379844264622,
+     "o": 1.81
+    },
+    {
+     "num": "周日018",
+     "league": "英超",
+     "home": "水晶宫",
+     "away": "曼联",
+     "pick": "A",
+     "p": 0.4533848358029416,
+     "o": 2.02
+    }
+   ],
+   "hit": 0.0069201482680420106,
+   "odds": 49.598512932032065,
+   "ev": -0.6567709366359391
+  },
+  {
+   "variant": "base",
+   "alpha": 0.8,
+   "legs": [
+    {
+     "num": "周日017",
+     "league": "意甲",
+     "home": "帕尔马",
+     "away": "佛罗伦萨",
+     "pick": "A",
+     "p": 0.6012764147624486,
+     "o": 1.49
+    },
+    {
+     "num": "周日006",
+     "league": "西甲",
+     "home": "马竞",
+     "away": "巴伦西亚",
+     "pick": "H",
+     "p": 0.702843033687442,
+     "o": 1.21
+    },
+    {
+     "num": "周日008",
+     "league": "英超",
+     "home": "阿森纳",
+     "away": "伯恩茅斯",
+     "pick": "H",
+     "p": 0.6018001398108843,
+     "o": 1.43
+    },
+    {
+     "num": "周日018",
+     "league": "英超",
+     "home": "水晶宫",
+     "away": "曼联",
+     "pick": "A",
+     "p": 0.4533848358029416,
+     "o": 2.02
+    },
+    {
+     "num": "周日009",
+     "league": "英超",
+     "home": "桑德兰",
+     "away": "诺丁汉",
+     "pick": "A",
+     "p": 0.458994903351474,
+     "o": 1.97
+    },
+    {
+     "num": "周日014",
+     "league": "挪超",
+     "home": "利勒斯特",
+     "away": "特罗姆瑟",
+     "pick": "H",
+     "p": 0.3715909597670536,
+     "o": 2.53
+    },
+    {
+     "num": "周日002",
+     "league": "日乙",
+     "home": "磐田喜悦",
+     "away": "新潟天鹅",
+     "pick": "H",
+     "p": 0.4843379844264622,
+     "o": 1.81
+    },
+    {
+     "num": "周日007",
+     "league": "荷甲",
+     "home": "格罗宁根",
+     "away": "费耶诺德",
+     "pick": "A",
+     "p": 0.4860105799677271,
+     "o": 1.8
+    }
+   ],
+   "hit": 0.004629339639349241,
+   "odds": 84.56621110582272,
+   "ev": -0.6085142867782389
+  },
+  {
+   "variant": "nofav",
+   "alpha": 0,
+   "legs": [
+    {
+     "num": "周日008",
+     "league": "英超",
+     "home": "阿森纳",
+     "away": "伯恩茅斯",
+     "pick": "H",
+     "p": 0.6018001398108843,
+     "o": 1.43
+    },
+    {
+     "num": "周日017",
+     "league": "意甲",
+     "home": "帕尔马",
+     "away": "佛罗伦萨",
+     "pick": "A",
+     "p": 0.6012764147624486,
+     "o": 1.49
+    },
+    {
+     "num": "周日016",
+     "league": "德甲",
+     "home": "霍芬海姆",
+     "away": "拜仁",
+     "pick": "A",
+     "p": 0.5187055971339303,
+     "o": 1.59
+    },
+    {
+     "num": "周日004",
+     "league": "澳超",
+     "home": "西悉尼",
+     "away": "惠灵顿",
+     "pick": "H",
+     "p": 0.5119977863928843,
+     "o": 1.68
+    },
+    {
+     "num": "周日015",
+     "league": "英超",
+     "home": "考文垂",
+     "away": "维拉",
+     "pick": "A",
+     "p": 0.4979678154750739,
+     "o": 1.74
+    },
+    {
+     "num": "周日007",
+     "league": "荷甲",
+     "home": "格罗宁根",
+     "away": "费耶诺德",
+     "pick": "A",
+     "p": 0.4860105799677271,
+     "o": 1.8
+    },
+    {
+     "num": "周日002",
+     "league": "日乙",
+     "home": "磐田喜悦",
+     "away": "新潟天鹅",
+     "pick": "H",
+     "p": 0.4843379844264622,
+     "o": 1.81
+    },
+    {
+     "num": "周日009",
+     "league": "英超",
+     "home": "桑德兰",
+     "away": "诺丁汉",
+     "pick": "A",
+     "p": 0.458994903351474,
+     "o": 1.97
+    }
+   ],
+   "hit": 0.005170337130541834,
+   "odds": 63.56166518983883,
+   "ev": -0.6713647623899079
+  },
+  {
+   "variant": "nofav",
+   "alpha": 0.6,
+   "legs": [
+    {
+     "num": "周日017",
+     "league": "意甲",
+     "home": "帕尔马",
+     "away": "佛罗伦萨",
+     "pick": "A",
+     "p": 0.6012764147624486,
+     "o": 1.49
+    },
+    {
+     "num": "周日008",
+     "league": "英超",
+     "home": "阿森纳",
+     "away": "伯恩茅斯",
+     "pick": "H",
+     "p": 0.6018001398108843,
+     "o": 1.43
+    },
+    {
+     "num": "周日004",
+     "league": "澳超",
+     "home": "西悉尼",
+     "away": "惠灵顿",
+     "pick": "H",
+     "p": 0.5119977863928843,
+     "o": 1.68
+    },
+    {
+     "num": "周日015",
+     "league": "英超",
+     "home": "考文垂",
+     "away": "维拉",
+     "pick": "A",
+     "p": 0.4979678154750739,
+     "o": 1.74
+    },
+    {
+     "num": "周日007",
+     "league": "荷甲",
+     "home": "格罗宁根",
+     "away": "费耶诺德",
+     "pick": "A",
+     "p": 0.4860105799677271,
+     "o": 1.8
+    },
+    {
+     "num": "周日002",
+     "league": "日乙",
+     "home": "磐田喜悦",
+     "away": "新潟天鹅",
+     "pick": "H",
+     "p": 0.4843379844264622,
+     "o": 1.81
+    },
+    {
+     "num": "周日018",
+     "league": "英超",
+     "home": "水晶宫",
+     "away": "曼联",
+     "pick": "A",
+     "p": 0.4533848358029416,
+     "o": 2.02
+    },
+    {
+     "num": "周日016",
+     "league": "德甲",
+     "home": "霍芬海姆",
+     "away": "拜仁",
+     "pick": "A",
+     "p": 0.5187055971339303,
+     "o": 1.59
+    }
+   ],
+   "hit": 0.005107142658578789,
+   "odds": 65.17490542308347,
+   "ev": -0.6671424602449323
+  },
+  {
+   "variant": "nofav",
+   "alpha": 0.8,
+   "legs": [
+    {
+     "num": "周日017",
+     "league": "意甲",
+     "home": "帕尔马",
+     "away": "佛罗伦萨",
+     "pick": "A",
+     "p": 0.6012764147624486,
+     "o": 1.49
+    },
+    {
+     "num": "周日008",
+     "league": "英超",
+     "home": "阿森纳",
+     "away": "伯恩茅斯",
+     "pick": "H",
+     "p": 0.6018001398108843,
+     "o": 1.43
+    },
+    {
+     "num": "周日018",
+     "league": "英超",
+     "home": "水晶宫",
+     "away": "曼联",
+     "pick": "A",
+     "p": 0.4533848358029416,
+     "o": 2.02
+    },
+    {
+     "num": "周日009",
+     "league": "英超",
+     "home": "桑德兰",
+     "away": "诺丁汉",
+     "pick": "A",
+     "p": 0.458994903351474,
+     "o": 1.97
+    },
+    {
+     "num": "周日014",
+     "league": "挪超",
+     "home": "利勒斯特",
+     "away": "特罗姆瑟",
+     "pick": "H",
+     "p": 0.3715909597670536,
+     "o": 2.53
+    },
+    {
+     "num": "周日002",
+     "league": "日乙",
+     "home": "磐田喜悦",
+     "away": "新潟天鹅",
+     "pick": "H",
+     "p": 0.4843379844264622,
+     "o": 1.81
+    },
+    {
+     "num": "周日007",
+     "league": "荷甲",
+     "home": "格罗宁根",
+     "away": "费耶诺德",
+     "pick": "A",
+     "p": 0.4860105799677271,
+     "o": 1.8
+    },
+    {
+     "num": "周日004",
+     "league": "澳超",
+     "home": "西悉尼",
+     "away": "惠灵顿",
+     "pick": "H",
+     "p": 0.5119977863928843,
+     "o": 1.68
+    }
+   ],
+   "hit": 0.0033723200404682245,
+   "odds": 117.41424351882827,
+   "ev": -0.6040415935450391
+  }
+ ]
+}

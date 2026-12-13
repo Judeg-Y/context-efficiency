@@ -1,0 +1,102 @@
+[
+  {
+    "num": "周日016",
+    "direction": "客胜",
+    "confidence": "中",
+    "basis": "拜仁这份超长伤停名单经交叉核实为真：凯恩（踝）、穆西亚拉（肌肉再伤、无复出时间表）、莱默尔（踝）、诺伊尔（脚）、萨伊巴里（踝）伤缺，基米希联赛停赛，奥利塞被孔帕尼周六明确表态\"迈克尔大概无法出场\"（脚部疼痛、非肌肉伤），再加上门将乌尔比希颅骨挫伤后预防性缺席、由37岁的第三门将乌尔赖希首发。位置含义：没有中锋——媒体预测的9号位是19岁的科乔-埃沃拉，他本行是地区联赛边锋，禁区支点与背身做球消失；没有拦截型后腰——基米希与莱默尔同时缺阵，双后腰是帕夫洛维奇+比朔夫（均21-22岁），对霍芬海姆双前腰孔特/阿斯拉尼身后的保护强度下降。阵型对位：霍芬海姆3-4-2-1（鲍曼；库法尔、町田、罗斯；达吉姆、阿夫杜拉胡、普拉斯、维默尔；孔特、阿斯拉尼；赫洛热克/伦佩勒）——卡巴克停赛（申诉已撤回、4场禁赛）、哈伊达里与贝尔纳多缺阵后右中卫由右后卫库法尔客串，而两名正统翼卫贝尔纳多与让德雷（断腿）都不在，两翼只能由前锋出身的达吉姆与维默尔打；拜仁4-2-3-1（乌尔赖希；斯塔尼希奇、塔、于帕梅卡诺、布朗；帕夫洛维奇、比朔夫；卡尔/奥利塞、卡尔、迪亚斯；科乔-埃沃拉）。发布会表态：伊尔泽说\"我们迎来的是最强版本的拜仁\"、\"他们因为欧冠失利而更加锋利\"，同时承认霍芬海姆本季输球场次已创队史同期新高、且对拜仁近4场合计2:18；孔帕尼则强调霍芬海姆\"大量前插身后、传中出色、强度很高\"。动机：多特30分领跑、拜仁26分少赛一场落后4分，客队是必须拿分的一方；主队周四欧联客场4-1胜安德莱赫特后只有约71小时恢复且有比利时往返，拜仁是周二主场踢完欧冠。修正为0：乌尔比希与奥利塞的最终决定都在周六发布，已在周日早间的赔率中，官方3.71/4.15/1.59本身已把拜仁残阵的折价打进去。",
+    "risk": "拜仁近6场只赢2场、近5轮德甲只拿9分，周中主场3-5输给布拉格斯拉维亚（丢5球），防线在频繁变动中已有结构性松动；霍芬海姆近5个主场4胜，且两队近4次交手场场至少丢4球但主队也都能进球。一旦霍芬海姆先进球把比赛拖成对攻，1-1或2-1这种\"残阵拜仁被拖住\"的比分是最可能的死法。",
+    "verify": "拜仁中锋（科乔-埃沃拉是否真打9号位，还是格纳布里/卡尔顶在最前）、拜仁双后腰（帕夫洛维奇+比朔夫是否如媒体预测，还是改打单后腰）、霍芬海姆右中卫与右翼卫（库法尔是否继续客串右中卫、达吉姆是否继续打右翼卫）",
+    "logit_adj": {"H": 0.0, "D": 0.0, "A": 0.0},
+    "conflict": "拜仁7人名单与 sport1、zerozero、livesoccertv、德甲官网、DAZN 的口径完全一致（基米希是停赛不是伤；奥利塞是\"极大概率缺席\"，孔帕尼说是脚部疼痛而非肌肉伤），因此 api-football 这份名单为真；它唯一漏掉的是门将乌尔比希（颅骨挫伤、预防性缺席，乌尔赖希首发）。霍芬海姆一侧有口径差异：德甲官网列 Gendrey 为 broken leg（thehardtackle 称伤到新年），api-football 记为踝；卡巴克是4场停赛（俱乐部撤回申诉）而非红牌；克拉马里奇德甲官网列为\"存疑\"、踢球者把他放在替补席（他缺席了周四欧联客场），不是确定缺阵；贝尔纳多德甲官网列为缺阵、thehardtackle 列为存疑。",
+    "sources": [
+      {"title": "Bundesliga Matchday 13 probable teams（含 Hoffenheim vs Bayern 预测首发与 Out/Doubtful 名单）", "url": "https://www.bundesliga.com/en/bundesliga/news/team-news-line-ups-2026-27-bayern-dortmund-fantasy-20707?refresh=20261211"},
+      {"title": "拜仁客战霍芬海姆前，乌尔比希伤缺乌尔赖希首发（编译自 FCBinside）", "url": "https://m.dongqiudi.com/xinwen/407967"},
+      {"title": "拜仁客战霍芬海姆前，孔帕尼谈奥利塞伤情与于帕回归（编译自 Bavarian Football Works，含发布会原文）", "url": "https://m.dongqiudi.com/xinwen/409301"},
+      {"title": "Nutzt Hoffenheim gegen Bayern die Gunst der Stunde?（kicker/DAZN：伊尔泽发布会全文、2:18 交锋、输球纪录）", "url": "https://www.dazn.com/de-DE/news/fussball/nutzt-hoffenheim-gegen-bayern-die-gunst-der-stunde/1ru72kkqtlagf1o6831rau9r29"},
+      {"title": "Hoffenheim vs Bayern Munich Preview: Prediction, Probable Lineups, Team News & Key Stats（拜仁落后多特4分少赛一场、霍芬海姆距降级区6分）", "url": "https://thehardtackle.com/round-up/2026/12/12/hoffenheim-vs-bayern-munich-preview-prediction-probable-lineups-team-news-key-stats/"},
+      {"title": "Kompanys neuer Neuner: Was der FC Bayern an Noah Codjo-Evora schätzt（19岁科乔-埃沃拉本行是地区联赛边锋）", "url": "https://www.abendzeitung-muenchen.de/sport/fcbayern/kompanys-neuer-neuner-was-der-fc-bayern-an-noah-codjo-evora-schaetzt-art-1177377,PRINT?_FRAME=33"},
+      {"title": "FC Bayern: Jonas Urbig fällt wohl gegen TSG Hoffenheim aus（sport1：乌尔比希、奥利塞缺阵，格纳布里在列）", "url": "https://www.sport1.de/news/fussball/bundesliga/2026/12/fc-bayern-jonas-urbig-faellt-wohl-gegen-tsg-hoffenheim-aus"}
+    ]
+  },
+  {
+    "num": "周日017",
+    "direction": "客胜",
+    "confidence": "中",
+    "basis": "帕尔马周六下午最后一练折损中卫迭戈·卡洛斯（左腿肌肉不适），24人名单已把他剔除，而 DAZN、ViolaNews 的预计首发仍把他排进三中卫，Sky 与 ParmaLive 的更新版才是真实结构：队长德尔普拉托从右翼卫回撤打右中卫（与特罗伊洛、恩迪亚耶搭档），由攻击型中场克雷马斯基顶右翼卫——位置含义是右路从\"翼卫+中卫\"变成\"中场+边卫\"，边路保护与回追速度都会下降。佛罗伦萨是4-3-2-1\"圣诞树\"（德赫亚；希门尼斯、德拉古辛、拉涅利；若昂·马里奥；恩多尔、奥拉伊、布雷夏尼尼；马斯塔图奥诺、阿塔/贡萨尔维斯；佩莱格里诺），瓦诺利发布会明确\"维耶里和法乔利都可以出战\"、\"巴尔德佩尼亚斯伤情不轻\"、\"庞格拉契奇下周才恢复合练、帕里西还在跟训但没准备好\"；位置含义是左后卫只能由右脚的攻击手若昂·马里奥客串（意媒原话：左路唯一真正的选择就是若昂·马里奥），帕尔马右路会持续打这一点，但帕尔马已连续两轮零进球（0-3弗罗西诺内、0-1米兰）、四连败后积8分垫底。动机：两队都在保级区（帕尔马8分第20、佛罗伦萨12分第16），吉拉迪诺对旧主喊出\"要有饥饿感、带着健康的疯狂\"；佛罗伦萨刚3-1胜卡利亚里，但本季从未取得联赛两连胜，且周三还有意大利杯客场对那不勒斯。修正为0：卡洛斯的缺阵在周六傍晚公布、周日早间赔率已含，官方4.80/3.85/1.49已把主队压到17%以下。",
+    "risk": "佛罗伦萨本季场场失球、至今没有一场零封（12/8对卡利亚里是3-1），左后卫是客串、中卫是德拉古辛+拉涅利这条非主力组合；帕尔马是\"必须赢\"的一方且在主场，一旦先进球把比赛压成低节奏消耗战，客胜最容易死在一场1-1。",
+    "verify": "帕尔马三中卫（德尔普拉托是否真回撤打右中卫，还是卡尔博尼/德罗布尼奇）、帕尔马右翼卫（克雷马斯基是否首发）、佛罗伦萨左后卫（若昂·马里奥是否如瓦诺利所说打满左路，还是维耶里/多多改打左路）",
+    "logit_adj": {"H": 0.0, "D": 0.0, "A": 0.0},
+    "conflict": "api-football 漏掉了本场最关键的一条：帕尔马中卫迭戈·卡洛斯在周六最后一练左腿肌肉不适、已不在24人名单（Fantacalcio/ParmaLive/FirenzeViola/LaViola 均报道）。api-football 标 Britschgi（大腿）缺阵，实际他已回到大名单（ParmaLive 明确\"torna Britschgi\"，但预计只能替补）；Fabbian 确实是停赛（Sky/ViolaNews 均写 squalificato，原因我未能独立核实是否为红牌）；Valenti 确实不在可用名单（ViolaNews 的 Indisponibili 列出 Valenti、De Martis），但\"教练决定\"这个理由无法核实。佛罗伦萨一侧：Fagioli 被 api-football 标为\"病\"缺阵，实际瓦诺利已确认他可以出战并进入官方20人名单（肠胃不适已恢复）——这是错的；R. Sottil 在任何来源的名单里都不存在（佛罗伦萨官方20人名单无此人），该条无法交叉验证；Parisi/Pongracic/Valdepeñas 三条属实；另 api-football 未列维耶里（已复出、进入名单）。",
+    "sources": [
+      {"title": "帕尔马公布对阵佛罗伦萨名单 迭戈·卡洛斯伤缺（编译自 Fantacalcio，含24人名单）", "url": "https://m.dongqiudi.com/xinwen/409494"},
+      {"title": "I convocati di Gilardino per Parma-Fiorentina: torna Britschgi. Assente Diego Carlos（ParmaLive）", "url": "https://m.parmalive.com/primo-piano/convocati-gilardino-parma-fiorentina-257681"},
+      {"title": "Verso Parma-Fiorentina: Gila con Cremaschi a destra. Chi tra Lontani e Touré?（ParmaLive：队长回撤三中卫、克雷马斯基打右翼卫）", "url": "https://m.parmalive.com/primo-piano/i-verso-i-parma-fiorentina-gila-cremaschi-destra-lontani-toure-257696"},
+      {"title": "Parma Fiorentina, le probabili formazioni della partita di Serie A（Sky Sport：卡洛斯伤缺后的更新版预计首发）", "url": "https://sport.sky.it/calcio/serie-a/2026/12/12/parma-fiorentina-probabili-formazioni-15-giornata"},
+      {"title": "Parma-Fiorentina, le probabili formazioni: le conferme di Vanoli, un dubbio davanti（ViolaNews：若昂·马里奥左后卫、双方 Indisponibili）", "url": "https://www.violanews.com/formazioni/parma-fiorentina-le-probabili-formazioni-le-conferme-di-vanoli-un-dubbio-davanti/"},
+      {"title": "瓦诺利：维耶里和法乔利可出战帕尔马；巴尔德佩尼亚斯伤情不轻（编译自《米兰体育报》发布会）", "url": "http://news.qq.com/rain/a/20261212A00ZIK00"},
+      {"title": "帕尔马迎战佛罗伦萨前，吉拉迪诺：球队需要饥饿感（编译自 TuttoMercatoWeb 发布会全文）", "url": "https://m.dongqiudi.com/xinwen/405536"},
+      {"title": "帕尔马连续两场未进球，主场迎战佛罗伦萨（帕尔马8分垫底、佛罗伦萨12分）", "url": "https://m.dongqiudi.com/xinwen/410318"},
+      {"title": "帕尔马主场迎战佛罗伦萨，紫百合本赛季从未连胜", "url": "https://m.dongqiudi.com/xinwen/409168"},
+      {"title": "Parma - Fiorentina: i convocati（佛罗伦萨官方20人名单）", "url": "https://www.acffiorentina.com/news/convocati-121226"}
+    ]
+  },
+  {
+    "num": "周日018",
+    "direction": "客胜",
+    "confidence": "低",
+    "basis": "赛程与轮换的不对称是本场核心事实：水晶宫周四欧联客场2-2平雅盖隆（波兰），弗兰克轮换8人——马特塔、沃顿、镰田大地、卡诺特全部替补或未出场，首发是亨德森、迪萨西、阿哈诺尔、卡莱利、蒂姆伯、麦克尼尔、奥索里奥、斯特兰德·拉森、恩凯蒂亚；但弗兰克自己仍在抱怨\"任何教练都更想要4天而不是2天\"、并强调波兰往返导致无法训练——市场如果按\"周四欧战客场\"给主队折价，折价打在了已经被提前轮休过的阵容上。位置含义：左翼卫是水晶宫真正的空缺——奇尔韦尔（病，FotMob 与 betfootball 已列缺阵）、米切尔（膝，约50%）、富安健洋（小腿/跟腱，刚复出又是疑问），媒体预测的3-4-2-1左翼卫仍是奇尔韦尔，一旦三人都上不了，只能由边锋麦克尼尔或中卫客串，曼联右路（姆贝乌莫+达洛特）会直接打这一点。曼联方面波切蒂诺确认利桑德罗·马丁内斯与约罗缺阵（\"我们有足够的人手应付中卫位置\"），预计是马奎尔+德里赫特/海文这条偏慢的组合，而水晶宫最有效的路径正是马特塔对马奎尔的第一点争抢加皮诺/奥索里奥的第二落点；泰勒曼斯欧冠停赛复出、体能充沛，拉什福德已随队训练三周、可能进入名单。动机：这是第19名对第20名的保级六分战（曼联11分、水晶宫8分），波切蒂诺要带队首次脱离降级区，弗兰克则还在等个人英超首胜（近两轮对切尔西、维拉都是终场前被绝平/逆转）。修正为0：以上均为周六至周日早间的公开信息，已在赔率中。",
+    "risk": "水晶宫2胜2平10负、净胜球-17，弗兰克治下\"终场前丢分\"是结构性风险，媒体预测阵容里左翼卫与第二中锋（斯特兰德·拉森脚踝存疑）同时不确定；反过来说，曼联中卫缺人、9号位只能由库尼亚客串（舍什科伤缺），一旦被马特塔先进球，客胜同样容易死在一场2-1或1-1。",
+    "verify": "水晶宫左翼卫（奇尔韦尔/米切尔/富安健洋谁能上，或是否由麦克尼尔/卡诺特客串）、水晶宫中锋（斯特兰德·拉森脚踝伤是否影响马特塔的搭档与弗兰克提到的3-5-2双前锋方案）、曼联中卫（德里赫特还是海文搭档马奎尔）",
+    "logit_adj": {"H": 0.0, "D": 0.0, "A": 0.0},
+    "conflict": "曼联7人名单中6条属实（巴莱巴、乌加特、舍什科仍缺阵；马丁内斯与约罗确认缺阵；梅努因病缺席近两场、仍是疑问），但 M. Rashford（髋）这条是错的：拉什福德已随队训练三周，波切蒂诺表示\"明天评估后可能进入比赛名单\"。api-football 未反映泰勒曼斯已服完欧冠停赛、可以首发。水晶宫5条（奇尔韦尔、里亚德、拉森、米切尔、萨尔）与我查到的口径一致，但强弱不同：里亚德与萨尔是确定缺阵，奇尔韦尔按 FotMob/betfootball 已缺阵，米切尔约50%，拉森在 betfootball 是存疑、FotMob 已列缺阵；api-football 漏了 Evann Guessand（确定缺阵）与富安健洋（小腿/跟腱存疑）。",
+    "sources": [
+      {"title": "Team news for United's Palace clash（曼联官网：波切蒂诺发布会、水晶宫周四8人轮换、奇尔韦尔生病、3-5-2 变阵提示）", "url": "https://www.manutd.com/en/news/team-news-crystal-palace-v-man-united-13-dec-2027"},
+      {"title": "Frank: The fans will play a huge part（水晶宫官网：弗兰克发布会，2天对4天、波兰往返、首个英超胜）", "url": "https://www.cpfc.co.uk/news/first-team/thomas-frank-previews-manchester-united-the-fans-will-play-a-huge-part/"},
+      {"title": "The Opposite View: Pochettino prepares for Palace（水晶宫官网：波切蒂诺\"race to believe\"、曼联第19名）", "url": "https://www.cpfc.co.uk/news/match-previews/the-opposite-view-palace-manchester-united-pochettino-frank/"},
+      {"title": "Predicted line-ups for Premier League teams in Matchweek 15（英超官网：水晶宫左翼卫与第二个前腰悬念、曼联中卫悬念）", "url": "https://www.premierleague.com/en/news/4790314/predicted-line-ups-for-premier-league-teams-in-matchweek-15"},
+      {"title": "Jagiellonia Białystok vs Crystal Palace（FotMob：周四轮换后的实际首发与不可用名单）", "url": "https://www.fotmob.com/en-GB/matches/jagiellonia-biaystok-vs-crystal-palace/15c8la"},
+      {"title": "Crystal Palace vs Manchester United Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats（马特塔对马奎尔的第一点对位）", "url": "https://footby.one/en/news/post/2026-12-13-crystal-palace-vs-manchester-united-preview-prediction-probable-lineups-tactics-team-news--key-stats"},
+      {"title": "Crystal Palace vs Manchester United Prediction, Stats & Lineups（积分、净胜球、双方预测首发）", "url": "https://www.squawka.com/us/news/premier-league/match-preview-crystal-palace-vs-manchester-united-13-12-26-premier-league/"},
+      {"title": "Crystal Palace v Man Utd Prediction, Line-ups & Tips（奇尔韦尔因病缺阵，拉森/米切尔/萨尔存疑）", "url": "https://betfootball.com/predictions/crystal-palace-vs-manchester-united-2026-12-13"}
+    ]
+  },
+  {
+    "num": "周日019",
+    "direction": "不确定",
+    "confidence": "低",
+    "basis": "本季两队身份与状态差距是最大事实：那不勒斯主帅是阿莱格里（对旧主米兰），球队19分排第9，近5轮联赛1胜1平3负、连续两轮零进球（主场0-1莱切、客场0-0萨索洛）；米兰主帅是阿莫林，33分排第4（10胜3平1负、进30丢14），各项赛事近5场全胜（5-1弗罗西诺内、4-2奥林匹亚科斯、1-0卡利亚里、1-0帕尔马、3-0桑德兰），本季意甲领先时长671分钟全联赛第一。位置含义集中在米兰一侧：拉比奥（大腿后侧肌纤维撕裂，1月才回）缺阵后中场只剩穆萨+41岁的莫德里奇，贾沙里与西塞都被意媒排在替补席；同时埃斯图皮尼安周六训练中膝伤离场、萨勒马克尔斯踝部手术长期缺阵，翼卫只能由中卫托莫里和边锋莫雷拉/迪亚瓦拉客串，3-4-2-1（落防5-4-1）两侧的横向保护是结构性弱点，正好对上波利塔诺与朗的边路以及德布劳内/麦克托米奈的插上。那不勒斯一侧：米林科维奇-萨维奇顶替背伤缺阵的梅雷特，布翁乔尔诺、内雷斯、维尔加拉长期缺阵，洛博特卡刚恢复合练但预计仍是吉尔莫首发；霍伊伦本季转化率仅9.7%（31射3球）。动机与发布会：阿莱格里被意媒称\"已无容错空间\"，周中欧冠2-1胜布鲁日才压下下课传闻；米兰周四欧联主场3-0胜桑德兰后只有约3天恢复。修正为0：拉比奥缺阵的 Opta 数据（在场63%胜率/场均2.1分、缺阵33%/1.4分）与埃斯图皮尼安伤情均在周六发布并被赔率吸收，官方2.06/3.25/2.90已把主队定在41.6%，我没有能证明市场错价的临场信息。",
+    "risk": "这场最可能的死法是\"状态与定价的背离\"：米兰带着五连胜与33分来客场，市场仍把主队定在41.6%；但那不勒斯近4次联赛交手赢下3次（含最近两次马拉多纳），且米兰左路（拉比奥+埃斯图皮尼安同时缺阵）是最容易被针对的一侧。另一层风险是那不勒斯进攻端本季极不稳定，一旦先丢球，主胜方向会直接死在一场0-1或1-1。",
+    "verify": "米兰翼卫（托莫里是否打右翼卫、莫雷拉/迪亚瓦拉分居哪一侧）、米兰后腰（穆萨+莫德里奇是否锁定，贾沙里是否如 MilanNews 所说替补）、那不勒斯中场（洛博特卡是否进入首发顶掉吉尔莫）",
+    "logit_adj": {"H": 0.0, "D": 0.0, "A": 0.0},
+    "conflict": "api-football 的米兰7人名单与 MilanNews/areanapoli/SempreMilan 的口径完全一致（拉比奥、丘库埃泽、洛夫图斯-奇克、加比亚、萨勒马克尔斯、泰拉恰诺、埃斯图皮尼安），那不勒斯4人（布翁乔尔诺、梅雷特、内雷斯、维尔加拉）也一致。api-football 未反映的是：洛博特卡与阿利松·桑托斯已恢复合练；以及\"吉拉\"（Mario Gila，膝伤）与加比亚是两个不同球员——吉拉已康复并进入大名单、预计首发，加比亚则是累及肌腱的肌肉伤、1月才回。",
+    "sources": [
+      {"title": "Napoli Milan, le probabili formazioni della partita di Serie A（Sky Sport：那不勒斯4-3-3、米兰3-4-3、托莫里打右翼卫）", "url": "https://sport.sky.it/calcio/serie-a/2026/12/12/napoli-milan-probabili-formazioni-15-giornata"},
+      {"title": "Napoli-Milan: probabili formazioni. De Bruyne titolare, ballottaggio a sinistra（AreaNapoli：双方积分、伤停细节、拉比奥 Opta 数据、霍伊伦转化率）", "url": "https://www.areanapoli.it/campionato/napoli-milan-probabili-formazioni_643832.html"},
+      {"title": "米兰对阵那不勒斯：吉拉复出，拉比奥缺阵（编译自 SempreMilan：埃斯图皮尼安训练中膝伤离场、三方案、伤病名单）", "url": "https://m.dongqiudi.com/xinwen/409414"},
+      {"title": "米兰公布大名单：希拉入选，埃斯图皮尼安因膝伤缺席（跟队记者 Vitiello）", "url": "https://m.dongqiudi.com/xinwen/410461"},
+      {"title": "AC米兰客战那不勒斯前，拉比奥缺阵胜率下滑（Opta：63%对33%、2.1分对1.4分）", "url": "https://m.dongqiudi.com/xinwen/411485"},
+      {"title": "PROBABILE FORMAZIONE - Verso Napoli-Milan: riecco Gila! Panchina per Jashari e Cisse（MilanNews：米兰3-4-3）", "url": "https://m.milannews.it/news/napoli-milan-probabili-formazioni-dove-vederla-tv-arbitro-serie-a-639184"},
+      {"title": "SKY - Napoli, la probabile formazione contro il Milan: ballottaggio Spinazzola-Olivera（Napoli Magazine）", "url": "https://www.napolimagazine.com/in-evidenza/articolo/sky-napoli-la-probabile-formazione-contro-il-milan-ballottaggio-olivera-spinazzola-de-bruyne-gilmou-12-12-2026"}
+    ]
+  },
+  {
+    "num": "周日020",
+    "direction": "不确定",
+    "confidence": "低",
+    "basis": "里昂的长伤停名单经俱乐部周六公布的21人大名单核实为真：奥彭达（腓骨骨裂，《队报》确认）、舒尔茨（膝）、莫顿（腹股沟）、马塔（肌肉）、比斯特鲁普、杜兰维尔、韦德拉奥戈（膝ACL）、戈麦斯·罗德里格斯（大腿）全部不在名单里，且\"没有任何伤员复出\"，维森斯只能原样沿用周四欧联2-2平圣吉罗斯联合的那套阵容（只因联赛名单上限把安赫尔·加西亚下放预备队）。位置含义是本场核心变量：名单里唯一的中锋是年轻的伊姆贝尔，媒体预测的4-3-3（格雷夫；阿布内尔、尼亚卡特、巴谢尔、阿特卡梅；泰斯曼、托利索、梅拉；努阿马、中村、博达什）是把边锋博达什顶在最前面——禁区支点消失后里昂只能靠托利索前插与两翼内切，马赛中卫阿格尔与埃甘-莱利不必再盯人、可以把防线前提压缩托利索的接球空间；betfootball 统计奥彭达、舒尔茨、莫顿三人合计约占里昂本季进球与射门的24%。阵型对位：马赛4-2-3-1（德朗热；维阿、埃甘-莱利、阿格尔、加西亚；纳迪、孔多比亚/赫伊别尔；阿卜德利、哈里特、伊戈尔·派尚；古伊里），派尚打里昂右后卫阿特卡梅（马塔缺阵后的顶替者）这一点是马赛最现实的进球路径；里昂周四两球领先被追平、欧联四轮不胜，\"守不住优势\"的老毛病对上马赛近4场只丢1球、联赛连续9场进球。动机：马赛主帅热内西奥是里昂旧帅（托利索称\"感觉很奇怪\"），这是法甲第2对第4、只差1分的奥林匹克德比；里昂12月17日还要赴巴黎接受 DNCG 听证（主席康已提供覆盖本季的银行担保，预计无新增限制）。修正为0：奥彭达与舒尔茨的缺阵在周六晚的名单与《队报》报道中已公开，周日早间赔率（1xBet 2.25/3.72/3.31，与市场0.441/0.269/0.291一致）已含。",
+    "risk": "市场把里昂定在44%主要靠主场（近4个法甲主场进9球、近3次主场对马赛赢2次），但主场\"守不住领先\"是结构性问题；反方向的风险是马赛进攻端偏软（古伊里、派尚、哈里特都不是高效射手）且赫伊别尔（坐骨神经痛）未必能上，一旦里昂先进球，1-1是最可能的死法。",
+    "verify": "里昂中锋（博达什是否真打9号位，还是伊姆贝尔/梅拉顶在最前）、马赛后腰（赫伊别尔能否进入大名单首发，还是孔多比亚+纳迪）、里昂右后卫（阿特卡梅是否继续顶替马塔，对位派尚）",
+    "logit_adj": {"H": 0.0, "D": 0.0, "A": 0.0},
+    "conflict": "api-football 里昂9人名单中8人与俱乐部大名单一致，但\"L. Diarra(伤)\"这一条我在任何来源里都没查到（21人名单中无此人），无法交叉验证；奥彭达的伤是腓骨骨裂而非泛指的\"腿伤\"。api-football 把赫伊别尔标为\"背伤缺阵\"，实际是坐骨神经痛导致他缺席周四欧联，周六已恢复合练（前15分钟对媒体开放），能否出战里昂未定；科内利乌斯（髋）确实是疑问、埃默森·帕尔米耶里（膝）确认缺阵且预计下周才复出。",
+    "sources": [
+      {"title": "里昂多人伤缺迎战马赛，德比大名单公布（编译自 Foot Mercato：8人缺阵、无一复出、几乎沿用周四阵容）", "url": "https://m.dongqiudi.com/xinwen/409186"},
+      {"title": "OL – OM : un seul changement dans le groupe de Vicens（里昂21人完整名单，与周四欧联一致）", "url": "https://www.olympique-et-lyonnais.com/ol-om-un-seul-changement-dans-le-groupe-de-vicens,416835.html"},
+      {"title": "马赛客战里昂前获利好，赫伊别尔恢复合练（编译自 Foot Mercato：坐骨神经痛、科内利乌斯与埃默森缺阵）", "url": "https://m.dongqiudi.com/xinwen/408599"},
+      {"title": "Lyon vs Marseille : les compos probables avant le choc（226foot：博达什顶在最前、马赛4-2-3-1、1xBet 2.25/3.72/3.31）", "url": "https://226foot.com/lyon-vs-marseille-les-compos-probables-avant-le-choc/"},
+      {"title": "Lyon vs Marseille Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats（里昂两球领先被追平、马赛4场只丢1球）", "url": "https://www.footby.one/en/news/post/2026-12-12-lyon-vs-marseille-preview-prediction-probable-lineups-tactics-team-news--key-stats"},
+      {"title": "里昂将赴巴黎接受DNCG财务审查（12月17日听证、康提供银行担保）", "url": "https://m.dongqiudi.com/xinwen/407587"},
+      {"title": "Lyon vs Marseille prediction and betting tips（唯一可用中锋是伊姆贝尔与梅拉）", "url": "https://dailysports.net/predictions/lyon-ready-to-halt-in-form-marseille-lyon-vs-marseille-prediction/"},
+      {"title": "Lyon v Marseille Prediction, Line-ups & Tips（奥彭达、舒尔茨、莫顿合计约占进球与射门24%）", "url": "https://betfootball.com/predictions/lyon-vs-marseille-2026-12-13"}
+    ]
+  }
+]

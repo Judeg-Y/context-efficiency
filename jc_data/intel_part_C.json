@@ -1,0 +1,86 @@
+[
+  {
+    "num": "周日011",
+    "direction": "不确定",
+    "confidence": "低",
+    "basis": "阵型对位：媒体预测美因茨3-5-2（曾特纳；达科斯塔、格鲁伯、波施；维德默/姆韦内、马特尔、佐野海舟、阿米里、卡奇；柯尼希斯多费尔、蒂茨）对弗赖堡4-2-3-1（巴克斯；特鲁伊、金特尔、连哈特、马肯戈；埃格施泰因、恩格尔哈特；贝斯特、铃木唯人、格里福；马塔诺维奇）。菲舍尔周五发布会点名弗赖堡\"有全联赛第三好的防线\"和\"拿球极好的支点马塔诺维奇\"，并明确表态\"不能只蹲坑防守，要主动、投入、冒险\"——这是一场会被打开的比赛；两队本季各进6个头球，仅勒沃库森更多，定位球是决定性变量。位置含义：美因茨三中卫里的右中卫达科斯塔本行是右后卫（33岁），横向移动与对边路二过一保护是结构性弱点；弗赖堡后腰恩格尔哈特/埃格施泰因身前是双前腰贝斯特+铃木，身后空间被美因茨双前锋直接冲击。修正依据（客队+0.06）：弗赖堡周四欧协联2-1逆转帕纳辛奈科斯是在主场踢、无长途飞行，且舒斯特做了有预谋的负荷管理——特鲁伊（右后卫）、恩格尔哈特（后腰）、贝斯特（右路）三名联赛主力全部轮休，由屈布勒和山本理仁顶替（踢球者12/10已明说\"让贝斯特留在三天后对美因茨的联赛里保持最佳状态\"），德甲官网第13轮预测首发显示这三人已回到对美因茨的首发；也就是说市场按\"欧战后3天\"给的折价打在了已经提前轮休过的阵容上。但因为这批信息12/10-12/12已公开且市场已把美因茨排成主队热门（0.395 vs 0.339），我只给0.06的小幅修正，不改方向。",
+    "risk": "弗赖堡对美因茨已连续10场德甲不败（美因茨自2021年3月起没赢过弗赖堡），4月还在MEWA ARENA 1-0赢过；美因茨近两胜（2-1绝杀柏林联、客场3-1莱比锡）都是靠替补后段进球，属于\"结果好于过程\"，一旦被弗赖堡先进球把比赛压成慢节奏，主胜最容易死在一场1-1或0-1。",
+    "verify": "美因茨三中卫（达科斯塔是否仍被摆在右中卫、格鲁伯是否继续首发）、美因茨后腰（科赫尔是否如菲舍尔所说进入大名单、以及他若首发是否顶掉佐野或马特尔）、弗赖堡右路（贝斯特是否真首发，还是继续用伊利希让贝斯特打替补）",
+    "logit_adj": {"H": -0.06, "D": 0.0, "A": 0.06},
+    "conflict": "api-football 标注美因茨 D. Kohr(脚)、Silas(胫骨骨折)缺阵，但美因茨官网周五发布会菲舍尔原话是\"科赫尔重新进入大名单竞争，周六最后一练后做最终决定\"、\"Silas 还需一点时间但在好转\"；德甲官网则仍把 Kohr 列为 Out(ankle)。Silas 官方口径是\"比赛状态\"而非胫骨骨折。另：FotMob 另列美因茨 Otto Ruoppi 伤缺（api-football 与德甲官网均未列，无法交叉验证）；弗赖堡除 Scherhant(脚趾)外，德甲官网另列中卫 Muslija(膝)缺阵，api-football 未列。",
+    "sources": [
+      {"title": "Bundesliga Matchday 13 probable teams（含 Mainz vs Freiburg 预测首发与 Out 名单）", "url": "https://www.bundesliga.com/en/bundesliga/news/team-news-line-ups-2026-27-bayern-dortmund-fantasy-20707?refresh=20261211"},
+      {"title": "1. FSV Mainz 05 - \"Take the initiative, put in the effort and take risks\"（菲舍尔周五发布会全文）", "url": "https://www.mainz05.de/en/news-en/take-the-initiative,-put-in-the-effort-and-take-risks"},
+      {"title": "A question of energy | SC Freiburg（弗赖堡官方赛前预览，含 Eggestein/Schuster 表态）", "url": "https://www.scfreiburg.com/en/latest/first-team/match-previews/2026-27/a-question-of-energy/"},
+      {"title": "SC come from behind to beat Panathinaikos | SC Freiburg（周四轮换名单：山本理仁顶恩格尔哈特、屈布勒顶特鲁伊）", "url": "https://www.scfreiburg.com/en/latest/first-team/match-reports/2026-27/sc-come-from-behind-to-beat-panathinaikos/"},
+      {"title": "踢球者：弗赖堡对阵帕纳辛奈科斯，贝斯特复出（负荷管理、留力对美因茨）", "url": "http://news.qq.com/rain/a/20261210A0FL7J00"}
+    ]
+  },
+  {
+    "num": "周日012",
+    "direction": "客胜",
+    "confidence": "中",
+    "basis": "发布会表态（毕巴）：特尔齐奇周五确认维维安与萨纳迪已康复、进入23人大名单，\"唯一的伤员是格尔乌塞塔\"；预计两名主力边后卫鲁因孔与尤里回归，贝伦格尔（6球5助）与桑塞特、尼科+伊尼亚基·威廉姆斯组成前场四重奏。发布会表态（拉科）：伊达尔戈明确\"唯一缺阵是布莱特·埃德\"，全队主力框架完整，但强调这是\"一周三赛\"的第一场（周三国王杯对米兰德斯、下周日主场对皇马）。位置含义：毕巴中卫组合（拉波尔特/帕雷德斯/维维安）身前原本由格雷纳巴雷纳做屏障，本场他停赛，双后腰要在贝尼亚特·普拉多斯与19岁的佩奥·卡纳莱斯之间二选一搭档鲁伊斯·德加拉雷塔——屏障强度下降正好对上拉科4-4-2的双前锋（奥巴梅扬本季7球+比勒·恩松戈）。阵型对位：拉科4-4-2两条边（梅利亚、索里亚诺）对毕巴4-2-3-1压上的边后卫身后，是拉科最现实的进球路径；但特尔齐奇自己点明近两场进3球全部来自定位球，拉科中卫希门尼斯/洛雷罗在禁区内的盯人一旦出疏漏就会被惩罚。动机：毕巴23分第7、距第5的塞维利亚仅2分，正在争欧战；拉科18分第12、距降级区不远且近6轮有5轮先丢球。",
+    "risk": "毕巴自己的死穴是平局——特尔齐奇公开抱怨\"平局太多\"（本季5平，近9场只输1场但也只赢4场），客场近5场不败但其中2场是0-0/1-1；Riazor 历史上对毕巴是主队占优（53战27胜），一旦拉科先进球把比赛拖成低节奏消耗战，客胜最容易死在一场1-1或0-0。",
+    "verify": "毕巴中卫（维维安是否直接首发，还是拉波尔特+帕雷德斯）、毕巴后腰（普拉多斯还是卡纳莱斯顶替停赛的格雷纳巴雷纳）、拉科中锋（奥巴梅扬是否首发，恩松戈还是卡里略搭档）",
+    "logit_adj": {"H": 0.0, "D": 0.0, "A": 0.0},
+    "conflict": "api-football 标注毕巴 D. Vivian(肌肉)、M. Sannadi(肌肉)缺阵，实际两人已康复并进入官方23人大名单（名单含 Vivian 与 Maroan）。api-football 标注拉科 N. Carrillo(大腿)缺阵，但拉科官网口径是\"唯一缺阵是 Bright Ede\"。U. Egiluz、G. Guruzeta 缺阵属实（格尔乌塞塔膝伤为唯一伤员）。另有口径冲突：naiz 称格雷纳巴雷纳停赛，但毕巴官方12/12公布的23人名单里仍有他。",
+    "sources": [
+      {"title": "El Dépor se mide este domingo 13 en ABANCA-RIAZOR al Athletic Club con la única baja de Bright Ede（拉科官网，含伊达尔戈发布会与毕巴近况）", "url": "https://www.rcdeportivo.es/es/noticias/el-depor-se-mide-este-domingo-13-en-abanca-riazor-al-athletic-club-con-la-unica-baja-de-bright-e"},
+      {"title": "Convocatoria: RC Deportivo-Athletic Club (LaLiga 2026-27, J16)（毕巴官方23人名单）", "url": "https://www.athletic-club.eus/noticias/2026/12/12/convocatoria-rc-deportivo-athletic-club-laliga-2026-27-j16/"},
+      {"title": "El Athletic pone a prueba sus aspiraciones europeas en Riazor（naiz：格雷纳巴雷纳停赛、维维安/萨纳迪康复、预计首发）", "url": "https://www.naiz.eus/es/info/noticia/20261212/el-athletic-pone-a-prueba-sus-aspiraciones-europeas-en-riazor"},
+      {"title": "Deportivo vs Athletic Bilbao: Predicción, Noticias de Equipos y Alineaciones (LaLiga 13/12)（双方预测首发与战绩数据）", "url": "https://www.ceroacero.es/noticias/deportivo-vs-athletic-bilbao-prediccion-noticias-de-equipos-y-alineaciones-laliga-13-12/1284457"}
+    ]
+  },
+  {
+    "num": "周日013",
+    "direction": "不确定",
+    "confidence": "低",
+    "basis": "明确的保级六分战：卡萨皮亚15位10分、葡国民13位13分，只差3分。位置含义：卡萨皮亚门将安德烈·戈麦斯自9月初对吉马良斯起长期伤缺，门前由哥斯达黎加国门帕特里克·塞凯拉把关；更关键的是中卫大卫·苏萨因累计第5张黄牌停赛——zerozero 12/12深夜发布的预计首发仍把他排进三中卫（同一页面又把他列在\"缺阵\"栏），说明后防结构实际未定，顶替人选与是否改四后卫都无定论。葡国民方面，周六最后一练官方口径是\"唯一缺阵是后卫莱奥·桑托斯\"，恩里克斯说脚踝骨折的菲利佩·索阿雷斯\"已正常跟训、还在做季前式恢复\"，本场不可用。阵型对位：卡萨皮亚3-4-3（塞凯拉；热拉尔德斯、大卫·苏萨/顶替者、古拉尔特；雷戈、克卢阿、塞巴斯蒂安·佩雷斯、罗萨斯；穆罕默德·萨拉赫、恩里克·阿劳若、利沃朗）对葡国民4-1-2-3（雷纳托·马林；延森、若泽·维托尔、奇科·贡萨尔维斯、科科洛；马特乌斯·迪亚斯；巴埃萨、拉比迪；巴勃罗·鲁安、恩乔亚·阿卜杜勒、宋珉圭），国民单后腰迪亚斯身前是两名内切型攻击手，卡萨皮亚三中卫的两肋是主要被打点。动机：双方都是\"需要赢但更怕输\"的球队，教练口径一致（科埃略\"我们要拿三分\"、恩里克斯\"一分不嫌少但我们冲着三分去\"）。",
+    "risk": "主胜方向最大的死法是卡萨皮亚的主场——本季主场6战0胜1平5负、主场只进2球丢16球（其中0-7本菲卡、1-4波尔图、0-2里斯本竞技），而竞彩口径把主胜定在约43%；反方向的风险是葡国民客场6战1胜1平4负、且刚在主场0-4惨败本菲卡，心气与后防（中卫是若泽·维托尔+22岁的奇科·贡萨尔维斯，无莱奥·桑托斯轮换）都不可靠。17家机构平均欧赔2.20/3.14/3.15（初赔2.26/3.18/3.01）去水后约41.7%/29.2%/29.1%，澳门亚盘平/半、大小球2/2.5、最可能比分1-1——资金方向是往主队走，所以我不认为主胜被明显错价，两头都不押。",
+    "verify": "卡萨皮亚中卫（顶替停赛的大卫·苏萨的人选，以及是否放弃三中卫改四后卫）、葡国民双中卫（若泽·维托尔与奇科·贡萨尔维斯是否继续搭档）、葡国民单后腰（马特乌斯·迪亚斯是否继续打单后腰）",
+    "logit_adj": {"H": 0.0, "D": 0.0, "A": 0.0},
+    "conflict": "api-football 标注两队均无伤停，实际卡萨皮亚缺门将安德烈·戈麦斯（伤，自9月起）与中卫大卫·苏萨（累计第5黄停赛，FotMob 明确标注 Suspended 13 December 2026）；葡国民缺中卫莱奥·桑托斯（膝伤长期）与中场菲利佩·索阿雷斯（脚踝骨折，已跟训但未进入可用名单）。zerozero 的预计首发与自身\"缺阵\"栏自相矛盾（仍把大卫·苏萨排进首发），该名单不可直接采用。",
+    "sources": [
+      {"title": "Casa Pia AC x Nacional: antevisão, ausências e onzes prováveis（zerozero，含科埃略/恩里克斯发布会、预计首发、Impedimentos）", "url": "https://www.zerozero.pt/noticias/casa-pia-ac-x-nacional-antevisao-ausencias-e-onzes-provaveis/1285560"},
+      {"title": "João Henriques: \"Será um jogo muito competitivo\"（葡国民官网：周六最后一练唯一缺阵为莱奥·桑托斯）", "url": "https://www.cdnacional.pt/joao-henriques-sera-um-jogo-muito-competitivo/"},
+      {"title": "João Henriques aponta ao Casa Pia: \"Se baixarmos o nível, poderemos ter dissabores\"（恩里克斯发布会：索阿雷斯恢复情况）", "url": "https://cnnportugal.iol.pt/nacional/nacional-da-madeira/joao-henriques-aponta-ao-casa-pia-se-baixarmos-o-nivel-poderemos-ter-dissabores"},
+      {"title": "周日013 葡超 卡萨皮亚vs马德拉国民：赔率、同赔、交锋、近况数据分析（17家机构欧赔、主客场分项、近5场、交锋）", "url": "https://m.dongqiudi.com/bdbifen/54506864"},
+      {"title": "Casa Pia Atlético Clube - Resultados（俱乐部官网本季赛果，用于核对主场0胜1平5负）", "url": "https://casapiaac.pt/resultados"}
+    ]
+  },
+  {
+    "num": "周日014",
+    "direction": "不确定",
+    "confidence": "低",
+    "basis": "挪超末轮（第30轮）全部同时开球。动机结构不对称：利勒斯特51分与罗森堡同分争铜牌（罗森堡净胜球+22 vs 利勒斯特+4，需罗森堡对KFUM丢分才有戏），但NTB已明确\"无论第3还是第4，两队下季欧战资格都已锁定\"——铜牌只剩奖金与荣誉；特罗姆瑟47分争第五（莫尔德44分且净胜球更好），拿1分就锁第五，也争不到奖牌。两队主帅口径都是\"有东西可争、紧张感很好\"。真正的结构性差异在赛程：利勒斯特周四21:00客场3-3打莱夫斯基（欧联联赛阶段第6轮，第89分钟被绝平、鲁本·加布里埃尔森还罚丢点球），距周日17:00开球只有68小时，且是保加利亚往返；特罗姆瑟两场联赛之间有整整一周——tvkampen 明确指出\"这在比赛仍僵持时的下半场会有影响\"。场地层面：Åråsen 为人工草，12月挪威低温；更特殊的是NFF因利勒斯特球迷在对萨尔普斯堡时违规使用烟花并把信号弹扔进场，罚款10.95万克朗并把本场容量砍半——只放5270人，客队区仅263席（12/8公布，已售罄的票被迫重排）。位置含义：利勒斯特中卫埃斯彭·加尔诺斯膝伤赛季报销，防线搭档需重组；特罗姆瑟的布拉特（踝）、尼哈默、普雷斯莫缺阵，爱德华松停赛。阵型上利勒斯特主场8胜/14场、特罗姆瑟客场仅4胜/14且客场丢30球，两头都站不住。",
+    "risk": "这场最可能的死法是\"末轮战意不透明\"：利勒斯特欧联基本出局（6轮3分，需连赢伯恩茅斯和塞尔塔）、欧战资格已锁，铜牌又依赖别人丢分；特罗姆瑟只要1分、且近两次作客Åråsen都1-0带走三分（首回合0-0）。双方都没有必须搏命的理由，市场给的0.372/0.252/0.376本身就是抛硬币，我没有任何能偏离它的临场信息。",
+    "verify": "利勒斯特中卫（顶替加尔诺斯的搭档是谁）、利勒斯特中前场（周四欧联首发的攻击手是否连打、是否有轮换）、特罗姆瑟后腰/边路（爱德华松停赛后由谁顶替）",
+    "logit_adj": {"H": 0.0, "D": 0.0, "A": 0.0},
+    "conflict": "api-football 标注利勒斯特 T. Olsen 伤缺，但托马斯·莱内·奥尔森周四对莱夫斯基首发出场并打进21分钟的那一球，实际可用（api-football 该条已过期）。api-football 完全未反映：利勒斯特因对萨尔普斯堡的违规烟花被NFF罚款并把本场主场容量砍半（5270人，客队区263席），这是本场主队的主场优势变量。另 api-football 的 D. Bassi、Felix Va 两条我未能找到独立来源交叉验证。",
+    "sources": [
+      {"title": "Lillestrøm – Tromsø på TV: LSK jakter bronse med ett øye på Lerkendal（积分形势、68小时恢复时间、特罗姆瑟客场数据、Åråsen交锋）", "url": "https://www.tvkampen.com/sport/fotball/lillestrom-tromso-13-desember-2026/"},
+      {"title": "Halvvert kapasitet i årets siste hjemmekamp / Lillestrøm（NFF处罚：容量砍半至5270人、客队区263席）", "url": "https://www.lsk.no/nyheter/halvvert-kapasitet-i-arets-siste-hjemmekamp"},
+      {"title": "Rosenborg rotet bort seieren mot Vålerenga（NTB：罗森堡与利勒斯特下季欧战资格均已锁定）", "url": "https://www.abcnyheter.no/sport/rosenborg-rotet-bort-seieren-mot-valerenga-en-av-de-sykeste-avslutningene/1755142"},
+      {"title": "Espen Garnås (Lillestrom) - Bio, stats and news（膝伤，Out For Season）", "url": "https://www.365scores.com/en-uk/football/player/espen-garnas-91958"},
+      {"title": "Levski Sofia vs Lillestrøm | UEFA Europa League 2026/27 | UEFA.com（周四3-3赛果与进球者）", "url": "https://de.uefa.com/uefaeuropaleague/match/2050163--levski-sofia-vs-lillestrom/"}
+    ]
+  },
+  {
+    "num": "周日015",
+    "direction": "客胜",
+    "confidence": "中",
+    "basis": "发布会表态（维拉）：埃梅里周五明确\"现在只有奥纳纳一人缺阵\"（膝伤为世界杯留下的十字韧带伤，目标春季复出），伤停两个月的左后卫鲁杰里已恢复合练可出场，17岁前锋马乔因欧冠对巴黎停赛本场回归；埃梅里还说\"今天有24名球员加门将一起训练，选首发不容易\"。维拉周中主场1-1逼平巴黎圣日耳曼是12月8日（周二），到周日有5天恢复，体能不是问题。位置含义：考文垂两名正统中锋同时缺阵——阿沃尼伊（踝）与哈吉·赖特（世界杯后至今未恢复合练，兰帕德原话\"还没到，希望下周开始逐步回归完整训练\"），预计由托马斯-阿桑特单箭头顶在最前，替补席上没有第二个中锋；埃克尔斯已接受脚踝手术。维拉防线的错位风险在右后卫：哈伍德-贝利斯（中卫）近两场被摆在右后卫顶替马蒂·卡什，英超官网称\"换回卡什也不意外\"，若继续由中卫客串右后卫，考文垂左路（格博霍+左后卫）会持续打这一点。阵型对位：双方都是4-2-3-1，考文垂双后腰格里姆斯+托普对维拉卡马拉+格雷茨卡（格雷茨卡对巴黎进球），若昂·戈麦斯是可能的轮换人选。动机：西米德兰兹德比，是两队自2000-01赛季收官战以来首次英超德比，且9月联赛杯维拉已在同一球场3-1赢过；维拉联赛10场不败（英超现存最长），考文垂15分要靠主场保级。",
+    "risk": "考文垂的主场不是软柿子——7个主场4胜、占全队15分里的12分，主场三连胜击败桑德兰/水晶宫/伊普斯维奇，全英超只有阿森纳、曼城、切尔西主场胜场比他们多；而且考文垂是全英超唯一至今没有平局的球队（5胜9负），维拉则14轮平了7场、近5场平4场——\"德比+主队死拼+客队平局倾向\"最容易把客胜打成一场1-1。",
+    "verify": "考文垂中锋（托马斯-阿桑特是否首发、替补席有无第二前锋）、维拉右后卫（卡什回归还是哈伍德-贝利斯继续客串）、维拉后腰（卡马拉是否继续首发，还是若昂·戈麦斯轮换格雷茨卡）",
+    "logit_adj": {"H": 0.0, "D": 0.0, "A": 0.0},
+    "conflict": "api-football 标注考文垂 T. Awoniyi(踝)、J. Eccles(踝)、H. Wright(肌肉)缺阵，其中埃克尔斯已做脚踝手术、赖特尚未恢复合练，基本属实；但 api-football 未列考文垂的 Yirenkyi(踝)、Amenda(小腿)——兰帕德周五确认两人本周已恢复合练、进入可用名单（Yirenkyi 自11月初缺阵，只练了两天，预计替补）。维拉方面 api-football 只列 A. Onana(膝ACL)，与俱乐部口径完全一致（鲁杰里、马乔均已可用）。",
+    "sources": [
+      {"title": "Team news for Coventry clash | Aston Villa（埃梅里发布会：仅奥纳纳缺阵，鲁杰里与马乔可用）", "url": "https://www.avfc.co.uk/news/2026/december/11/prematch-team-news-for-coventry-clash"},
+      {"title": "Predicted line-ups for Premier League teams in Matchweek 15（英超官网：Coventry v Aston Villa 预测首发与哈伍德-贝利斯右后卫问题）", "url": "https://www.premierleague.com/en/news/4790314/predicted-line-ups-for-premier-league-teams-in-matchweek-15"},
+      {"title": "Coventry vs Aston Villa prediction: Points to be shared in the West Midlands derby（双方伤停、赔率、主客场数据）", "url": "https://www.football365.com/match-preview/coventry-vs-aston-villa-prediction-points-to-be-shared-in-the-west-midlands-derby"},
+      {"title": "Frank Lampard reveals major Coventry City boost for Aston Villa as two players return（兰帕德发布会：Yirenkyi 与 Amenda 回归）", "url": "https://www.birminghammail.co.uk/sport/football/football-news/frank-lampard-reveals-major-coventry-35047155"},
+      {"title": "Coventry vs Aston Villa Lineups and Team News: Mbaye Due First League Start（双方预计首发与阵型）", "url": "https://thefalse9.com/2026/12/coventry-vs-aston-villa-lineups-team-news-mbaye-13-december.html"}
+    ]
+  }
+]
