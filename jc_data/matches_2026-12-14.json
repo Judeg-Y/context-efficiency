@@ -1,0 +1,992 @@
+[
+ {
+  "num": "周一001",
+  "league": "荷乙",
+  "home": "福伦丹",
+  "away": "埃因FC",
+  "date": "2026-12-15",
+  "time": "03:00",
+  "businessDate": "2026-12-14",
+  "official": {
+   "H": 1.55,
+   "D": 4.55,
+   "A": 3.65
+  },
+  "hhad": {
+   "H": 2.55,
+   "D": 3.85,
+   "A": 2.05,
+   "line": "-1"
+  },
+  "fixture_id": 1551905,
+  "api_league": "Eerste Divisie",
+  "api_country": "Netherlands",
+  "api_home": "FC Volendam",
+  "api_away": "FC Eindhoven",
+  "venue": "Kras Stadion",
+  "referee": null,
+  "match_score": 2.0,
+  "books": {
+   "William Hill": {
+    "H": 1.7,
+    "D": 4.0,
+    "A": 3.8
+   },
+   "Bet365": {
+    "H": 1.73,
+    "D": 4.33,
+    "A": 3.9
+   },
+   "Marathonbet": {
+    "H": 1.69,
+    "D": 4.2,
+    "A": 3.92
+   },
+   "Betfair": {
+    "H": 1.7,
+    "D": 4.33,
+    "A": 3.9
+   },
+   "BetVictor": {
+    "H": 1.7,
+    "D": 4.2,
+    "A": 3.9
+   },
+   "Pinnacle": {
+    "H": 1.7,
+    "D": 4.49,
+    "A": 4.11
+   },
+   "SBO": {
+    "H": 1.73,
+    "D": 3.7,
+    "A": 3.35
+   },
+   "1xBet": {
+    "H": 1.71,
+    "D": 4.2,
+    "A": 3.92
+   },
+   "Betano": {
+    "H": 1.72,
+    "D": 4.25,
+    "A": 3.9
+   },
+   "Dafabet": {
+    "H": 1.79,
+    "D": 4.3,
+    "A": 3.85
+   }
+  },
+  "per_book": {
+   "William Hill": [
+    0.5525174873158023,
+    0.2173927721303334,
+    0.23008974055386439
+   ],
+   "Bet365": [
+    0.5548470395304501,
+    0.21014355225825931,
+    0.23500940821129063
+   ],
+   "Marathonbet": [
+    0.5616885702948484,
+    0.2109139067924945,
+    0.22739752291265708
+   ],
+   "Betfair": [
+    0.5614558740290027,
+    0.20689151811044798,
+    0.23165260786054936
+   ],
+   "BetVictor": [
+    0.5589730047689081,
+    0.21162820731128223,
+    0.2293987879198097
+   ],
+   "Pinnacle": [
+    0.5689233402645543,
+    0.20545537448347206,
+    0.22562128525197372
+   ],
+   "SBO": [
+    0.5267936726812723,
+    0.22311146050219488,
+    0.2500948668165328
+   ],
+   "1xBet": [
+    0.5571959398380946,
+    0.21313618341431534,
+    0.2296678767475902
+   ],
+   "Betano": [
+    0.5555089925218789,
+    0.21196329226469096,
+    0.23252771521343008
+   ],
+   "Dafabet": [
+    0.5405842852144118,
+    0.2163553957881729,
+    0.24306031899741534
+   ]
+  },
+  "market": [
+   0.5575971874240359,
+   0.21067064681885114,
+   0.23173216575711306
+  ],
+  "market_sd": [
+   0.010875374081498171,
+   0.0049725389383711285,
+   0.00655117799407607
+  ],
+  "injuries_home": [],
+  "injuries_away": []
+ },
+ {
+  "num": "周一002",
+  "league": "意甲",
+  "home": "尤文图斯",
+  "away": "蒙扎",
+  "date": "2026-12-15",
+  "time": "03:45",
+  "businessDate": "2026-12-14",
+  "official": {
+   "H": 1.21,
+   "D": 5.15,
+   "A": 8.4
+  },
+  "hhad": {
+   "H": 1.83,
+   "D": 3.5,
+   "A": 3.25,
+   "line": "-1"
+  },
+  "fixture_id": 1550231,
+  "api_league": "Serie A",
+  "api_country": "Italy",
+  "api_home": "Juventus",
+  "api_away": "Monza",
+  "venue": "Allianz Stadium",
+  "referee": "Matteo Marchetti",
+  "match_score": 2.25,
+  "books": {
+   "William Hill": {
+    "H": 1.4,
+    "D": 4.6,
+    "A": 7.0
+   },
+   "Bet365": {
+    "H": 1.38,
+    "D": 5.0,
+    "A": 7.5
+   },
+   "Marathonbet": {
+    "H": 1.41,
+    "D": 5.0,
+    "A": 8.2
+   },
+   "Betfair": {
+    "H": 1.36,
+    "D": 5.0,
+    "A": 8.0
+   },
+   "BetVictor": {
+    "H": 1.36,
+    "D": 4.6,
+    "A": 8.0
+   },
+   "Pinnacle": {
+    "H": 1.39,
+    "D": 5.19,
+    "A": 7.97
+   },
+   "SBO": {
+    "H": 1.34,
+    "D": 4.25,
+    "A": 6.76
+   },
+   "1xBet": {
+    "H": 1.43,
+    "D": 5.07,
+    "A": 8.3
+   },
+   "Betano": {
+    "H": 1.42,
+    "D": 5.0,
+    "A": 8.0
+   }
+  },
+  "per_book": {
+   "William Hill": [
+    0.6868059336722585,
+    0.1927244637427885,
+    0.12046960258495297
+   ],
+   "Bet365": [
+    0.703276428512236,
+    0.18077387529820424,
+    0.11594969618955966
+   ],
+   "Marathonbet": [
+    0.6973919199547632,
+    0.18986187778520366,
+    0.1127462022600331
+   ],
+   "Betfair": [
+    0.7126486557143704,
+    0.180248391244113,
+    0.10710295304151661
+   ],
+   "BetVictor": [
+    0.705520082953011,
+    0.19228927664318426,
+    0.10219064040380468
+   ],
+   "Pinnacle": [
+    0.7054340726398255,
+    0.18029203160774981,
+    0.11427389575242478
+   ],
+   "SBO": [
+    0.698313210031956,
+    0.19259682998385974,
+    0.10908995998418416
+   ],
+   "1xBet": [
+    0.6928342304038496,
+    0.19170707521910968,
+    0.11545869437704073
+   ],
+   "Betano": [
+    0.6932133418152197,
+    0.19044987839550853,
+    0.1163367797892718
+   ]
+  },
+  "market": [
+   0.7021726537761211,
+   0.18547013004348606,
+   0.11235721618039282
+  ],
+  "market_sd": [
+   0.007384303585487985,
+   0.0055565289169467015,
+   0.0045399075050015026
+  ],
+  "injuries_home": [
+   {
+    "player": "J. Cabal",
+    "type": "Missing Fixture",
+    "reason": "Thigh Injury"
+   },
+   {
+    "player": "K. Grabara",
+    "type": "Missing Fixture",
+    "reason": "Knee Injury - ACL"
+   },
+   {
+    "player": "R. Kolo Muani",
+    "type": "Missing Fixture",
+    "reason": "Red Card"
+   },
+   {
+    "player": "M. Locatelli",
+    "type": "Missing Fixture",
+    "reason": "Knee Injury"
+   },
+   {
+    "player": "A. Milik",
+    "type": "Missing Fixture",
+    "reason": "Inactive"
+   },
+   {
+    "player": "K. Thuram",
+    "type": "Missing Fixture",
+    "reason": "Knee Injury"
+   },
+   {
+    "player": "K. Yildiz",
+    "type": "Missing Fixture",
+    "reason": "Foot Injury"
+   }
+  ],
+  "injuries_away": [
+   {
+    "player": "E. Akinsanmiro",
+    "type": "Missing Fixture",
+    "reason": "Injury"
+   },
+   {
+    "player": "S. Birindelli",
+    "type": "Missing Fixture",
+    "reason": "Broken Ankle"
+   },
+   {
+    "player": "C. Ngonge",
+    "type": "Missing Fixture",
+    "reason": "Injury"
+   },
+   {
+    "player": "P. Ciurria",
+    "type": "Questionable",
+    "reason": "Injury"
+   },
+   {
+    "player": "L. Lucchesi",
+    "type": "Questionable",
+    "reason": "Knee Injury"
+   }
+  ]
+ },
+ {
+  "num": "周一003",
+  "league": "法乙",
+  "home": "索肖",
+  "away": "蒙彼利埃",
+  "date": "2026-12-15",
+  "time": "03:45",
+  "businessDate": "2026-12-14",
+  "official": {
+   "H": 3.9,
+   "D": 3.4,
+   "A": 1.7
+  },
+  "hhad": {
+   "H": 1.86,
+   "D": 3.3,
+   "A": 3.35,
+   "line": "+1"
+  },
+  "fixture_id": 1552557,
+  "api_league": "Ligue 2",
+  "api_country": "France",
+  "api_home": "Sochaux",
+  "api_away": "Montpellier",
+  "venue": "Stade Bonal",
+  "referee": "Retail Pierre",
+  "match_score": 2.25,
+  "books": {
+   "William Hill": {
+    "H": 3.6,
+    "D": 3.25,
+    "A": 1.95
+   },
+   "Bet365": {
+    "H": 3.7,
+    "D": 3.2,
+    "A": 1.85
+   },
+   "Marathonbet": {
+    "H": 3.64,
+    "D": 3.38,
+    "A": 1.98
+   },
+   "Betfair": {
+    "H": 3.7,
+    "D": 3.4,
+    "A": 1.95
+   },
+   "BetVictor": {
+    "H": 3.6,
+    "D": 3.4,
+    "A": 1.93
+   },
+   "Pinnacle": {
+    "H": 3.9,
+    "D": 3.53,
+    "A": 1.99
+   },
+   "SBO": {
+    "H": 3.34,
+    "D": 3.1,
+    "A": 1.97
+   },
+   "1xBet": {
+    "H": 3.64,
+    "D": 3.38,
+    "A": 2.0
+   },
+   "Betano": {
+    "H": 3.75,
+    "D": 3.4,
+    "A": 2.05
+   },
+   "Dafabet": {
+    "H": 3.7,
+    "D": 3.4,
+    "A": 2.06
+   }
+  },
+  "per_book": {
+   "William Hill": [
+    0.24615479897350778,
+    0.2752952915323569,
+    0.4785499094941353
+   ],
+   "Bet365": [
+    0.2308518184333852,
+    0.27164094170099673,
+    0.4975072398656182
+   ],
+   "Marathonbet": [
+    0.2503377631819323,
+    0.27104078256312564,
+    0.47862145425494207
+   ],
+   "Betfair": [
+    0.2454282121759983,
+    0.2687679969262544,
+    0.4858037908977473
+   ],
+   "BetVictor": [
+    0.2486935397566522,
+    0.26463153512884147,
+    0.4866749251145064
+   ],
+   "Pinnacle": [
+    0.24288583406948638,
+    0.2694364381582165,
+    0.4876777277722971
+   ],
+   "SBO": [
+    0.25741459814676704,
+    0.27987229780036527,
+    0.4627131040528678
+   ],
+   "1xBet": [
+    0.2519624376871215,
+    0.2726970574780161,
+    0.47534050483486245
+   ],
+   "Betano": [
+    0.25104969591125353,
+    0.2781429188848763,
+    0.4708073852038702
+   ],
+   "Dafabet": [
+    0.25422251509627325,
+    0.2777548555562498,
+    0.46802262934747707
+   ]
+  },
+  "market": [
+   0.24615258485252997,
+   0.2716936791538068,
+   0.48215373599366323
+  ],
+  "market_sd": [
+   0.006841343929027455,
+   0.0039375688161725365,
+   0.009284375554711755
+  ],
+  "injuries_home": [],
+  "injuries_away": []
+ },
+ {
+  "num": "周一004",
+  "league": "英超",
+  "home": "赫尔城",
+  "away": "热刺",
+  "date": "2026-12-15",
+  "time": "04:00",
+  "businessDate": "2026-12-14",
+  "official": {
+   "H": 4.05,
+   "D": 3.18,
+   "A": 1.73
+  },
+  "hhad": {
+   "H": 1.81,
+   "D": 3.3,
+   "A": 3.52,
+   "line": "+1"
+  },
+  "fixture_id": 1557512,
+  "api_league": "Premier League",
+  "api_country": "England",
+  "api_home": "Hull City",
+  "api_away": "Tottenham",
+  "venue": "MKM Stadium",
+  "referee": "Tony Harrington",
+  "match_score": 2.25,
+  "books": {
+   "William Hill": {
+    "H": 4.33,
+    "D": 3.5,
+    "A": 1.75
+   },
+   "Bet365": {
+    "H": 4.5,
+    "D": 3.6,
+    "A": 1.8
+   },
+   "Marathonbet": {
+    "H": 4.65,
+    "D": 3.74,
+    "A": 1.82
+   },
+   "Betfair": {
+    "H": 4.6,
+    "D": 3.6,
+    "A": 1.8
+   },
+   "BetVictor": {
+    "H": 4.1,
+    "D": 3.6,
+    "A": 1.8
+   },
+   "Pinnacle": {
+    "H": 4.53,
+    "D": 3.73,
+    "A": 1.84
+   },
+   "SBO": {
+    "H": 3.71,
+    "D": 3.17,
+    "A": 1.84
+   },
+   "1xBet": {
+    "H": 4.72,
+    "D": 3.8,
+    "A": 1.85
+   },
+   "Betano": {
+    "H": 4.4,
+    "D": 3.7,
+    "A": 1.9
+   }
+  },
+  "per_book": {
+   "William Hill": [
+    0.20325946241596005,
+    0.25640896273102737,
+    0.5403315748530126
+   ],
+   "Bet365": [
+    0.20481672985709376,
+    0.2593267398118458,
+    0.5358565303310605
+   ],
+   "Marathonbet": [
+    0.20507689894081582,
+    0.2568222688600576,
+    0.5381008321991266
+   ],
+   "Betfair": [
+    0.20155838581253957,
+    0.2608956168997354,
+    0.537545997287725
+   ],
+   "BetVictor": [
+    0.21932619060104622,
+    0.25235753274430395,
+    0.5283162766546499
+   ],
+   "Pinnacle": [
+    0.21059307092177426,
+    0.2574187616646076,
+    0.5319881674136182
+   ],
+   "SBO": [
+    0.22853061547763973,
+    0.27281392201029,
+    0.4986554625120703
+   ],
+   "1xBet": [
+    0.2069973333596234,
+    0.2580125122003347,
+    0.5349901544400418
+   ],
+   "Betano": [
+    0.21974284083777093,
+    0.26240677933073264,
+    0.5178503798314965
+   ]
+  },
+  "market": [
+   0.20926261956220787,
+   0.25939739393788447,
+   0.5313399864999077
+  ],
+  "market_sd": [
+   0.007773156797187031,
+   0.004505831200215909,
+   0.010743336605486913
+  ],
+  "injuries_home": [
+   {
+    "player": "J. Gelhardt",
+    "type": "Missing Fixture",
+    "reason": "Muscle Injury"
+   },
+   {
+    "player": "T. Iroegbunam",
+    "type": "Missing Fixture",
+    "reason": "Hamstring Injury"
+   },
+   {
+    "player": "E. Matazo",
+    "type": "Missing Fixture",
+    "reason": "Knee Injury"
+   },
+   {
+    "player": "H. Morita",
+    "type": "Missing Fixture",
+    "reason": "Muscle Injury"
+   },
+   {
+    "player": "E. Stroud",
+    "type": "Missing Fixture",
+    "reason": "Calf Injury"
+   },
+   {
+    "player": "M. Targett",
+    "type": "Missing Fixture",
+    "reason": "Ankle Injury"
+   },
+   {
+    "player": "R. Vaz",
+    "type": "Missing Fixture",
+    "reason": "Inactive"
+   }
+  ],
+  "injuries_away": [
+   {
+    "player": "M. Mudryk",
+    "type": "Missing Fixture",
+    "reason": "Ankle Injury"
+   },
+   {
+    "player": "W. Odobert",
+    "type": "Missing Fixture",
+    "reason": "Knee Injury - ACL"
+   },
+   {
+    "player": "Savio",
+    "type": "Missing Fixture",
+    "reason": "Muscle Injury"
+   },
+   {
+    "player": "X. Simons",
+    "type": "Missing Fixture",
+    "reason": "Knee Injury - ACL"
+   }
+  ]
+ },
+ {
+  "num": "周一005",
+  "league": "西甲",
+  "home": "西班牙人",
+  "away": "塞尔塔",
+  "date": "2026-12-15",
+  "time": "04:00",
+  "businessDate": "2026-12-14",
+  "official": {
+   "H": 2.42,
+   "D": 2.82,
+   "A": 2.69
+  },
+  "hhad": {
+   "H": 1.33,
+   "D": 4.2,
+   "A": 6.7,
+   "line": "+1"
+  },
+  "fixture_id": 1570487,
+  "api_league": "La Liga",
+  "api_country": "Spain",
+  "api_home": "Espanyol",
+  "api_away": "Celta Vigo",
+  "venue": "RCDE Stadium",
+  "referee": null,
+  "match_score": 2.05,
+  "books": {
+   "William Hill": {
+    "H": 2.5,
+    "D": 3.0,
+    "A": 2.8
+   },
+   "Bet365": {
+    "H": 2.55,
+    "D": 3.2,
+    "A": 2.9
+   },
+   "Marathonbet": {
+    "H": 2.63,
+    "D": 3.24,
+    "A": 2.91
+   },
+   "Betfair": {
+    "H": 2.6,
+    "D": 3.2,
+    "A": 2.9
+   },
+   "BetVictor": {
+    "H": 2.45,
+    "D": 3.13,
+    "A": 2.75
+   },
+   "Pinnacle": {
+    "H": 2.62,
+    "D": 3.18,
+    "A": 2.99
+   },
+   "SBO": {
+    "H": 2.52,
+    "D": 2.9,
+    "A": 2.57
+   },
+   "1xBet": {
+    "H": 2.68,
+    "D": 3.3,
+    "A": 2.96
+   },
+   "Betano": {
+    "H": 2.55,
+    "D": 3.25,
+    "A": 2.87
+   }
+  },
+  "per_book": {
+   "William Hill": [
+    0.36938834283408095,
+    0.30358717135322577,
+    0.32702448581269333
+   ],
+   "Bet365": [
+    0.37535478878576733,
+    0.29630870201771825,
+    0.3283365091965145
+   ],
+   "Marathonbet": [
+    0.369200326438996,
+    0.2979933107267798,
+    0.33280636283422416
+   ],
+   "Betfair": [
+    0.3703913886335188,
+    0.29875646766655195,
+    0.3308521436999293
+   ],
+   "BetVictor": [
+    0.37714298844719857,
+    0.28967510130120216,
+    0.33318191025159927
+   ],
+   "Pinnacle": [
+    0.37130550858772715,
+    0.304413639885789,
+    0.3242808515264839
+   ],
+   "SBO": [
+    0.35286905207394936,
+    0.3018651706677157,
+    0.34526577725833507
+   ],
+   "1xBet": [
+    0.36838531831169746,
+    0.29844593106342643,
+    0.3331687506248761
+   ],
+   "Betano": [
+    0.3757341742633147,
+    0.29191952815575917,
+    0.33234629758092626
+   ]
+  },
+  "market": [
+   0.3702088059730266,
+   0.2992185370301895,
+   0.33057265699678395
+  ],
+  "market_sd": [
+   0.00563274311207186,
+   0.00425129272008092,
+   0.005371589619331271
+  ],
+  "injuries_home": [
+   {
+    "player": "A. Calatrava",
+    "type": "Missing Fixture",
+    "reason": "Knee Injury - ACL"
+   },
+   {
+    "player": "O. El Hilali",
+    "type": "Missing Fixture",
+    "reason": "Red Card"
+   },
+   {
+    "player": "K. Garcia",
+    "type": "Missing Fixture",
+    "reason": "Hamstring Injury"
+   },
+   {
+    "player": "U. Gonzalez",
+    "type": "Missing Fixture",
+    "reason": "Injury"
+   },
+   {
+    "player": "G. Moscardo",
+    "type": "Missing Fixture",
+    "reason": "Knee Injury - ACL"
+   },
+   {
+    "player": "R. Hinojo",
+    "type": "Questionable",
+    "reason": "Groin Injury"
+   }
+  ],
+  "injuries_away": [
+   {
+    "player": "I. Aspas",
+    "type": "Missing Fixture",
+    "reason": "Muscle Injury"
+   },
+   {
+    "player": "S. Caceres",
+    "type": "Missing Fixture",
+    "reason": "Hamstring Injury"
+   },
+   {
+    "player": "A. Nunez",
+    "type": "Missing Fixture",
+    "reason": "Surgery"
+   }
+  ]
+ },
+ {
+  "num": "周一006",
+  "league": "葡超",
+  "home": "本菲卡",
+  "away": "布拉加",
+  "date": "2026-12-15",
+  "time": "04:15",
+  "businessDate": "2026-12-14",
+  "official": {
+   "H": 1.28,
+   "D": 4.65,
+   "A": 7.0
+  },
+  "hhad": {
+   "H": 2.0,
+   "D": 3.38,
+   "A": 2.92,
+   "line": "-1"
+  },
+  "fixture_id": 1575564,
+  "api_league": "Primeira Liga",
+  "api_country": "Portugal",
+  "api_home": "Benfica",
+  "api_away": "SC Braga",
+  "venue": "Estádio da Luz",
+  "referee": "David Rafael Oliveira da Silva",
+  "match_score": 2.25,
+  "books": {
+   "William Hill": {
+    "H": 1.44,
+    "D": 4.6,
+    "A": 5.8
+   },
+   "Bet365": {
+    "H": 1.45,
+    "D": 4.5,
+    "A": 6.5
+   },
+   "Marathonbet": {
+    "H": 1.43,
+    "D": 4.7,
+    "A": 6.15
+   },
+   "Betfair": {
+    "H": 1.36,
+    "D": 5.0,
+    "A": 7.0
+   },
+   "BetVictor": {
+    "H": 1.4,
+    "D": 4.5,
+    "A": 6.5
+   },
+   "Pinnacle": {
+    "H": 1.44,
+    "D": 5.1,
+    "A": 6.63
+   },
+   "SBO": {
+    "H": 1.38,
+    "D": 4.35,
+    "A": 5.7
+   },
+   "1xBet": {
+    "H": 1.49,
+    "D": 4.89,
+    "A": 6.41
+   },
+   "Betano": {
+    "H": 1.47,
+    "D": 5.0,
+    "A": 6.8
+   }
+  },
+  "per_book": {
+   "William Hill": [
+    0.6644773131795887,
+    0.18921654152052453,
+    0.14630614529988684
+   ],
+   "Bet365": [
+    0.6657610905767456,
+    0.20029039964827278,
+    0.13394850977498168
+   ],
+   "Marathonbet": [
+    0.6726609145450219,
+    0.18768512468649345,
+    0.13965396076848466
+   ],
+   "Betfair": [
+    0.707178913176068,
+    0.17369222296821835,
+    0.11912886385571371
+   ],
+   "BetVictor": [
+    0.681548281570727,
+    0.19201253081617917,
+    0.12643918761309375
+   ],
+   "Pinnacle": [
+    0.6795437957551775,
+    0.1822911331598909,
+    0.1381650710849316
+   ],
+   "SBO": [
+    0.6790477757323768,
+    0.18570666645149264,
+    0.13524555781613048
+   ],
+   "1xBet": [
+    0.6597106960324413,
+    0.19396471161433976,
+    0.14632459235321899
+   ],
+   "Betano": [
+    0.6703788694087709,
+    0.19085875575814204,
+    0.138762374833087
+   ]
+  },
+  "market": [
+   0.6794892163411496,
+   0.1860905689548251,
+   0.13442021470402543
+  ],
+  "market_sd": [
+   0.01497577931516282,
+   0.008087676346550528,
+   0.008736541665437662
+  ],
+  "injuries_home": [],
+  "injuries_away": []
+ }
+]

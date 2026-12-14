@@ -1,0 +1,272 @@
+[
+ {
+  "businessDate": "2026-12-14",
+  "num": "周一001",
+  "home": "福伦丹",
+  "away": "埃因FC",
+  "p_market": [
+   0.5575971874240359,
+   0.21067064681885114,
+   0.23173216575711306
+  ],
+  "p_model": [
+   0.5575971874240359,
+   0.21067064681885114,
+   0.23173216575711303
+  ],
+  "official": {
+   "H": 1.55,
+   "D": 4.55,
+   "A": 3.65
+  },
+  "contrib": {
+   "market": 0.0,
+   "injury": 0.0,
+   "rest": 0.0,
+   "form": 0.0,
+   "llm": 0.5
+  },
+  "raw_factors": {
+   "injury_diff": 0.0,
+   "rest_diff": null,
+   "form_diff": null
+  },
+  "llm_used": false,
+  "intel": {
+   "direction": null,
+   "confidence": null,
+   "basis": null,
+   "risk": null,
+   "verify": null,
+   "conflict": null,
+   "sources": null
+  },
+  "created": "2026-12-14 14:45:35",
+  "settled": null
+ },
+ {
+  "businessDate": "2026-12-14",
+  "num": "周一002",
+  "home": "尤文图斯",
+  "away": "蒙扎",
+  "p_market": [
+   0.7021726537761211,
+   0.18547013004348606,
+   0.11235721618039282
+  ],
+  "p_model": [
+   0.7021726537761211,
+   0.18547013004348606,
+   0.11235721618039282
+  ],
+  "official": {
+   "H": 1.21,
+   "D": 5.15,
+   "A": 8.4
+  },
+  "contrib": {
+   "market": 0.0,
+   "injury": -0.0,
+   "rest": 0.0,
+   "form": 0.0,
+   "llm": 0.5
+  },
+  "raw_factors": {
+   "injury_diff": -2.0,
+   "rest_diff": 2.0,
+   "form_diff": 6.0
+  },
+  "llm_used": false,
+  "intel": {
+   "direction": null,
+   "confidence": null,
+   "basis": null,
+   "risk": null,
+   "verify": null,
+   "conflict": null,
+   "sources": null
+  },
+  "created": "2026-12-14 14:45:35",
+  "settled": null
+ },
+ {
+  "businessDate": "2026-12-14",
+  "num": "周一003",
+  "home": "索肖",
+  "away": "蒙彼利埃",
+  "p_market": [
+   0.24615258485252997,
+   0.2716936791538068,
+   0.48215373599366323
+  ],
+  "p_model": [
+   0.24615258485252997,
+   0.2716936791538068,
+   0.48215373599366323
+  ],
+  "official": {
+   "H": 3.9,
+   "D": 3.4,
+   "A": 1.7
+  },
+  "contrib": {
+   "market": 0.0,
+   "injury": 0.0,
+   "rest": 0.0,
+   "form": -0.0,
+   "llm": 0.5
+  },
+  "raw_factors": {
+   "injury_diff": 0.0,
+   "rest_diff": 7.0,
+   "form_diff": -6.0
+  },
+  "llm_used": false,
+  "intel": {
+   "direction": null,
+   "confidence": null,
+   "basis": null,
+   "risk": null,
+   "verify": null,
+   "conflict": null,
+   "sources": null
+  },
+  "created": "2026-12-14 14:45:35",
+  "settled": null
+ },
+ {
+  "businessDate": "2026-12-14",
+  "num": "周一004",
+  "home": "赫尔城",
+  "away": "热刺",
+  "p_market": [
+   0.20926261956220787,
+   0.25939739393788447,
+   0.5313399864999077
+  ],
+  "p_model": [
+   0.20926261956220787,
+   0.25939739393788447,
+   0.5313399864999077
+  ],
+  "official": {
+   "H": 4.05,
+   "D": 3.18,
+   "A": 1.73
+  },
+  "contrib": {
+   "market": 0.0,
+   "injury": -0.0,
+   "rest": -0.0,
+   "form": 0.0,
+   "llm": 0.5
+  },
+  "raw_factors": {
+   "injury_diff": -3.0,
+   "rest_diff": -2.0,
+   "form_diff": 3.0
+  },
+  "llm_used": false,
+  "intel": {
+   "direction": null,
+   "confidence": null,
+   "basis": null,
+   "risk": null,
+   "verify": null,
+   "conflict": null,
+   "sources": null
+  },
+  "created": "2026-12-14 14:45:35",
+  "settled": null
+ },
+ {
+  "businessDate": "2026-12-14",
+  "num": "周一005",
+  "home": "西班牙人",
+  "away": "塞尔塔",
+  "p_market": [
+   0.3702088059730266,
+   0.2992185370301895,
+   0.33057265699678395
+  ],
+  "p_model": [
+   0.3702088059730266,
+   0.2992185370301895,
+   0.33057265699678395
+  ],
+  "official": {
+   "H": 2.42,
+   "D": 2.82,
+   "A": 2.69
+  },
+  "contrib": {
+   "market": 0.0,
+   "injury": -0.0,
+   "rest": -0.0,
+   "form": 0.0,
+   "llm": 0.5
+  },
+  "raw_factors": {
+   "injury_diff": -3.0,
+   "rest_diff": -6.0,
+   "form_diff": 7.0
+  },
+  "llm_used": false,
+  "intel": {
+   "direction": null,
+   "confidence": null,
+   "basis": null,
+   "risk": null,
+   "verify": null,
+   "conflict": null,
+   "sources": null
+  },
+  "created": "2026-12-14 14:45:35",
+  "settled": null
+ },
+ {
+  "businessDate": "2026-12-14",
+  "num": "周一006",
+  "home": "本菲卡",
+  "away": "布拉加",
+  "p_market": [
+   0.6794892163411496,
+   0.1860905689548251,
+   0.13442021470402543
+  ],
+  "p_model": [
+   0.6794892163411494,
+   0.18609056895482506,
+   0.13442021470402543
+  ],
+  "official": {
+   "H": 1.28,
+   "D": 4.65,
+   "A": 7.0
+  },
+  "contrib": {
+   "market": 0.0,
+   "injury": 0.0,
+   "rest": 0.0,
+   "form": 0.0,
+   "llm": 0.5
+  },
+  "raw_factors": {
+   "injury_diff": 0.0,
+   "rest_diff": 0.0,
+   "form_diff": 0.0
+  },
+  "llm_used": false,
+  "intel": {
+   "direction": null,
+   "confidence": null,
+   "basis": null,
+   "risk": null,
+   "verify": null,
+   "conflict": null,
+   "sources": null
+  },
+  "created": "2026-12-14 14:45:35",
+  "settled": null
+ }
+]

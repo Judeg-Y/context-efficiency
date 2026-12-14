@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="zh"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>竞彩 8串1 选腿台</title>
+<style>
+:root{--bg:#0f1218;--card:#171b24;--line:#262c3a;--fg:#e6e9ef;--dim:#8b93a5;--acc:#4c9aff;--ok:#3fb950;--warn:#d29922;--bad:#f85149}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:14px/1.55 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
+header{padding:14px 18px;border-bottom:1px solid var(--line);display:flex;gap:16px;align-items:baseline;flex-wrap:wrap}
+h1{font-size:16px;margin:0;font-weight:600}
+.meta{color:var(--dim);font-size:12px}
+.wrap{display:grid;grid-template-columns:1fr 340px;gap:16px;padding:16px;align-items:start}
+@media(max-width:1000px){.wrap{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.mhead{display:flex;justify-content:space-between;gap:10px;align-items:baseline;flex-wrap:wrap}
+.mtitle{font-weight:600}
+.tag{font-size:11px;padding:1px 6px;border-radius:4px;border:1px solid var(--line);color:var(--dim)}
+.tag.flag{border-color:var(--warn);color:var(--warn)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}
+.opt{border:1px solid var(--line);border-radius:8px;padding:8px;cursor:pointer;background:#12151d;transition:.12s}
+.opt:hover{border-color:var(--acc)}
+.opt.sel{border-color:var(--acc);background:#13233a}
+.opt .k{font-size:12px;color:var(--dim)}
+.opt .p{font-size:18px;font-weight:600}
+.opt .o{font-size:12px;color:var(--dim)}
+.row{display:flex;gap:14px;flex-wrap:wrap;margin-top:8px;font-size:12px;color:var(--dim)}
+.row b{color:var(--fg);font-weight:600}
+.pos{color:var(--ok)}.neg{color:var(--bad)}
+.intel{margin-top:8px;padding-top:8px;border-top:1px dashed var(--line);font-size:12.5px}
+.intel div{margin:3px 0}
+.src a{color:var(--acc);text-decoration:none;margin-right:8px}
+aside{position:sticky;top:12px}
+.ticket .leg{display:flex;justify-content:space-between;gap:8px;padding:5px 0;border-bottom:1px solid var(--line);font-size:13px}
+.ticket .leg:last-child{border-bottom:none}
+button{background:var(--acc);color:#fff;border:none;border-radius:6px;padding:7px 12px;cursor:pointer;font-size:13px}
+button.ghost{background:transparent;border:1px solid var(--line);color:var(--fg)}
+.presets button{display:block;width:100%;text-align:left;margin-bottom:6px;background:#12151d;border:1px solid var(--line);color:var(--fg)}
+.presets button:hover{border-color:var(--acc)}
+.small{font-size:12px;color:var(--dim)}
+</style></head><body>
+<header>
+  <h1>竞彩 8串1 选腿台</h1>
+  <span class="meta" id="meta"></span>
+</header>
+<div class="wrap">
+  <main id="list"></main>
+  <aside>
+    <div class="card">
+      <div class="mtitle">候选方案（点选载入）</div>
+      <div class="presets" id="presets"></div>
+      <div class="small">α=0 纯命中率，α=1 纯期望值。均为单式，每场只押一个结果。</div>
+    </div>
+    <div class="card ticket">
+      <div class="mtitle">我的 8串1 <span class="small" id="cnt"></span></div>
+      <div id="legs"></div>
+      <div class="row"><span>合计赔率 <b id="to"></b></span><span>命中率 <b id="th"></b></span><span>EV <b id="te"></b></span></div>
+      <div style="margin-top:10px;display:flex;gap:8px">
+        <button id="copy">复制方案</button><button class="ghost" id="clear">清空</button>
+      </div>
+    </div>
+  </aside>
+</div>
+<script>
+const D = {"businessDate": "2026-12-14", "generated": "2026-12-14 14:45:35", "weights": {"market": 1.0, "llm": 0.5, "injury": 0.0, "rest": 0.0, "form": 0.0}, "matches": [{"num": "周一001", "league": "荷乙", "home": "福伦丹", "away": "埃因FC", "date": "2026-12-15", "time": "03:00", "official": {"H": 1.55, "D": 4.55, "A": 3.65}, "books": {"William Hill": {"H": 1.7, "D": 4.0, "A": 3.8}, "Bet365": {"H": 1.73, "D": 4.33, "A": 3.9}, "Marathonbet": {"H": 1.69, "D": 4.2, "A": 3.92}, "Betfair": {"H": 1.7, "D": 4.33, "A": 3.9}, "BetVictor": {"H": 1.7, "D": 4.2, "A": 3.9}, "Pinnacle": {"H": 1.7, "D": 4.49, "A": 4.11}, "SBO": {"H": 1.73, "D": 3.7, "A": 3.35}, "1xBet": {"H": 1.71, "D": 4.2, "A": 3.92}, "Betano": {"H": 1.72, "D": 4.25, "A": 3.9}, "Dafabet": {"H": 1.79, "D": 4.3, "A": 3.85}}, "injuries_home": [], "injuries_away": [], "venue": "Kras Stadion", "referee": null, "api_league": "Eerste Divisie", "api_country": "Netherlands", "p_market": [0.5575971874240359, 0.21067064681885114, 0.23173216575711306], "p_model": [0.5575971874240359, 0.21067064681885114, 0.23173216575711303], "market_sd": [0.010875374081498171, 0.0049725389383711285, 0.00655117799407607], "ev": {"H": -0.13572435949274442, "D": -0.041448556974227335, "A": -0.1541775949865375}, "contrib": {"market": 0.0, "injury": 0.0, "rest": 0.0, "form": 0.0, "llm": 0.5}, "llm_raw": [0.0, 0.0, 0.0], "raw_factors": {"injury_diff": 0.0, "rest_diff": null, "form_diff": null}, "divergence": 2.7755575615628914e-17, "intel": {"direction": null, "confidence": null, "basis": null, "risk": null, "verify": null, "conflict": null, "sources": null}, "form_home": {"n": 2, "pts": 0, "gf": 2, "ga": 5, "last": "2026-11-15"}, "form_away": null}, {"num": "周一002", "league": "意甲", "home": "尤文图斯", "away": "蒙扎", "date": "2026-12-15", "time": "03:45", "official": {"H": 1.21, "D": 5.15, "A": 8.4}, "books": {"William Hill": {"H": 1.4, "D": 4.6, "A": 7.0}, "Bet365": {"H": 1.38, "D": 5.0, "A": 7.5}, "Marathonbet": {"H": 1.41, "D": 5.0, "A": 8.2}, "Betfair": {"H": 1.36, "D": 5.0, "A": 8.0}, "BetVictor": {"H": 1.36, "D": 4.6, "A": 8.0}, "Pinnacle": {"H": 1.39, "D": 5.19, "A": 7.97}, "SBO": {"H": 1.34, "D": 4.25, "A": 6.76}, "1xBet": {"H": 1.43, "D": 5.07, "A": 8.3}, "Betano": {"H": 1.42, "D": 5.0, "A": 8.0}}, "injuries_home": [{"player": "J. Cabal", "type": "Missing Fixture", "reason": "Thigh Injury"}, {"player": "K. Grabara", "type": "Missing Fixture", "reason": "Knee Injury - ACL"}, {"player": "R. Kolo Muani", "type": "Missing Fixture", "reason": "Red Card"}, {"player": "M. Locatelli", "type": "Missing Fixture", "reason": "Knee Injury"}, {"player": "A. Milik", "type": "Missing Fixture", "reason": "Inactive"}, {"player": "K. Thuram", "type": "Missing Fixture", "reason": "Knee Injury"}, {"player": "K. Yildiz", "type": "Missing Fixture", "reason": "Foot Injury"}], "injuries_away": [{"player": "E. Akinsanmiro", "type": "Missing Fixture", "reason": "Injury"}, {"player": "S. Birindelli", "type": "Missing Fixture", "reason": "Broken Ankle"}, {"player": "C. Ngonge", "type": "Missing Fixture", "reason": "Injury"}, {"player": "P. Ciurria", "type": "Questionable", "reason": "Injury"}, {"player": "L. Lucchesi", "type": "Questionable", "reason": "Knee Injury"}], "venue": "Allianz Stadium", "referee": "Matteo Marchetti", "api_league": "Serie A", "api_country": "Italy", "p_market": [0.7021726537761211, 0.18547013004348606, 0.11235721618039282], "p_model": [0.7021726537761211, 0.18547013004348606, 0.11235721618039282], "market_sd": [0.007384303585487985, 0.0055565289169467015, 0.0045399075050015026], "ev": {"H": -0.15037108893089346, "D": -0.04482883027604678, "A": -0.056199384084700266}, "contrib": {"market": 0.0, "injury": -0.0, "rest": 0.0, "form": 0.0, "llm": 0.5}, "llm_raw": [0.0, 0.0, 0.0], "raw_factors": {"injury_diff": -2.0, "rest_diff": 2.0, "form_diff": 6.0}, "divergence": 0.0, "intel": {"direction": null, "confidence": null, "basis": null, "risk": null, "verify": null, "conflict": null, "sources": null}, "form_home": {"n": 5, "pts": 12, "gf": 12, "ga": 6, "last": "2026-12-07"}, "form_away": {"n": 5, "pts": 6, "gf": 7, "ga": 7, "last": "2026-12-05"}}, {"num": "周一003", "league": "法乙", "home": "索肖", "away": "蒙彼利埃", "date": "2026-12-15", "time": "03:45", "official": {"H": 3.9, "D": 3.4, "A": 1.7}, "books": {"William Hill": {"H": 3.6, "D": 3.25, "A": 1.95}, "Bet365": {"H": 3.7, "D": 3.2, "A": 1.85}, "Marathonbet": {"H": 3.64, "D": 3.38, "A": 1.98}, "Betfair": {"H": 3.7, "D": 3.4, "A": 1.95}, "BetVictor": {"H": 3.6, "D": 3.4, "A": 1.93}, "Pinnacle": {"H": 3.9, "D": 3.53, "A": 1.99}, "SBO": {"H": 3.34, "D": 3.1, "A": 1.97}, "1xBet": {"H": 3.64, "D": 3.38, "A": 2.0}, "Betano": {"H": 3.75, "D": 3.4, "A": 2.05}, "Dafabet": {"H": 3.7, "D": 3.4, "A": 2.06}}, "injuries_home": [], "injuries_away": [], "venue": "Stade Bonal", "referee": "Retail Pierre", "api_league": "Ligue 2", "api_country": "France", "p_market": [0.24615258485252997, 0.2716936791538068, 0.48215373599366323], "p_model": [0.24615258485252997, 0.2716936791538068, 0.48215373599366323], "market_sd": [0.006841343929027455, 0.0039375688161725365, 0.009284375554711755], "ev": {"H": -0.04000491907513315, "D": -0.07624149087705678, "A": -0.18033864881077255}, "contrib": {"market": 0.0, "injury": 0.0, "rest": 0.0, "form": -0.0, "llm": 0.5}, "llm_raw": [0.0, 0.0, 0.0], "raw_factors": {"injury_diff": 0.0, "rest_diff": 7.0, "form_diff": -6.0}, "divergence": 0.0, "intel": {"direction": null, "confidence": null, "basis": null, "risk": null, "verify": null, "conflict": null, "sources": null}, "form_home": {"n": 1, "pts": 0, "gf": 2, "ga": 3, "last": "2026-11-24"}, "form_away": {"n": 3, "pts": 6, "gf": 6, "ga": 4, "last": "2026-11-07"}}, {"num": "周一004", "league": "英超", "home": "赫尔城", "away": "热刺", "date": "2026-12-15", "time": "04:00", "official": {"H": 4.05, "D": 3.18, "A": 1.73}, "books": {"William Hill": {"H": 4.33, "D": 3.5, "A": 1.75}, "Bet365": {"H": 4.5, "D": 3.6, "A": 1.8}, "Marathonbet": {"H": 4.65, "D": 3.74, "A": 1.82}, "Betfair": {"H": 4.6, "D": 3.6, "A": 1.8}, "BetVictor": {"H": 4.1, "D": 3.6, "A": 1.8}, "Pinnacle": {"H": 4.53, "D": 3.73, "A": 1.84}, "SBO": {"H": 3.71, "D": 3.17, "A": 1.84}, "1xBet": {"H": 4.72, "D": 3.8, "A": 1.85}, "Betano": {"H": 4.4, "D": 3.7, "A": 1.9}}, "injuries_home": [{"player": "J. Gelhardt", "type": "Missing Fixture", "reason": "Muscle Injury"}, {"player": "T. Iroegbunam", "type": "Missing Fixture", "reason": "Hamstring Injury"}, {"player": "E. Matazo", "type": "Missing Fixture", "reason": "Knee Injury"}, {"player": "H. Morita", "type": "Missing Fixture", "reason": "Muscle Injury"}, {"player": "E. Stroud", "type": "Missing Fixture", "reason": "Calf Injury"}, {"player": "M. Targett", "type": "Missing Fixture", "reason": "Ankle Injury"}, {"player": "R. Vaz", "type": "Missing Fixture", "reason": "Inactive"}], "injuries_away": [{"player": "M. Mudryk", "type": "Missing Fixture", "reason": "Ankle Injury"}, {"player": "W. Odobert", "type": "Missing Fixture", "reason": "Knee Injury - ACL"}, {"player": "Savio", "type": "Missing Fixture", "reason": "Muscle Injury"}, {"player": "X. Simons", "type": "Missing Fixture", "reason": "Knee Injury - ACL"}], "venue": "MKM Stadium", "referee": "Tony Harrington", "api_league": "Premier League", "api_country": "England", "p_market": [0.20926261956220787, 0.25939739393788447, 0.5313399864999077], "p_model": [0.20926261956220787, 0.25939739393788447, 0.5313399864999077], "market_sd": [0.007773156797187031, 0.004505831200215909, 0.010743336605486913], "ev": {"H": -0.15248639077305814, "D": -0.17511628727752737, "A": -0.08078182335515971}, "contrib": {"market": 0.0, "injury": -0.0, "rest": -0.0, "form": 0.0, "llm": 0.5}, "llm_raw": [0.0, 0.0, 0.0], "raw_factors": {"injury_diff": -3.0, "rest_diff": -2.0, "form_diff": 3.0}, "divergence": 0.0, "intel": {"direction": null, "confidence": null, "basis": null, "risk": null, "verify": null, "conflict": null, "sources": null}, "form_home": {"n": 5, "pts": 11, "gf": 8, "ga": 6, "last": "2026-12-05"}, "form_away": {"n": 5, "pts": 8, "gf": 6, "ga": 3, "last": "2026-12-07"}}, {"num": "周一005", "league": "西甲", "home": "西班牙人", "away": "塞尔塔", "date": "2026-12-15", "time": "04:00", "official": {"H": 2.42, "D": 2.82, "A": 2.69}, "books": {"William Hill": {"H": 2.5, "D": 3.0, "A": 2.8}, "Bet365": {"H": 2.55, "D": 3.2, "A": 2.9}, "Marathonbet": {"H": 2.63, "D": 3.24, "A": 2.91}, "Betfair": {"H": 2.6, "D": 3.2, "A": 2.9}, "BetVictor": {"H": 2.45, "D": 3.13, "A": 2.75}, "Pinnacle": {"H": 2.62, "D": 3.18, "A": 2.99}, "SBO": {"H": 2.52, "D": 2.9, "A": 2.57}, "1xBet": {"H": 2.68, "D": 3.3, "A": 2.96}, "Betano": {"H": 2.55, "D": 3.25, "A": 2.87}}, "injuries_home": [{"player": "A. Calatrava", "type": "Missing Fixture", "reason": "Knee Injury - ACL"}, {"player": "O. El Hilali", "type": "Missing Fixture", "reason": "Red Card"}, {"player": "K. Garcia", "type": "Missing Fixture", "reason": "Hamstring Injury"}, {"player": "U. Gonzalez", "type": "Missing Fixture", "reason": "Injury"}, {"player": "G. Moscardo", "type": "Missing Fixture", "reason": "Knee Injury - ACL"}, {"player": "R. Hinojo", "type": "Questionable", "reason": "Groin Injury"}], "injuries_away": [{"player": "I. Aspas", "type": "Missing Fixture", "reason": "Muscle Injury"}, {"player": "S. Caceres", "type": "Missing Fixture", "reason": "Hamstring Injury"}, {"player": "A. Nunez", "type": "Missing Fixture", "reason": "Surgery"}], "venue": "RCDE Stadium", "referee": null, "api_league": "La Liga", "api_country": "Spain", "p_market": [0.3702088059730266, 0.2992185370301895, 0.33057265699678395], "p_model": [0.3702088059730266, 0.2992185370301895, 0.33057265699678395], "market_sd": [0.00563274311207186, 0.00425129272008092, 0.005371589619331271], "ev": {"H": -0.10409468954527568, "D": -0.15620372557486562, "A": -0.11075955267865123}, "contrib": {"market": 0.0, "injury": -0.0, "rest": -0.0, "form": 0.0, "llm": 0.5}, "llm_raw": [0.0, 0.0, 0.0], "raw_factors": {"injury_diff": -3.0, "rest_diff": -6.0, "form_diff": 7.0}, "divergence": 0.0, "intel": {"direction": null, "confidence": null, "basis": null, "risk": null, "verify": null, "conflict": null, "sources": null}, "form_home": {"n": 5, "pts": 11, "gf": 4, "ga": 2, "last": "2026-12-05"}, "form_away": {"n": 5, "pts": 4, "gf": 3, "ga": 8, "last": "2026-12-11"}}, {"num": "周一006", "league": "葡超", "home": "本菲卡", "away": "布拉加", "date": "2026-12-15", "time": "04:15", "official": {"H": 1.28, "D": 4.65, "A": 7.0}, "books": {"William Hill": {"H": 1.44, "D": 4.6, "A": 5.8}, "Bet365": {"H": 1.45, "D": 4.5, "A": 6.5}, "Marathonbet": {"H": 1.43, "D": 4.7, "A": 6.15}, "Betfair": {"H": 1.36, "D": 5.0, "A": 7.0}, "BetVictor": {"H": 1.4, "D": 4.5, "A": 6.5}, "Pinnacle": {"H": 1.44, "D": 5.1, "A": 6.63}, "SBO": {"H": 1.38, "D": 4.35, "A": 5.7}, "1xBet": {"H": 1.49, "D": 4.89, "A": 6.41}, "Betano": {"H": 1.47, "D": 5.0, "A": 6.8}}, "injuries_home": [], "injuries_away": [], "venue": "Estádio da Luz", "referee": "David Rafael Oliveira da Silva", "api_league": "Primeira Liga", "api_country": "Portugal", "p_market": [0.6794892163411496, 0.1860905689548251, 0.13442021470402543], "p_model": [0.6794892163411494, 0.18609056895482506, 0.13442021470402543], "market_sd": [0.01497577931516282, 0.008087676346550528, 0.008736541665437662], "ev": {"H": -0.13025380308332868, "D": -0.13467885436006344, "A": -0.05905849707182198}, "contrib": {"market": 0.0, "injury": 0.0, "rest": 0.0, "form": 0.0, "llm": 0.5}, "llm_raw": [0.0, 0.0, 0.0], "raw_factors": {"injury_diff": 0.0, "rest_diff": 0.0, "form_diff": 0.0}, "divergence": 1.1102230246251565e-16, "intel": {"direction": null, "confidence": null, "basis": null, "risk": null, "verify": null, "conflict": null, "sources": null}, "form_home": {"n": 5, "pts": 3, "gf": 10, "ga": 6, "last": "2026-12-01"}, "form_away": {"n": 5, "pts": 3, "gf": 7, "ga": 9, "last": "2026-12-01"}}], "tickets_front": [{"variant": "base", "alpha": 0, "legs": [{"num": "周一002", "league": "意甲", "home": "尤文图斯", "away": "蒙扎", "pick": "H", "p": 0.7021726537761211, "o": 1.21}, {"num": "周一006", "league": "葡超", "home": "本菲卡", "away": "布拉加", "pick": "H", "p": 0.6794892163411494, "o": 1.28}, {"num": "周一001", "league": "荷乙", "home": "福伦丹", "away": "埃因FC", "pick": "H", "p": 0.5575971874240359, "o": 1.55}, {"num": "周一004", "league": "英超", "home": "赫尔城", "away": "热刺", "pick": "A", "p": 0.5313399864999077, "o": 1.73}, {"num": "周一003", "league": "法乙", "home": "索肖", "away": "蒙彼利埃", "pick": "A", "p": 0.48215373599366323, "o": 1.7}, {"num": "周一005", "league": "西甲", "home": "西班牙人", "away": "塞尔塔", "pick": "H", "p": 0.3702088059730266, "o": 2.42}], "hit": 0.025232009329539534, "odds": 17.085883020799997, "ev": -0.5688888402157534}, {"variant": "nohigh", "alpha": 1.0, "legs": [{"num": "周一003", "league": "法乙", "home": "索肖", "away": "蒙彼利埃", "pick": "H", "p": 0.24615258485252997, "o": 3.9}, {"num": "周一004", "league": "英超", "home": "赫尔城", "away": "热刺", "pick": "A", "p": 0.5313399864999077, "o": 1.73}, {"num": "周一005", "league": "西甲", "home": "西班牙人", "away": "塞尔塔", "pick": "H", "p": 0.3702088059730266, "o": 2.42}, {"num": "周一006", "league": "葡超", "home": "本菲卡", "away": "布拉加", "pick": "H", "p": 0.6794892163411494, "o": 1.28}, {"num": "周一001", "league": "荷乙", "home": "福伦丹", "away": "埃因FC", "pick": "H", "p": 0.5575971874240359, "o": 1.55}, {"num": "周一002", "league": "意甲", "home": "尤文图斯", "away": "蒙扎", "pick": "H", "p": 0.7021726537761211, "o": 1.21}], "hit": 0.012881626447816086, "odds": 39.197025753599995, "ev": -0.49507855637669806}], "tickets_all": [{"variant": "base", "alpha": 0, "legs": [{"num": "周一002", "league": "意甲", "home": "尤文图斯", "away": "蒙扎", "pick": "H", "p": 0.7021726537761211, "o": 1.21}, {"num": "周一006", "league": "葡超", "home": "本菲卡", "away": "布拉加", "pick": "H", "p": 0.6794892163411494, "o": 1.28}, {"num": "周一001", "league": "荷乙", "home": "福伦丹", "away": "埃因FC", "pick": "H", "p": 0.5575971874240359, "o": 1.55}, {"num": "周一004", "league": "英超", "home": "赫尔城", "away": "热刺", "pick": "A", "p": 0.5313399864999077, "o": 1.73}, {"num": "周一003", "league": "法乙", "home": "索肖", "away": "蒙彼利埃", "pick": "A", "p": 0.48215373599366323, "o": 1.7}, {"num": "周一005", "league": "西甲", "home": "西班牙人", "away": "塞尔塔", "pick": "H", "p": 0.3702088059730266, "o": 2.42}], "hit": 0.025232009329539534, "odds": 17.085883020799997, "ev": -0.5688888402157534}, {"variant": "nohigh", "alpha": 1.0, "legs": [{"num": "周一003", "league": "法乙", "home": "索肖", "away": "蒙彼利埃", "pick": "H", "p": 0.24615258485252997, "o": 3.9}, {"num": "周一004", "league": "英超", "home": "赫尔城", "away": "热刺", "pick": "A", "p": 0.5313399864999077, "o": 1.73}, {"num": "周一005", "league": "西甲", "home": "西班牙人", "away": "塞尔塔", "pick": "H", "p": 0.3702088059730266, "o": 2.42}, {"num": "周一006", "league": "葡超", "home": "本菲卡", "away": "布拉加", "pick": "H", "p": 0.6794892163411494, "o": 1.28}, {"num": "周一001", "league": "荷乙", "home": "福伦丹", "away": "埃因FC", "pick": "H", "p": 0.5575971874240359, "o": 1.55}, {"num": "周一002", "league": "意甲", "home": "尤文图斯", "away": "蒙扎", "pick": "H", "p": 0.7021726537761211, "o": 1.21}], "hit": 0.012881626447816086, "odds": 39.197025753599995, "ev": -0.49507855637669806}]};
+const CN = {H:"胜",D:"平",A:"负"};
+const sel = {};
+const pct = x => (x*100).toFixed(1)+"%";
+document.getElementById('meta').textContent =
+  `业务日 ${D.businessDate} · 生成于 ${D.generated} · ${D.matches.length} 场 · 权重 ${JSON.stringify(D.weights)}`;
+
+function card(m){
+  const el = document.createElement('div'); el.className='card';
+  const flag = m.divergence >= 0.05;
+  const market = m.p_market ? m.p_market.map(p=>pct(p)).join(' / ') : '-';
+  const sd = m.market_sd ? m.market_sd.map(x=>(x*100).toFixed(1)+'%').join(' / ') : '-';
+  const books = Object.keys(m.books||{}).length;
+  el.innerHTML = `
+    <div class="mhead">
+      <div class="mtitle">${m.num} ${m.league} · ${m.home} vs ${m.away}</div>
+      <div><span class="tag">${m.date} ${m.time}</span>
+        ${m.api_country?`<span class="tag">${m.api_country}·${m.api_league}</span>`:''}
+        ${flag?'<span class="tag flag">模型与市场分歧大</span>':''}</div>
+    </div>
+    <div class="row">
+      <span>市场去水 <b>${market}</b></span>
+      <span>公司离散 <b>${sd}</b></span>
+      <span>公司数 <b>${books}</b></span>
+      ${m.referee?`<span>裁判 <b>${m.referee}</b></span>`:''}
+    </div>
+    <div class="grid">
+      ${['H','D','A'].map((k,i)=>{
+        const p=m.p_model[i], o=m.official[k], ev=m.ev[k];
+        const evc = ev==null?'':(ev>=0?'pos':'neg');
+        return `<div class="opt" data-num="${m.num}" data-k="${k}">
+          <div class="k">${CN[k]}</div>
+          <div class="p">${pct(p)}</div>
+          <div class="o">官方 ${o??'-'} · EV <span class="${evc}">${ev==null?'-':(ev*100).toFixed(1)+'%'}</span></div>
+        </div>`}).join('')}
+    </div>
+    <div class="row">
+      <span>伤停 主 <b>${(m.injuries_home||[]).length}</b> / 客 <b>${(m.injuries_away||[]).length}</b></span>
+      ${m.form_home?`<span>主近况 <b>${m.form_home.n}场${m.form_home.pts}分</b></span>`:''}
+      ${m.form_away?`<span>客近况 <b>${m.form_away.n}场${m.form_away.pts}分</b></span>`:''}
+      <span>修正 <b>LLM ${m.llm_raw.map(x=>x.toFixed(2)).join('/')}</b></span>
+    </div>
+    ${(m.injuries_home||[]).length||(m.injuries_away||[]).length?`<div class="row"><span>主缺: ${(m.injuries_home||[]).map(x=>x.player+'('+x.reason+')').join('、')||'无'}</span></div>
+      <div class="row"><span>客缺: ${(m.injuries_away||[]).map(x=>x.player+'('+x.reason+')').join('、')||'无'}</span></div>`:''}
+    ${m.intel&&(m.intel.direction||m.intel.basis)?`<div class="intel">
+      ${m.intel.direction?`<div><b>方向：</b>${m.intel.direction} ${m.intel.confidence?`<span class="tag">信心 ${m.intel.confidence}</span>`:''}</div>`:''}
+      ${m.intel.basis?`<div><b>依据：</b>${m.intel.basis}</div>`:''}
+      ${m.intel.risk?`<div><b>风险：</b>${m.intel.risk}</div>`:''}
+      ${m.intel.verify?`<div><b>临场核验：</b>${m.intel.verify}</div>`:''}
+      ${m.intel.conflict?`<div style="color:var(--warn)"><b>数据冲突：</b>${m.intel.conflict}</div>`:''}
+      ${(m.intel.sources||[]).length?`<div class="src">${m.intel.sources.map(s=>`<a href="${s.url||s}" target="_blank" rel="noopener">${s.title||s}</a>`).join('')}</div>`:''}
+    </div>`:''}
+  `;
+  return el;
+}
+
+function render(){
+  const list=document.getElementById('list'); list.innerHTML='';
+  D.matches.forEach(m=>list.appendChild(card(m)));
+  document.querySelectorAll('.opt').forEach(o=>o.onclick=()=>{
+    const n=o.dataset.num,k=o.dataset.k;
+    if(sel[n]===k) delete sel[n]; else sel[n]=k;
+    renderTicket(); markSel();
+  });
+  markSel(); renderTicket();
+}
+function markSel(){document.querySelectorAll('.opt').forEach(o=>{
+  o.classList.toggle('sel', sel[o.dataset.num]===o.dataset.k);});}
+
+function renderTicket(){
+  const legs=document.getElementById('legs'); legs.innerHTML='';
+  const nums=Object.keys(sel);
+  let odds=1,hit=1;
+  nums.forEach(n=>{
+    const m=D.matches.find(x=>x.num===n); const i=['H','D','A'].indexOf(sel[n]);
+    const p=m.p_model[i], o=m.official[sel[n]];
+    odds*=o; hit*=p;
+    const d=document.createElement('div'); d.className='leg';
+    d.innerHTML=`<span>${n} ${m.home}vs${m.away} <b>${CN[sel[n]]}</b></span><span class="small">${pct(p)} × ${o}</span>`;
+    legs.appendChild(d);
+  });
+  document.getElementById('cnt').textContent=`(${nums.length}/8)`;
+  document.getElementById('to').textContent=nums.length?odds.toFixed(2):'-';
+  document.getElementById('th').textContent=nums.length?pct(hit):'-';
+  const ev=hit*odds-1; const te=document.getElementById('te');
+  te.textContent=nums.length?(ev*100).toFixed(1)+'%':'-'; te.className=ev>=0?'pos':'neg';
+  window._ticket={nums,sel,odds,hit,ev};
+}
+document.getElementById('clear').onclick=()=>{for(const k in sel)delete sel[k];renderTicket();markSel();};
+document.getElementById('copy').onclick=()=>{
+  const t=window._ticket||{};
+  const txt=(t.nums||[]).map(n=>{const m=D.matches.find(x=>x.num===n);
+    return `${n} ${m.home}vs${m.away} ${CN[t.sel[n]]}`;}).join('\n')
+    +`\n合计赔率 ${t.odds?.toFixed(2)} 命中率 ${pct(t.hit||0)} EV ${((t.ev||0)*100).toFixed(1)}%`;
+  navigator.clipboard.writeText(txt).then(()=>alert('已复制'));
+};
+
+const pres=document.getElementById('presets');
+(D.tickets_front||[]).forEach((t,i)=>{
+  const b=document.createElement('button');
+  b.innerHTML=`方案${i+1} · 命中率 ${pct(t.hit)} · 赔率 ${t.odds.toFixed(1)} · EV ${(t.ev*100).toFixed(1)}%<br>
+    <span class="small">${t.legs.map(l=>l.num+CN[l.pick]).join(' ')}</span>`;
+  b.onclick=()=>{for(const k in sel)delete sel[k];
+    t.legs.forEach(l=>sel[l.num]=l.pick); renderTicket(); markSel();};
+  pres.appendChild(b);
+});
+render();
+</script></body></html>

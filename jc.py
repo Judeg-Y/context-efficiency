@@ -98,6 +98,7 @@ ALIAS = {
     "博洛尼亚": ["bologna"], "皇社": ["real sociedad"], "赫塔费": ["getafe"],
     "皇马": ["real madrid"], "奥萨苏纳": ["osasuna"], "贝蒂斯": ["real betis"],
     "埃因霍温": ["psv"], "特尔斯达": ["telstar"], "阿尔克马尔": ["az alkmaar"],
+    "埃因FC": ["fc eindhoven", "eindhoven"], "福伦丹": ["fc volendam", "volendam"],
     "奈梅亨": ["nec nijmegen"], "特温特": ["twente"], "鹿特丹斯巴达": ["sparta rotterdam"],
     "阿贾克斯": ["ajax"], "坎布尔": ["cambuur"], "兹沃勒": ["pec zwolle"],
     "前进之鹰": ["go ahead eagles"], "威廉二世": ["willem ii"], "海牙": ["ado den haag"],
