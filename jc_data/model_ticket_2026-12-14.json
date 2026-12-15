@@ -1,0 +1,130 @@
+{
+ "方案1 base/α0": {
+  "picks": [
+   "周一002胜",
+   "周一006胜",
+   "周一001胜",
+   "周一004负",
+   "周一003负",
+   "周一005胜"
+  ],
+  "odds": 17.09,
+  "hits": 2,
+  "n": 6,
+  "detail": [
+   {
+    "num": "周一002",
+    "pick": "胜",
+    "odds": 1.21,
+    "score": "1:2",
+    "result": "客胜",
+    "hit": false
+   },
+   {
+    "num": "周一006",
+    "pick": "胜",
+    "odds": 1.28,
+    "score": "3:2",
+    "result": "主胜",
+    "hit": true
+   },
+   {
+    "num": "周一001",
+    "pick": "胜",
+    "odds": 1.55,
+    "score": "4:0",
+    "result": "主胜",
+    "hit": true
+   },
+   {
+    "num": "周一004",
+    "pick": "负",
+    "odds": 1.73,
+    "score": "2:0",
+    "result": "主胜",
+    "hit": false
+   },
+   {
+    "num": "周一003",
+    "pick": "负",
+    "odds": 1.7,
+    "score": "0:0",
+    "result": "平",
+    "hit": false
+   },
+   {
+    "num": "周一005",
+    "pick": "胜",
+    "odds": 2.42,
+    "score": "1:1",
+    "result": "平",
+    "hit": false
+   }
+  ],
+  "all_hit": false
+ },
+ "方案2 nohigh/α1.0": {
+  "picks": [
+   "周一003胜",
+   "周一004负",
+   "周一005胜",
+   "周一006胜",
+   "周一001胜",
+   "周一002胜"
+  ],
+  "odds": 39.2,
+  "hits": 2,
+  "n": 6,
+  "detail": [
+   {
+    "num": "周一003",
+    "pick": "胜",
+    "odds": 3.9,
+    "score": "0:0",
+    "result": "平",
+    "hit": false
+   },
+   {
+    "num": "周一004",
+    "pick": "负",
+    "odds": 1.73,
+    "score": "2:0",
+    "result": "主胜",
+    "hit": false
+   },
+   {
+    "num": "周一005",
+    "pick": "胜",
+    "odds": 2.42,
+    "score": "1:1",
+    "result": "平",
+    "hit": false
+   },
+   {
+    "num": "周一006",
+    "pick": "胜",
+    "odds": 1.28,
+    "score": "3:2",
+    "result": "主胜",
+    "hit": true
+   },
+   {
+    "num": "周一001",
+    "pick": "胜",
+    "odds": 1.55,
+    "score": "4:0",
+    "result": "主胜",
+    "hit": true
+   },
+   {
+    "num": "周一002",
+    "pick": "胜",
+    "odds": 1.21,
+    "score": "1:2",
+    "result": "客胜",
+    "hit": false
+   }
+  ],
+  "all_hit": false
+ }
+}
