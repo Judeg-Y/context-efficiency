@@ -1,0 +1,160 @@
+{
+ "bday": "2026-12-16",
+ "settled_at": "2026-12-17T10:44:15",
+ "pred_file": "2026-12-16_60e10fdca6e6.json",
+ "pred_sha256": "60e10fdca6e6b14d95b0558514648b6d7e5a44b6a82a2ec59f8972fda574a98b",
+ "model_version": "v0-market-only",
+ "n_predicted": 5,
+ "n_settled": 5,
+ "anomalies": [],
+ "metrics": {
+  "brier_final": 0.642525155300041,
+  "brier_market": 0.6425251553000411,
+  "logloss_final": 1.052937488619964,
+  "logloss_market": 1.052937488619964,
+  "hit_final": 0.6,
+  "hit_market": 0.6
+ },
+ "rows": [
+  {
+   "num": "周三001",
+   "league": "日职",
+   "home": "大阪钢巴",
+   "away": "柏太阳神",
+   "score": "1:0",
+   "label": "H",
+   "p_final": [
+    0.23592292503574588,
+    0.23217811670184518,
+    0.531898958262409
+   ],
+   "p_market": [
+    0.23592292503574588,
+    0.2321781167018452,
+    0.531898958262409
+   ],
+   "brier_final": 0.920636956161782,
+   "brier_market": 0.920636956161782,
+   "logloss_final": 1.4442501161298589,
+   "logloss_market": 1.4442501161298589,
+   "pick_final": "A",
+   "pick_market": "A",
+   "hit_final": false,
+   "hit_market": false,
+   "divergence": 2.7755575615628914e-17,
+   "intel_flags": []
+  },
+  {
+   "num": "周三002",
+   "league": "日职",
+   "home": "鹿岛鹿角",
+   "away": "町田泽维",
+   "score": "1:0",
+   "label": "H",
+   "p_final": [
+    0.37988478903938966,
+    0.2877160205511443,
+    0.3323991904094659
+   ],
+   "p_market": [
+    0.37988478903938966,
+    0.28771602055114437,
+    0.33239919040946597
+   ],
+   "brier_final": 0.5778126051313771,
+   "brier_market": 0.5778126051313772,
+   "logloss_final": 0.9678872589705451,
+   "logloss_market": 0.9678872589705451,
+   "pick_final": "H",
+   "pick_market": "H",
+   "hit_final": true,
+   "hit_market": true,
+   "divergence": 5.551115123125783e-17,
+   "intel_flags": []
+  },
+  {
+   "num": "周三004",
+   "league": "英联赛杯",
+   "home": "水晶宫",
+   "away": "桑德兰",
+   "score": "1:0",
+   "label": "H",
+   "p_final": [
+    0.46218668971477955,
+    0.28327571305099397,
+    0.2545375972342265
+   ],
+   "p_market": [
+    0.4621866897147796,
+    0.28327571305099397,
+    0.2545375972342265
+   ],
+   "brier_final": 0.43427767473026924,
+   "brier_market": 0.4342776747302691,
+   "logloss_final": 0.7717863792311617,
+   "logloss_market": 0.7717863792311616,
+   "pick_final": "H",
+   "pick_market": "H",
+   "hit_final": true,
+   "hit_market": true,
+   "divergence": 5.551115123125783e-17,
+   "intel_flags": []
+  },
+  {
+   "num": "周三005",
+   "league": "英联赛杯",
+   "home": "利物浦",
+   "away": "伯恩茅斯",
+   "score": "4:2",
+   "label": "H",
+   "p_final": [
+    0.5222212763981645,
+    0.24506473305835647,
+    0.2327139905434791
+   ],
+   "p_market": [
+    0.5222212763981644,
+    0.24506473305835647,
+    0.2327139905434791
+   ],
+   "brier_final": 0.3424850335102331,
+   "brier_market": 0.3424850335102332,
+   "logloss_final": 0.6496638797742975,
+   "logloss_market": 0.6496638797742977,
+   "pick_final": "H",
+   "pick_market": "H",
+   "hit_final": true,
+   "hit_market": true,
+   "divergence": 1.1102230246251565e-16,
+   "intel_flags": []
+  },
+  {
+   "num": "周三006",
+   "league": "意大利杯",
+   "home": "那不勒斯",
+   "away": "佛罗伦萨",
+   "score": "1:1",
+   "label": "D",
+   "p_final": [
+    0.5659989375738986,
+    0.23904587281731413,
+    0.19495518960878724
+   ],
+   "p_market": [
+    0.5659989375738986,
+    0.23904587281731415,
+    0.19495518960878727
+   ],
+   "brier_final": 0.9374135069665434,
+   "brier_market": 0.9374135069665435,
+   "logloss_final": 1.431099808993957,
+   "logloss_market": 1.431099808993957,
+   "pick_final": "H",
+   "pick_market": "H",
+   "hit_final": false,
+   "hit_market": false,
+   "divergence": 2.7755575615628914e-17,
+   "intel_flags": []
+  }
+ ]
+}
