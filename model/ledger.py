@@ -229,13 +229,19 @@ def cmd_freeze(args):
     matches = []
     for r in sorted(pool, key=lambda x: x["num"]):
         o = r["odds"]
-        if any(o.get(k) in (None, 0) for k in KEYS):
+        hh = r.get("hhad") or {}
+        if all(o.get(k) not in (None, 0) for k in KEYS):
+            mtype, off, line = "had", o, None
+        elif all(hh.get(k) not in (None, 0) for k in KEYS):
+            # 竞彩对强弱势过大的场次只开「让球胜平负」，不开普通胜平负
+            mtype, off, line = "hhad", hh, hh.get("line")
+        else:
             matches.append({"num": r["num"], "league": r["league"],
                             "home": r["home"], "away": r["away"],
                             "date": r["date"], "time": r["time"],
                             "status": "no_official_odds", "excluded": True})
             continue
-        raw = [float(o[k]) for k in KEYS]
+        raw = [float(off[k]) for k in KEYS]
         q = [1.0 / x for x in raw]
         s = sum(q)
         p_mkt = [x / s for x in q]
@@ -256,6 +262,7 @@ def cmd_freeze(args):
             "home": r["home"], "away": r["away"],
             "date": r["date"], "time": r["time"],
             "status": "ok", "excluded": False,
+            "market_type": mtype, "hhad_line": line,
             "odds_official": {"H": raw[0], "D": raw[1], "A": raw[2]},
             "overround": s - 1.0,
             "p_market": {"H": p_mkt[0], "D": p_mkt[1], "A": p_mkt[2]},
@@ -339,7 +346,12 @@ def cmd_settle(args):
             anomalies.append({"num": m["num"], "type": "无比分", "raw": sc})
             continue
         hg, ag = (int(x) for x in sc.split(":"))
-        label = "H" if hg > ag else "A" if hg < ag else "D"
+        if m.get("market_type") == "hhad":
+            k = int(m.get("hhad_line") or 0)
+            hg_adj = hg + k
+            label = "H" if hg_adj > ag else "A" if hg_adj < ag else "D"
+        else:
+            label = "H" if hg > ag else "A" if hg < ag else "D"
         if wf and wf != label:
             anomalies.append({"num": m["num"], "type": "winFlag与比分矛盾",
                               "winFlag": wf, "derived": label, "score": sc})
@@ -349,6 +361,7 @@ def cmd_settle(args):
         rows.append({
             "num": m["num"], "league": m["league"],
             "home": m["home"], "away": m["away"], "score": sc, "label": label,
+            "market_type": m.get("market_type", "had"), "hhad_line": m.get("hhad_line"),
             "p_final": pf, "p_market": pm,
             "brier_final": sum((pf[j] - (1.0 if j == i else 0.0)) ** 2 for j in range(3)),
             "brier_market": sum((pm[j] - (1.0 if j == i else 0.0)) ** 2 for j in range(3)),
