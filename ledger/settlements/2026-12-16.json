@@ -1,8 +1,8 @@
 {
  "bday": "2026-12-16",
- "settled_at": "2026-12-17T10:47:31",
- "pred_file": "2026-12-16_47e5ad140ad2.json",
- "pred_sha256": "47e5ad140ad240d07ee0ba21887e37c00e9403e387245747cf3056dc4371ec3e",
+ "settled_at": "2026-12-17T11:57:10",
+ "pred_file": "2026-12-16_d5549294e00d.json",
+ "pred_sha256": "d5549294e00d933e0f1ad76dd9db7d9305296832a3078cc581095469856e3c69",
  "model_version": "v0-market-only",
  "n_predicted": 5,
  "n_settled": 5,

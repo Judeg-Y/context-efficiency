@@ -1,6 +1,6 @@
 {
  "bday": "2026-12-16",
- "frozen_at": "2026-12-17T10:47:27",
+ "frozen_at": "2026-12-17T11:57:05",
  "model_version": "v0-market-only",
  "data_version": {
   "audit/std_dataset.jsonl": "6fd0daf9cdca6e21",
@@ -99,7 +99,13 @@
      "added_at": "2026-12-17T10:47:18",
      "note": ""
     }
-   ]
+   ],
+   "shadow": {
+    "p_poisson": null,
+    "p_dixon_coles": null,
+    "note": "队名未映射到 football-data",
+    "affects_production": false
+   }
   },
   {
    "num": "周三002",
@@ -167,7 +173,13 @@
      "added_at": "2026-12-17T10:47:18",
      "note": "赔率从2.31升至3.00，说明市场已部分定价"
     }
-   ]
+   ],
+   "shadow": {
+    "p_poisson": null,
+    "p_dixon_coles": null,
+    "note": "队名未映射到 football-data",
+    "affects_production": false
+   }
   },
   {
    "num": "周三003",
@@ -260,7 +272,21 @@
      "added_at": "2026-12-17T10:47:18",
      "note": ""
     }
-   ]
+   ],
+   "shadow": {
+    "p_poisson": [
+     0.36183663603056937,
+     0.2587004920626972,
+     0.37946287190673345
+    ],
+    "p_dixon_coles": [
+     0.356234610176321,
+     0.2699045437711938,
+     0.3738608460524851
+    ],
+    "note": "λh=1.33 λa=1.36",
+    "affects_production": false
+   }
   },
   {
    "num": "周三005",
@@ -343,7 +369,21 @@
      "added_at": "2026-12-17T10:47:18",
      "note": ""
     }
-   ]
+   ],
+   "shadow": {
+    "p_poisson": [
+     0.5243796562093354,
+     0.25910871055782875,
+     0.216511633232836
+    ],
+    "p_dixon_coles": [
+     0.5188492475799032,
+     0.27016952781669296,
+     0.2109812246034039
+    ],
+    "note": "λh=1.52 λa=0.87",
+    "affects_production": false
+   }
   },
   {
    "num": "周三006",
@@ -426,7 +466,21 @@
      "added_at": "2026-12-17T10:47:18",
      "note": ""
     }
-   ]
+   ],
+   "shadow": {
+    "p_poisson": [
+     0.7145577131457043,
+     0.17113535984197356,
+     0.11430692701232213
+    ],
+    "p_dixon_coles": [
+     0.710876082735134,
+     0.17849862066311395,
+     0.11062529660175194
+    ],
+    "note": "λh=2.36 λa=0.83",
+    "affects_production": false
+   }
   },
   {
    "num": "周三007",
@@ -439,5 +493,5 @@
    "excluded": true
   }
  ],
- "sha256": "47e5ad140ad240d07ee0ba21887e37c00e9403e387245747cf3056dc4371ec3e"
+ "sha256": "d5549294e00d933e0f1ad76dd9db7d9305296832a3078cc581095469856e3c69"
 }

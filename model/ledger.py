@@ -89,7 +89,107 @@ def cmd_snapshot(args):
     return 0
 
 
+
+
+# ------------------------------------------------------------------ 进球模型影子
+GOALS_PARAMS = ROOT / "model" / "goals" / "goals_params.json"
+
+
+def load_goals():
+    if not GOALS_PARAMS.exists():
+        return None
+    return json.loads(GOALS_PARAMS.read_text(encoding="utf-8"))
+
+
+def _alias_index():
+    """竞彩中文名 -> football-data 英文名 的反查表（来自 jc.ALIAS）"""
+    try:
+        import jc
+        idx = {}
+        for cn, ens in (jc.ALIAS or {}).items():
+            for e in ens:
+                idx[jc.norm_name(e)] = cn
+        return idx
+    except Exception:
+        return {}
+
+
+def goals_shadow(home_cn, away_cn, gp, aidx):
+    """返回 (p_poisson, p_dc, note) 或 (None, None, reason)"""
+    if gp is None:
+        return None, None, "无进球模型参数"
+    hk = jc_norm(home_cn)
+    ak = jc_norm(away_cn)
+    # 反查：中文 -> 英文候选
+    try:
+        import jc
+        h_en = (jc.ALIAS or {}).get(home_cn) or []
+        a_en = (jc.ALIAS or {}).get(away_cn) or []
+    except Exception:
+        return None, None, "别名表不可用"
+    teams = gp["teams"]
+    def find(cands):
+        for c in cands:
+            for t in teams:
+                if jc_norm(t) == jc_norm(c):
+                    return t
+        return None
+    th, ta = find(h_en), find(a_en)
+    if not th or not ta:
+        return None, None, "队名未映射到 football-data"
+    # 联赛：取该队出现最多的联赛（goals_params 未存球队-联赛映射时退化）
+    return _goals_probs(gp, th, ta)
+
+
+def jc_norm(x):
+    import re
+    return re.sub(r"[^a-z0-9]", "", (x or "").lower())
+
+
+def _goals_probs(gp, th, ta):
+    """用存档参数计算 Poisson / DC 胜平负概率。联赛参数取两队所属联赛的均值（近似）。"""
+    att, dfn = gp["teams"][th]["att"], gp["teams"][th]["def"]
+    att_a, dfn_a = gp["teams"][ta]["att"], gp["teams"][ta]["def"]
+    lgs = gp["leagues"]
+    mu = sum(v["mu"] for v in lgs.values()) / len(lgs)
+    gamma = sum(v["gamma"] for v in lgs.values()) / len(lgs)
+    rho = gp.get("rho", 0.0)
+    lh = math.exp(min(max(mu + gamma + att - dfn_a, -8), 3))
+    la = math.exp(min(max(mu + att_a - dfn, -8), 3))
+
+    def pmf(lam, k):
+        return math.exp(-lam) * lam ** k / math.factorial(k)
+    MG = gp.get("max_goals", 10)
+
+    def mat(r):
+        m = [[0.0] * (MG + 1) for _ in range(MG + 1)]
+        tot = 0.0
+        for x in range(MG + 1):
+            for y in range(MG + 1):
+                t = 1.0
+                if r != 0.0:
+                    if x == 0 and y == 0: t = 1 - lh * la * r
+                    elif x == 0 and y == 1: t = 1 + lh * r
+                    elif x == 1 and y == 0: t = 1 + la * r
+                    elif x == 1 and y == 1: t = 1 - r
+                v = max(t, 1e-9) * pmf(lh, x) * pmf(la, y)
+                m[x][y] = v; tot += v
+        h = sum(m[x][y] for x in range(MG + 1) for y in range(x))
+        d = sum(m[i][i] for i in range(MG + 1))
+        a = sum(m[x][y] for x in range(MG + 1) for y in range(x + 1, MG + 1))
+        t2 = h + d + a
+        return [h / t2, d / t2, a / t2]
+    return mat(0.0), mat(rho), f"λh={lh:.2f} λa={la:.2f}"
+
+
 # ------------------------------------------------------------------ freeze
+def _shadow_block(r, gp, aidx):
+    """进球模型影子输出。不影响 p_final，仅记录供评估。"""
+    pp, pd, note = goals_shadow(r["home"], r["away"], gp, aidx)
+    return {"p_poisson": pp, "p_dixon_coles": pd, "note": note,
+            "affects_production": False}
+
+
 def cmd_freeze(args):
     import jc
     bday = args.bday
@@ -116,6 +216,8 @@ def cmd_freeze(args):
     weights = {"market": 1.0, "elo": 0.0, "llm": 0.0, "injury": 0.0, "rest": 0.0, "form": 0.0}
 
     # 读取赛前结构化情报标记（无标记则为空，不影响概率）
+    gp = load_goals()
+    aidx = _alias_index()
     intel_flags = []
     ip = LEDGER / "intel" / f"{bday}.json"
     if ip.exists():
@@ -165,6 +267,7 @@ def cmd_freeze(args):
             "weights": weights,
             "evidence": args.evidence or [],
             "intel_flags": [f for f in intel_flags if f.get("num") == r["num"]],
+            "shadow": _shadow_block(r, gp, aidx),
         })
 
     payload = {
@@ -417,6 +520,79 @@ def cmd_review(args):
     if retro:
         print(f"\n  ⚠ 其中 {len(retro)} 场为赛后补录标记（内容来自赛前，但录入在赛后）")
         print("    这类样本存在回忆偏差，不得混入前瞻统计，只用于验证流程")
+
+    # ---------- 控制变量后的比较（关键：不能直接比命中率）
+    print("\n" + "=" * 78)
+    print("六、情报实验：控制市场概率区间后的比较")
+    print("=" * 78)
+    print("被标记的比赛可能本身市场概率就不同，直接比命中率会混淆。")
+    print("下面在每个市场概率区间内分别比较。\n")
+    print(f"{'市场概率区间':<14}{'标记n':>7}{'标记Brier':>11}{'未标n':>7}"
+          f"{'未标Brier':>11}{'差':>10}{'标记命中':>10}{'未标命中':>10}")
+    print("-" * 78)
+    pro = [r for r in allrows if not any(f.get("retroactive") for f in r["intel_flags"])]
+    if not pro:
+        print("  无前瞻样本（全部为赛后补录），无法做对照实验")
+        print("  下一期必须：赛前录入标记 + 保留未标记对照组")
+    else:
+        buckets = collections.defaultdict(lambda: {"f": [], "u": []})
+        for r in pro:
+            pm = max(r["p_market"])
+            k = min(int(pm * 5), 4)
+            buckets[k]["f" if r["intel_flags"] else "u"].append(r)
+        agg = {"f_b": [], "u_b": [], "f_h": [], "u_h": []}
+        for k in sorted(buckets):
+            g = buckets[k]
+            f, u = g["f"], g["u"]
+            if not f or not u:
+                continue
+            fb = sum(x["brier_market"] for x in f) / len(f)
+            ub = sum(x["brier_market"] for x in u) / len(u)
+            fh = sum(1 for x in f if x["hit_market"]) / len(f)
+            uh = sum(1 for x in u if x["hit_market"]) / len(u)
+            agg["f_b"] += [x["brier_market"] for x in f]
+            agg["u_b"] += [x["brier_market"] for x in u]
+            agg["f_h"] += [1 if x["hit_market"] else 0 for x in f]
+            agg["u_h"] += [1 if x["hit_market"] else 0 for x in u]
+            print(f"{f'{k*20}-{(k+1)*20}%':<14}{len(f):>7}{fb:>11.4f}{len(u):>7}"
+                  f"{ub:>11.4f}{fb-ub:>+10.4f}{fh*100:>9.1f}%{uh*100:>9.1f}%")
+        if agg["f_b"] and agg["u_b"]:
+            fb = sum(agg["f_b"]) / len(agg["f_b"])
+            ub = sum(agg["u_b"]) / len(agg["u_b"])
+            fh = sum(agg["f_h"]) / len(agg["f_h"])
+            uh = sum(agg["u_h"]) / len(agg["u_h"])
+            print("-" * 78)
+            print(f"{'合并(已配平)':<14}{len(agg['f_b']):>7}{fb:>11.4f}{len(agg['u_b']):>7}"
+                  f"{ub:>11.4f}{fb-ub:>+10.4f}{fh*100:>9.1f}%{uh*100:>9.1f}%")
+            print(f"\n  配平后 Brier 差 {fb-ub:+.4f}")
+            print("  负值 = 被标记场次市场定价更差（情报标记有指向性）")
+            print("  正值 = 被标记场次市场定价更好（标记是反向的或无信息）")
+            n_f, n_u = len(agg["f_b"]), len(agg["u_b"])
+            se = math.sqrt(0.2 / max(n_f, 1) + 0.2 / max(n_u, 1))
+            print(f"  粗略 SE ≈ {se:.4f}，需 |差| > {1.96*se:.4f} 才显著")
+
+    # ---------- priced_in 单独检验
+    print("\n" + "=" * 78)
+    print("七、priced_in 单独检验（核心假设：已被定价的信息无增量价值）")
+    print("=" * 78)
+    g = collections.defaultdict(list)
+    for r in allrows:
+        for f in r["intel_flags"]:
+            if f.get("priced_in"):
+                g[f["priced_in"]].append(r)
+    print(f"{'定价判断':<12}{'场数':>7}{'市场Brier':>12}{'市场命中':>11}")
+    print("-" * 52)
+    for k in ("likely", "unlikely", "unknown"):
+        rs = list({r["num"]: r for r in g.get(k, [])}.values())
+        if not rs:
+            print(f"{k:<12}{0:>7}{'-':>12}{'-':>11}")
+            continue
+        b = sum(x["brier_market"] for x in rs) / len(rs)
+        h = sum(1 for x in rs if x["hit_market"]) / len(rs)
+        print(f"{k:<12}{len(rs):>7}{b:>12.4f}{h*100:>10.1f}%")
+    print("\n  预期：likely 组 Brier 应与未标记组无差异（信息已被定价）")
+    print("        unlikely/unknown 组 Brier 更高才说明情报有指向性")
+    print("  当前样本量不足以判定，仅建立检验框架。")
 
     # 方向性检验：against_favorite 的标记是否真的更易崩
     af = [r for r in flagged if any(f.get("direction") == "against_favorite"
