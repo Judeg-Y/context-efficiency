@@ -115,6 +115,15 @@ def cmd_freeze(args):
     mver = vers.get("active") or "v0-market-only"
     weights = {"market": 1.0, "elo": 0.0, "llm": 0.0, "injury": 0.0, "rest": 0.0, "form": 0.0}
 
+    # 读取赛前结构化情报标记（无标记则为空，不影响概率）
+    intel_flags = []
+    ip = LEDGER / "intel" / f"{bday}.json"
+    if ip.exists():
+        idata = json.loads(ip.read_text(encoding="utf-8"))
+        intel_flags = idata.get("flags") or []
+        print(f"载入情报标记 {len(intel_flags)} 条"
+              f"（其中赛后补录 {sum(1 for f in intel_flags if f.get('retroactive'))} 条）")
+
     matches = []
     for r in sorted(pool, key=lambda x: x["num"]):
         o = r["odds"]
@@ -155,7 +164,7 @@ def cmd_freeze(args):
             "enabled_factors": [k for k, v in weights.items() if v != 0.0],
             "weights": weights,
             "evidence": args.evidence or [],
-            "intel_flags": [],
+            "intel_flags": [f for f in intel_flags if f.get("num") == r["num"]],
         })
 
     payload = {
@@ -369,14 +378,56 @@ def cmd_review(args):
     print("五、情报标记的效果（关键验证项）")
     print("=" * 78)
     flagged = [r for r in allrows if r["intel_flags"]]
-    print(f"被情报标记的场次：{len(flagged)}/{n}")
-    if flagged:
-        hm = sum(1 for r in flagged if r["hit_market"]) / len(flagged)
-        print(f"  这些场次市场热门命中率 {hm*100:.1f}%")
-        print(f"  全样本市场热门命中率 {sum(1 for r in allrows if r['hit_market'])/n*100:.1f}%")
-        print("  → 若标记场次命中率显著更低，说明情报标记有效（需累积更多样本）")
-    else:
-        print("  尚无情报标记入库——这是下一步必须补的：赛前结构化记录，赛后才能无偏统计")
+    unflagged = [r for r in allrows if not r["intel_flags"]]
+    base = sum(1 for r in allrows if r["hit_market"]) / n
+    print(f"全样本市场热门命中率 {base*100:.1f}%（n={n}）")
+    print(f"被标记 {len(flagged)} 场 / 未标记 {len(unflagged)} 场")
+    if not flagged:
+        print("  尚无情报标记入库")
+        return 0
+
+    def rate(rs):
+        return sum(1 for r in rs if r["hit_market"]) / len(rs) if rs else None
+
+    for nm, rs in (("被标记", flagged), ("未标记", unflagged)):
+        if rs:
+            rt = rate(rs)
+            se = math.sqrt(rt * (1 - rt) / len(rs))
+            print(f"  {nm:<6} n={len(rs):<4} 市场热门命中 {rt*100:.1f}%  (SE {se*100:.1f}%)")
+
+    # 按维度拆分
+    for dim, key in (("方向", "direction"), ("可信度", "confidence"),
+                     ("定价判断", "priced_in"), ("类别", "category")):
+        g = collections.defaultdict(list)
+        for r in flagged:
+            for f in r["intel_flags"]:
+                if f.get(key):
+                    g[f[key]].append(r)
+        if not g:
+            continue
+        print(f"\n  按{dim}：")
+        for k, rs in sorted(g.items(), key=lambda t: -len(t[1])):
+            # 同一场次可能有多条标记，去重
+            uniq = {r["num"]: r for r in rs}.values()
+            uniq = list(uniq)
+            rt = rate(uniq)
+            print(f"    {k:<20} n={len(uniq):<4} 市场热门命中 {rt*100:.1f}%")
+
+    retro = [r for r in flagged if any(f.get("retroactive") for f in r["intel_flags"])]
+    if retro:
+        print(f"\n  ⚠ 其中 {len(retro)} 场为赛后补录标记（内容来自赛前，但录入在赛后）")
+        print("    这类样本存在回忆偏差，不得混入前瞻统计，只用于验证流程")
+
+    # 方向性检验：against_favorite 的标记是否真的更易崩
+    af = [r for r in flagged if any(f.get("direction") == "against_favorite"
+                                    for f in r["intel_flags"])]
+    if af:
+        rt = rate(af)
+        se = math.sqrt(rt * (1 - rt) / len(af))
+        z = (rt - base) / se if se else 0
+        print(f"\n  【核心检验】against_favorite 标记：n={len(af)} 命中率 {rt*100:.1f}% "
+              f"vs 基准 {base*100:.1f}%  z={z:+.2f}")
+        print("    z < -1.96 才说明标记有效。当前样本远不足以判定。")
     return 0
 
 
