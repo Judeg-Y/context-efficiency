@@ -1,0 +1,11 @@
+{
+ "active": "v0-market-only",
+ "versions": [
+  {
+   "name": "v0-market-only",
+   "created": "2026-12-17T10:44:10",
+   "desc": "纯市场共识，因子全关",
+   "params": {}
+  }
+ ]
+}
