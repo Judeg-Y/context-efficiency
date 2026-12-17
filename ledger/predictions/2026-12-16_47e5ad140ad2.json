@@ -1,0 +1,443 @@
+{
+ "bday": "2026-12-16",
+ "frozen_at": "2026-12-17T10:47:27",
+ "model_version": "v0-market-only",
+ "data_version": {
+  "audit/std_dataset.jsonl": "6fd0daf9cdca6e21",
+  "audit/raw_results.json": "a0b346ab40e5a3c7",
+  "audit/fd_cache": "426af905f2898daa"
+ },
+ "weights": {
+  "market": 1.0,
+  "elo": 0.0,
+  "llm": 0.0,
+  "injury": 0.0,
+  "rest": 0.0,
+  "form": 0.0
+ },
+ "n_matches": 7,
+ "n_excluded": 2,
+ "matches": [
+  {
+   "num": "周三001",
+   "league": "日职",
+   "home": "大阪钢巴",
+   "away": "柏太阳神",
+   "date": "2026-12-16",
+   "time": "18:00",
+   "status": "ok",
+   "excluded": false,
+   "odds_official": {
+    "H": 3.72,
+    "D": 3.78,
+    "A": 1.65
+   },
+   "overround": 0.13942807491194587,
+   "p_market": {
+    "H": 0.23592292503574588,
+    "D": 0.2321781167018452,
+    "A": 0.531898958262409
+   },
+   "p_submodels": {
+    "market": {
+     "H": 0.23592292503574588,
+     "D": 0.2321781167018452,
+     "A": 0.531898958262409
+    }
+   },
+   "p_final": {
+    "H": 0.23592292503574588,
+    "D": 0.23217811670184518,
+    "A": 0.531898958262409
+   },
+   "adj_clr": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "divergence": 2.7755575615628914e-17,
+   "enabled_factors": [
+    "market"
+   ],
+   "weights": {
+    "market": 1.0,
+    "elo": 0.0,
+    "llm": 0.0,
+    "injury": 0.0,
+    "rest": 0.0,
+    "form": 0.0
+   },
+   "evidence": [],
+   "intel_flags": [
+    {
+     "num": "周三001",
+     "category": "coach",
+     "claim": "福伦丹式换帅：大阪钢巴12/1解雇主帅，助教代理并称不改体系",
+     "affects": "H",
+     "direction": "against_favorite",
+     "position": "主教练",
+     "source": "https://www.jleague.jp/match/j1/2026/121602/",
+     "source_date": "2026-12-16",
+     "confidence": "reported",
+     "priced_in": "unknown",
+     "retroactive": true,
+     "added_at": "2026-12-17T10:47:18",
+     "note": "换帅反弹在历史回测中被判为假信号（xP稳定、回归均值），本条仅记录事实"
+    },
+    {
+     "num": "周三001",
+     "category": "fatigue",
+     "claim": "钢巴12/9天皇杯对浦和踢满120分钟，本场仅休3天；柏太阳神休2天",
+     "affects": "H",
+     "direction": "against_favorite",
+     "position": "全队体能",
+     "source": "https://www.jleague.jp/match/j1/2026/121602/",
+     "source_date": "2026-12-16",
+     "confidence": "reported",
+     "priced_in": "unknown",
+     "retroactive": true,
+     "added_at": "2026-12-17T10:47:18",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "num": "周三002",
+   "league": "日职",
+   "home": "鹿岛鹿角",
+   "away": "町田泽维",
+   "date": "2026-12-16",
+   "time": "18:00",
+   "status": "ok",
+   "excluded": false,
+   "odds_official": {
+    "H": 2.31,
+    "D": 3.05,
+    "A": 2.64
+   },
+   "overround": 0.1395571641473281,
+   "p_market": {
+    "H": 0.37988478903938966,
+    "D": 0.28771602055114437,
+    "A": 0.33239919040946597
+   },
+   "p_submodels": {
+    "market": {
+     "H": 0.37988478903938966,
+     "D": 0.28771602055114437,
+     "A": 0.33239919040946597
+    }
+   },
+   "p_final": {
+    "H": 0.37988478903938966,
+    "D": 0.2877160205511443,
+    "A": 0.3323991904094659
+   },
+   "adj_clr": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "divergence": 5.551115123125783e-17,
+   "enabled_factors": [
+    "market"
+   ],
+   "weights": {
+    "market": 1.0,
+    "elo": 0.0,
+    "llm": 0.0,
+    "injury": 0.0,
+    "rest": 0.0,
+    "form": 0.0
+   },
+   "evidence": [],
+   "intel_flags": [
+    {
+     "num": "周三002",
+     "category": "injury",
+     "claim": "鹿岛中锋铃木优磨（队内助攻最多）12/13脚伤被换下，可能缺席",
+     "affects": "H",
+     "direction": "against_favorite",
+     "position": "中锋",
+     "source": "https://www.jleague.jp/news/article/34474/?navicode=j1",
+     "source_date": "2026-12-15",
+     "confidence": "reported",
+     "priced_in": "likely",
+     "retroactive": true,
+     "added_at": "2026-12-17T10:47:18",
+     "note": "赔率从2.31升至3.00，说明市场已部分定价"
+    }
+   ]
+  },
+  {
+   "num": "周三003",
+   "league": "杯赛",
+   "home": "巴黎圣曼",
+   "away": "马姆洛迪",
+   "date": "2026-12-17",
+   "time": "00:00",
+   "status": "no_official_odds",
+   "excluded": true
+  },
+  {
+   "num": "周三004",
+   "league": "英联赛杯",
+   "home": "水晶宫",
+   "away": "桑德兰",
+   "date": "2026-12-17",
+   "time": "03:30",
+   "status": "ok",
+   "excluded": false,
+   "odds_official": {
+    "H": 1.9,
+    "D": 3.1,
+    "A": 3.45
+   },
+   "overround": 0.13875150709874262,
+   "p_market": {
+    "H": 0.4621866897147796,
+    "D": 0.28327571305099397,
+    "A": 0.2545375972342265
+   },
+   "p_submodels": {
+    "market": {
+     "H": 0.4621866897147796,
+     "D": 0.28327571305099397,
+     "A": 0.2545375972342265
+    }
+   },
+   "p_final": {
+    "H": 0.46218668971477955,
+    "D": 0.28327571305099397,
+    "A": 0.2545375972342265
+   },
+   "adj_clr": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "divergence": 5.551115123125783e-17,
+   "enabled_factors": [
+    "market"
+   ],
+   "weights": {
+    "market": 1.0,
+    "elo": 0.0,
+    "llm": 0.0,
+    "injury": 0.0,
+    "rest": 0.0,
+    "form": 0.0
+   },
+   "evidence": [],
+   "intel_flags": [
+    {
+     "num": "周三004",
+     "category": "motivation",
+     "claim": "两队周日要在英超再战一场且均在降级区附近；弗兰克称本场是双赢（输则少踢两场）",
+     "affects": "H",
+     "direction": "against_favorite",
+     "position": "全队战意",
+     "source": "https://www.sunderlandecho.com/sport/football/sunderland-afc/crystal-palace-dilemma-sunderland-duo-close-return-9507763",
+     "source_date": "2026-12-16",
+     "confidence": "reported",
+     "priced_in": "unknown",
+     "retroactive": true,
+     "added_at": "2026-12-17T10:47:18",
+     "note": ""
+    },
+    {
+     "num": "周三004",
+     "category": "injury",
+     "claim": "桑德兰伤停9人含扎卡（后腰）、勒费（前腰）；勒布里确认两人缺席",
+     "affects": "A",
+     "direction": "against_favorite",
+     "position": "后腰/前腰",
+     "source": "https://www.sunderlandecho.com/sport/football/sunderland-afc/sunderland-team-news-crystal-palace-carabao-cup-9504557",
+     "source_date": "2026-12-16",
+     "confidence": "confirmed",
+     "priced_in": "likely",
+     "retroactive": true,
+     "added_at": "2026-12-17T10:47:18",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "num": "周三005",
+   "league": "英联赛杯",
+   "home": "利物浦",
+   "away": "伯恩茅斯",
+   "date": "2026-12-17",
+   "time": "04:00",
+   "status": "ok",
+   "excluded": false,
+   "odds_official": {
+    "H": 1.68,
+    "D": 3.58,
+    "A": 3.77
+   },
+   "overround": 0.1398196935665632,
+   "p_market": {
+    "H": 0.5222212763981644,
+    "D": 0.24506473305835647,
+    "A": 0.2327139905434791
+   },
+   "p_submodels": {
+    "market": {
+     "H": 0.5222212763981644,
+     "D": 0.24506473305835647,
+     "A": 0.2327139905434791
+    }
+   },
+   "p_final": {
+    "H": 0.5222212763981645,
+    "D": 0.24506473305835647,
+    "A": 0.2327139905434791
+   },
+   "adj_clr": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "divergence": 1.1102230246251565e-16,
+   "enabled_factors": [
+    "market"
+   ],
+   "weights": {
+    "market": 1.0,
+    "elo": 0.0,
+    "llm": 0.0,
+    "injury": 0.0,
+    "rest": 0.0,
+    "form": 0.0
+   },
+   "evidence": [],
+   "intel_flags": [
+    {
+     "num": "周三005",
+     "category": "injury",
+     "claim": "利物浦伤缺6人：范戴克(中卫)、赫拉芬贝赫(中场)、远藤航(后腰)、布拉德利(右后卫)、埃基蒂克(中锋)、莱奥尼(中卫)",
+     "affects": "H",
+     "direction": "against_favorite",
+     "position": "中卫/中场/后腰/中锋",
+     "source": "https://www.liverpoolfc.com/news/liverpool-v-bournemouth-carabao-cup-team-news",
+     "source_date": "2026-12-16",
+     "confidence": "confirmed",
+     "priced_in": "likely",
+     "retroactive": true,
+     "added_at": "2026-12-17T10:47:18",
+     "note": ""
+    },
+    {
+     "num": "周三005",
+     "category": "rotation",
+     "claim": "伊拉奥拉前两轮联赛杯平均轮换8.5人，本场媒体预计6处轮换",
+     "affects": "H",
+     "direction": "against_favorite",
+     "position": "全队轮换",
+     "source": "https://www.thisisanfield.com/2026/12/liverpool-predicted-xi-vs-bournemouth-1-confirmed-starter-iraola-6-changes/",
+     "source_date": "2026-12-16",
+     "confidence": "reported",
+     "priced_in": "unknown",
+     "retroactive": true,
+     "added_at": "2026-12-17T10:47:18",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "num": "周三006",
+   "league": "意大利杯",
+   "home": "那不勒斯",
+   "away": "佛罗伦萨",
+   "date": "2026-12-17",
+   "time": "04:00",
+   "status": "ok",
+   "excluded": false,
+   "odds_official": {
+    "H": 1.55,
+    "D": 3.67,
+    "A": 4.5
+   },
+   "overround": 0.1398630765775004,
+   "p_market": {
+    "H": 0.5659989375738986,
+    "D": 0.23904587281731415,
+    "A": 0.19495518960878727
+   },
+   "p_submodels": {
+    "market": {
+     "H": 0.5659989375738986,
+     "D": 0.23904587281731415,
+     "A": 0.19495518960878727
+    }
+   },
+   "p_final": {
+    "H": 0.5659989375738986,
+    "D": 0.23904587281731413,
+    "A": 0.19495518960878724
+   },
+   "adj_clr": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "divergence": 2.7755575615628914e-17,
+   "enabled_factors": [
+    "market"
+   ],
+   "weights": {
+    "market": 1.0,
+    "elo": 0.0,
+    "llm": 0.0,
+    "injury": 0.0,
+    "rest": 0.0,
+    "form": 0.0
+   },
+   "evidence": [],
+   "intel_flags": [
+    {
+     "num": "周三006",
+     "category": "rotation",
+     "claim": "那不勒斯与佛罗伦萨均大轮换；德布劳内缺席，洛博特卡/桑托斯/马林上位",
+     "affects": "H",
+     "direction": "against_favorite",
+     "position": "全队轮换",
+     "source": "https://www.goalnews24.it/serie-a/coppa-italia-napoli-fiorentina-analisi-e-probabili-formazioni-della-gara/",
+     "source_date": "2026-12-16",
+     "confidence": "reported",
+     "priced_in": "unknown",
+     "retroactive": true,
+     "added_at": "2026-12-17T10:47:18",
+     "note": ""
+    },
+    {
+     "num": "周三006",
+     "category": "motivation",
+     "claim": "佛罗伦萨意甲第16仅高降级区1分，周日对博洛尼亚保级战更重要；内部对是否拼杯赛分裂",
+     "affects": "H",
+     "direction": "against_favorite",
+     "position": "全队战意",
+     "source": "https://www.violanews.com/altre-news/coppa-italia-allegri-in-emergenza-ma-avvisa-vanoli-per-noi-grande-obiettivo/",
+     "source_date": "2026-12-15",
+     "confidence": "reported",
+     "priced_in": "unknown",
+     "retroactive": true,
+     "added_at": "2026-12-17T10:47:18",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "num": "周三007",
+   "league": "荷兰杯",
+   "home": "埃因霍温",
+   "away": "维迪斯",
+   "date": "2026-12-17",
+   "time": "04:00",
+   "status": "no_official_odds",
+   "excluded": true
+  }
+ ],
+ "sha256": "47e5ad140ad240d07ee0ba21887e37c00e9403e387245747cf3056dc4371ec3e"
+}
