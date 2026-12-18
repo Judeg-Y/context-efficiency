@@ -1,0 +1,691 @@
+{
+ "date": "2026-12-18",
+ "rows": [
+  {
+   "num": "周五001",
+   "league": "澳超",
+   "home": "悉尼FC",
+   "away": "珀斯",
+   "time": "16:40",
+   "official": {
+    "H": 1.39,
+    "D": 4.15,
+    "A": 5.6
+   },
+   "devig_official": [
+    0.6317,
+    0.2116,
+    0.1568
+   ],
+   "p_sharp": [
+    0.5807,
+    0.2302,
+    0.1891
+   ],
+   "premium_pp": [
+    -5.1,
+    1.9,
+    3.2
+   ],
+   "ev_factor": {
+    "H": 0.8071,
+    "D": 0.9554,
+    "A": 1.059
+   },
+   "fav": "H",
+   "fav_p": 0.5807,
+   "fav_odd": 1.39,
+   "best_ev": "A",
+   "best_ev_p": 0.1891,
+   "best_ev_odd": 5.6,
+   "best_ev_factor": 1.059,
+   "pinnacle_pick": "A",
+   "intel": [
+    {
+     "direction": "against_favorite",
+     "confidence": "confirmed",
+     "priced_in": "unknown",
+     "category": "injury",
+     "claim": "悉尼FC：瓦拉蒂（脚踝）、关根贵大（大腿，赛前24h评估）缺阵，其余主力齐整"
+    },
+    {
+     "direction": "for_favorite",
+     "confidence": "confirmed",
+     "priced_in": "unknown",
+     "category": "injury",
+     "claim": "珀斯光荣：库哈尔斯基、劳伦斯、萨顿、奥谢（腿筋）、卡尔塔克（膝）、索利特、登奇（脚）缺阵；奥斯特勒回归"
+    }
+   ]
+  },
+  {
+   "num": "周五002",
+   "league": "法国杯",
+   "home": "尼斯",
+   "away": "图卢兹",
+   "time": "01:00",
+   "official": {
+    "H": 2.11,
+    "D": 3.06,
+    "A": 2.95
+   },
+   "devig_official": [
+    0.4158,
+    0.2867,
+    0.2974
+   ],
+   "p_sharp": [
+    0.4409,
+    0.2558,
+    0.3034
+   ],
+   "premium_pp": [
+    2.5,
+    -3.1,
+    0.6
+   ],
+   "ev_factor": {
+    "H": 0.9302,
+    "D": 0.7826,
+    "A": 0.895
+   },
+   "fav": "H",
+   "fav_p": 0.4409,
+   "fav_odd": 2.11,
+   "best_ev": "H",
+   "best_ev_p": 0.4409,
+   "best_ev_odd": 2.11,
+   "best_ev_factor": 0.9302,
+   "pinnacle_pick": null,
+   "intel": [
+    {
+     "direction": "against_favorite",
+     "confidence": "confirmed",
+     "priced_in": "unknown",
+     "category": "rotation",
+     "claim": "尼斯门将布尔亨迪轮换首发（本赛季首次）；长期伤员阿贝尔热、门迪、邦比托缺阵，迪奥普恢复训练可出场"
+    },
+    {
+     "direction": "against_favorite",
+     "confidence": "reported",
+     "priced_in": "unknown",
+     "category": "tactics",
+     "claim": "图卢兹近5次对阵尼斯保持不败；近期联赛客场平朗斯、平欧塞尔，客场稳定"
+    }
+   ]
+  },
+  {
+   "num": "周五003",
+   "league": "德乙",
+   "home": "纽伦堡",
+   "away": "奥斯纳",
+   "time": "01:30",
+   "official": {
+    "H": 1.52,
+    "D": 3.97,
+    "A": 4.35
+   },
+   "devig_official": [
+    0.5773,
+    0.221,
+    0.2017
+   ],
+   "p_sharp": [
+    0.5299,
+    0.2359,
+    0.2342
+   ],
+   "premium_pp": [
+    -4.7,
+    1.5,
+    3.2
+   ],
+   "ev_factor": {
+    "H": 0.8055,
+    "D": 0.9365,
+    "A": 1.0187
+   },
+   "fav": "H",
+   "fav_p": 0.5299,
+   "fav_odd": 1.52,
+   "best_ev": "A",
+   "best_ev_p": 0.2342,
+   "best_ev_odd": 4.35,
+   "best_ev_factor": 1.0187,
+   "pinnacle_pick": "A",
+   "intel": [
+    {
+     "direction": "for_favorite",
+     "confidence": "confirmed",
+     "priced_in": "unknown",
+     "category": "rotation",
+     "claim": "纽伦堡：停赛的哈维尔-费尔南德斯与卡洛耶罗普洛斯解禁，贝克尔回归大名单，克洛泽中后场选择增多"
+    },
+    {
+     "direction": "for_favorite",
+     "confidence": "confirmed",
+     "priced_in": "unknown",
+     "category": "tactics",
+     "claim": "奥斯纳布吕克15轮3胜4平8负积13分排第16，进15球失21球，进攻效率低"
+    }
+   ]
+  },
+  {
+   "num": "周五004",
+   "league": "意甲",
+   "home": "弗洛西诺",
+   "away": "拉齐奥",
+   "time": "01:30",
+   "official": {
+    "H": 3.2,
+    "D": 4.01,
+    "A": 1.73
+   },
+   "devig_official": [
+    0.2741,
+    0.2188,
+    0.5071
+   ],
+   "p_sharp": [
+    0.3032,
+    0.2387,
+    0.4581
+   ],
+   "premium_pp": [
+    2.9,
+    2.0,
+    -4.9
+   ],
+   "ev_factor": {
+    "H": 0.9701,
+    "D": 0.9573,
+    "A": 0.7925
+   },
+   "fav": "A",
+   "fav_p": 0.4581,
+   "fav_odd": 1.73,
+   "best_ev": "H",
+   "best_ev_p": 0.3032,
+   "best_ev_odd": 3.2,
+   "best_ev_factor": 0.9701,
+   "pinnacle_pick": "D",
+   "intel": [
+    {
+     "direction": "against_favorite",
+     "confidence": "confirmed",
+     "priced_in": "unknown",
+     "category": "injury",
+     "claim": "拉齐奥缺苏塔洛（腿筋）、佩德拉扎（肌肉）；扎卡尼（膝挫伤）与努诺-塔瓦雷斯（肌肉疲劳）赛前评估；马鲁西奇回归、德莱-巴希鲁复出"
+    },
+    {
+     "direction": "for_favorite",
+     "confidence": "confirmed",
+     "priced_in": "unknown",
+     "category": "injury",
+     "claim": "弗罗西诺内：蒙特里西累计黄牌停赛，比尔利盖亚腿筋存疑，克韦尔纳泽刚伤愈未达状态"
+    }
+   ]
+  },
+  {
+   "num": "周五005",
+   "league": "荷乙",
+   "home": "格拉夫",
+   "away": "赫拉克勒",
+   "time": "03:00",
+   "official": {
+    "H": 4.45,
+    "D": 4.35,
+    "A": 1.46
+   },
+   "devig_official": [
+    0.1972,
+    0.2017,
+    0.6011
+   ],
+   "p_sharp": [
+    0.2264,
+    0.2051,
+    0.5685
+   ],
+   "premium_pp": [
+    2.9,
+    0.3,
+    -3.3
+   ],
+   "ev_factor": {
+    "H": 1.0075,
+    "D": 0.8922,
+    "A": 0.83
+   },
+   "fav": "A",
+   "fav_p": 0.5685,
+   "fav_odd": 1.46,
+   "best_ev": "H",
+   "best_ev_p": 0.2264,
+   "best_ev_odd": 4.45,
+   "best_ev_factor": 1.0075,
+   "pinnacle_pick": null,
+   "intel": [
+    {
+     "direction": "for_favorite",
+     "confidence": "confirmed",
+     "priced_in": "unknown",
+     "category": "tactics",
+     "claim": "赫拉克勒斯荷乙第1（19场15胜3平1负，进63失21），近5场4胜1平，场均进3.8球"
+    },
+    {
+     "direction": "against_favorite",
+     "confidence": "confirmed",
+     "priced_in": "unknown",
+     "category": "tactics",
+     "claim": "格拉夫夏普近6场4胜2负、近5轮都有进球；但近5次交手1胜1平3负，21次交锋输12次"
+    }
+   ]
+  },
+  {
+   "num": "周五006",
+   "league": "德甲",
+   "home": "拜仁",
+   "away": "不来梅",
+   "time": "03:30",
+   "official": {
+    "H": 1.22,
+    "D": 5.45,
+    "A": 7.35
+   },
+   "devig_official": [
+    0.7195,
+    0.1611,
+    0.1194
+   ],
+   "p_sharp": [
+    0.7331,
+    0.1521,
+    0.1148
+   ],
+   "premium_pp": [
+    1.4,
+    -0.9,
+    -0.5
+   ],
+   "ev_factor": {
+    "H": 0.8943,
+    "D": 0.8291,
+    "A": 0.8439
+   },
+   "fav": "H",
+   "fav_p": 0.7331,
+   "fav_odd": 1.22,
+   "best_ev": "H",
+   "best_ev_p": 0.7331,
+   "best_ev_odd": 1.22,
+   "best_ev_factor": 0.8943,
+   "pinnacle_pick": null,
+   "intel": [
+    {
+     "direction": "against_favorite",
+     "confidence": "confirmed",
+     "priced_in": "likely",
+     "category": "injury",
+     "claim": "拜仁缺凯恩（脚踝）、基米希（停赛）、莱默（脚踝）、穆西亚拉（腿筋）、诺伊尔（脚）、赛巴里（脚踝）；奥利塞/乌尔比希/卡尔回归"
+    },
+    {
+     "direction": "for_favorite",
+     "confidence": "reported",
+     "priced_in": "unknown",
+     "category": "injury",
+     "claim": "不莱梅：弗里德尔停赛；施塔克、雷斯、德曼、穆萨、恩迪亚耶、魏瑟等伤缺"
+    },
+    {
+     "direction": "against_favorite",
+     "confidence": "confirmed",
+     "priced_in": "likely",
+     "category": "tactics",
+     "claim": "不莱梅近14次客战拜仁输12场；拜仁近7场各项赛事仅2胜、上轮1-3负霍芬海姆"
+    }
+   ]
+  },
+  {
+   "num": "周五007",
+   "league": "英冠",
+   "home": "西布罗姆",
+   "away": "谢菲联",
+   "time": "04:00",
+   "official": {
+    "H": 1.98,
+    "D": 2.7,
+    "A": 3.8
+   },
+   "devig_official": [
+    0.4436,
+    0.3253,
+    0.2311
+   ],
+   "p_sharp": [
+    0.4549,
+    0.2838,
+    0.2613
+   ],
+   "premium_pp": [
+    1.1,
+    -4.2,
+    3.0
+   ],
+   "ev_factor": {
+    "H": 0.9007,
+    "D": 0.7662,
+    "A": 0.993
+   },
+   "fav": "H",
+   "fav_p": 0.4549,
+   "fav_odd": 1.98,
+   "best_ev": "A",
+   "best_ev_p": 0.2613,
+   "best_ev_odd": 3.8,
+   "best_ev_factor": 0.993,
+   "pinnacle_pick": "A",
+   "intel": [
+    {
+     "direction": "against_favorite",
+     "confidence": "confirmed",
+     "priced_in": "unknown",
+     "category": "injury",
+     "claim": "西布朗缺科利尔（腿筋至二月）、汤森德（脚踝3-4周）、普莱斯（9球）、迪亚基特、佩雷拉、加尔维斯；米赫雷回归"
+    },
+    {
+     "direction": "against_favorite",
+     "confidence": "confirmed",
+     "priced_in": "unknown",
+     "category": "tactics",
+     "claim": "谢菲联排英冠第8，上轮主场3-0大胜伯恩利；怀尔德称三人复出计划中两人可用、一人训练受挫缺阵"
+    }
+   ]
+  },
+  {
+   "num": "周五008",
+   "league": "美职",
+   "home": "温哥华",
+   "away": "新英格兰",
+   "time": "10:00",
+   "official": {
+    "H": 1.41,
+    "D": 3.75,
+    "A": 6.1
+   },
+   "devig_official": [
+    0.6222,
+    0.234,
+    0.1438
+   ],
+   "p_sharp": [
+    0.6397,
+    0.208,
+    0.1523
+   ],
+   "premium_pp": [
+    1.7,
+    -2.6,
+    0.8
+   ],
+   "ev_factor": {
+    "H": 0.902,
+    "D": 0.7801,
+    "A": 0.9289
+   },
+   "fav": "H",
+   "fav_p": 0.6397,
+   "fav_odd": 1.41,
+   "best_ev": "A",
+   "best_ev_p": 0.1523,
+   "best_ev_odd": 6.1,
+   "best_ev_factor": 0.9289,
+   "pinnacle_pick": "A",
+   "intel": [
+    {
+     "direction": "for_favorite",
+     "confidence": "confirmed",
+     "priced_in": "unknown",
+     "category": "injury",
+     "claim": "新英格兰：坎帕纳、约（下肢）伤缺；芬戈尔德、波尔斯特周四未训练、出场存疑"
+    },
+    {
+     "direction": "against_favorite",
+     "confidence": "confirmed",
+     "priced_in": "unknown",
+     "category": "injury",
+     "claim": "温哥华：卡布雷拉、埃卢米（脚）、哈尔布尼（病）缺阵；巴德瓦尔（大腿）存疑"
+    },
+    {
+     "direction": "against_favorite",
+     "confidence": "confirmed",
+     "priced_in": "unknown",
+     "category": "tactics",
+     "claim": "新英格兰季后赛5场4胜1负，吉拉迪Carles Gil本季13球13助，哈里森季后赛5场2球3助"
+    }
+   ]
+  }
+ ],
+ "options": [
+  {
+   "name": "A 原冻结（最高概率腿，市场共识）",
+   "legs": [
+    {
+     "num": "周五001",
+     "pick": "H",
+     "pick_cn": "主胜",
+     "odd": 1.39,
+     "p": 0.5807,
+     "ev_factor": 0.8072
+    },
+    {
+     "num": "周五002",
+     "pick": "H",
+     "pick_cn": "主胜",
+     "odd": 2.11,
+     "p": 0.4409,
+     "ev_factor": 0.9303
+    },
+    {
+     "num": "周五003",
+     "pick": "H",
+     "pick_cn": "主胜",
+     "odd": 1.52,
+     "p": 0.5299,
+     "ev_factor": 0.8054
+    },
+    {
+     "num": "周五004",
+     "pick": "A",
+     "pick_cn": "客胜",
+     "odd": 1.73,
+     "p": 0.4581,
+     "ev_factor": 0.7925
+    },
+    {
+     "num": "周五005",
+     "pick": "A",
+     "pick_cn": "客胜",
+     "odd": 1.46,
+     "p": 0.5685,
+     "ev_factor": 0.83
+    },
+    {
+     "num": "周五006",
+     "pick": "H",
+     "pick_cn": "主胜",
+     "odd": 1.22,
+     "p": 0.7331,
+     "ev_factor": 0.8944
+    },
+    {
+     "num": "周五007",
+     "pick": "H",
+     "pick_cn": "主胜",
+     "odd": 1.98,
+     "p": 0.4549,
+     "ev_factor": 0.9007
+    },
+    {
+     "num": "周五008",
+     "pick": "H",
+     "pick_cn": "主胜",
+     "odd": 1.41,
+     "p": 0.6397,
+     "ev_factor": 0.902
+    }
+   ],
+   "odds": 38.35,
+   "hit_prob": 0.007538,
+   "hit_prob_pct": 0.754,
+   "ev": -0.7109,
+   "ev_pct": -71.1
+  },
+  {
+   "name": "B 研究应用（锐利市场×竞彩赔率 最高EV因子腿）",
+   "legs": [
+    {
+     "num": "周五001",
+     "pick": "A",
+     "pick_cn": "客胜",
+     "odd": 5.6,
+     "p": 0.1891,
+     "ev_factor": 1.059
+    },
+    {
+     "num": "周五002",
+     "pick": "H",
+     "pick_cn": "主胜",
+     "odd": 2.11,
+     "p": 0.4409,
+     "ev_factor": 0.9303
+    },
+    {
+     "num": "周五003",
+     "pick": "A",
+     "pick_cn": "客胜",
+     "odd": 4.35,
+     "p": 0.2342,
+     "ev_factor": 1.0188
+    },
+    {
+     "num": "周五004",
+     "pick": "H",
+     "pick_cn": "主胜",
+     "odd": 3.2,
+     "p": 0.3032,
+     "ev_factor": 0.9702
+    },
+    {
+     "num": "周五005",
+     "pick": "H",
+     "pick_cn": "主胜",
+     "odd": 4.45,
+     "p": 0.2264,
+     "ev_factor": 1.0075
+    },
+    {
+     "num": "周五006",
+     "pick": "H",
+     "pick_cn": "主胜",
+     "odd": 1.22,
+     "p": 0.7331,
+     "ev_factor": 0.8944
+    },
+    {
+     "num": "周五007",
+     "pick": "A",
+     "pick_cn": "客胜",
+     "odd": 3.8,
+     "p": 0.2613,
+     "ev_factor": 0.9929
+    },
+    {
+     "num": "周五008",
+     "pick": "A",
+     "pick_cn": "客胜",
+     "odd": 6.1,
+     "p": 0.1523,
+     "ev_factor": 0.929
+    }
+   ],
+   "odds": 20698.7,
+   "hit_prob": 3.9e-05,
+   "hit_prob_pct": 0.004,
+   "ev": -0.1906,
+   "ev_pct": -19.1
+  },
+  {
+   "name": "C 研究应用·Pinnacle单独",
+   "legs": [
+    {
+     "num": "周五001",
+     "pick": "A",
+     "pick_cn": "客胜",
+     "odd": 5.6,
+     "p": 0.1891,
+     "ev_factor": 1.059
+    },
+    {
+     "num": "周五002",
+     "pick": "H",
+     "pick_cn": "主胜",
+     "odd": 2.11,
+     "p": 0.4409,
+     "ev_factor": 0.9303
+    },
+    {
+     "num": "周五003",
+     "pick": "A",
+     "pick_cn": "客胜",
+     "odd": 4.35,
+     "p": 0.2342,
+     "ev_factor": 1.0188
+    },
+    {
+     "num": "周五004",
+     "pick": "D",
+     "pick_cn": "平",
+     "odd": 4.01,
+     "p": 0.2387,
+     "ev_factor": 0.9572
+    },
+    {
+     "num": "周五005",
+     "pick": "H",
+     "pick_cn": "主胜",
+     "odd": 4.45,
+     "p": 0.2264,
+     "ev_factor": 1.0075
+    },
+    {
+     "num": "周五006",
+     "pick": "H",
+     "pick_cn": "主胜",
+     "odd": 1.22,
+     "p": 0.7331,
+     "ev_factor": 0.8944
+    },
+    {
+     "num": "周五007",
+     "pick": "A",
+     "pick_cn": "客胜",
+     "odd": 3.8,
+     "p": 0.2613,
+     "ev_factor": 0.9929
+    },
+    {
+     "num": "周五008",
+     "pick": "A",
+     "pick_cn": "客胜",
+     "odd": 6.1,
+     "p": 0.1523,
+     "ev_factor": 0.929
+    }
+   ],
+   "odds": 25938.05,
+   "hit_prob": 3.1e-05,
+   "hit_prob_pct": 0.003,
+   "ev": -0.2015,
+   "ev_pct": -20.1
+  }
+ ]
+}
