@@ -1,0 +1,1303 @@
+{
+ "businessDate": "2026-12-18",
+ "generated": "2026-12-18 13:45:13",
+ "weights": {
+  "market": 1.0,
+  "llm": 0.5,
+  "injury": 0.0,
+  "rest": 0.0,
+  "form": 0.0
+ },
+ "matches": [
+  {
+   "num": "周五001",
+   "league": "澳超",
+   "home": "悉尼FC",
+   "away": "珀斯",
+   "date": "2026-12-18",
+   "time": "16:40",
+   "official": {
+    "H": 1.51,
+    "D": 3.8,
+    "A": 4.67
+   },
+   "books": {
+    "William Hill": {
+     "H": 1.65,
+     "D": 3.8,
+     "A": 4.6
+    },
+    "Bet365": {
+     "H": 1.67,
+     "D": 4.0,
+     "A": 4.75
+    },
+    "Marathonbet": {
+     "H": 1.64,
+     "D": 3.95,
+     "A": 4.7
+    },
+    "BetVictor": {
+     "H": 1.65,
+     "D": 3.9,
+     "A": 4.8
+    },
+    "Pinnacle": {
+     "H": 1.67,
+     "D": 4.16,
+     "A": 5.02
+    },
+    "1xBet": {
+     "H": 1.7,
+     "D": 4.1,
+     "A": 4.88
+    }
+   },
+   "injuries_home": [
+    {
+     "player": "V. Campuzano",
+     "type": "Missing Fixture",
+     "reason": "Knee Injury - ACL"
+    },
+    {
+     "player": "T. Sekine",
+     "type": "Missing Fixture",
+     "reason": "Muscle Injury"
+    },
+    {
+     "player": "A. Walatee",
+     "type": "Missing Fixture",
+     "reason": "Ankle Injury"
+    }
+   ],
+   "injuries_away": [
+    {
+     "player": "M. Dench",
+     "type": "Missing Fixture",
+     "reason": "Foot Injury"
+    },
+    {
+     "player": "B. Kaltack",
+     "type": "Missing Fixture",
+     "reason": "Knee Injury"
+    },
+    {
+     "player": "T. Lawrence",
+     "type": "Missing Fixture",
+     "reason": "Muscle Injury"
+    },
+    {
+     "player": "C. Nieuwenhof",
+     "type": "Missing Fixture",
+     "reason": "Knee Injury"
+    },
+    {
+     "player": "J. O'Shea",
+     "type": "Missing Fixture",
+     "reason": "Injury"
+    },
+    {
+     "player": "T. Ostler",
+     "type": "Missing Fixture",
+     "reason": "Broken Jaw"
+    },
+    {
+     "player": "L. Sollitt",
+     "type": "Missing Fixture",
+     "reason": "Inactive"
+    },
+    {
+     "player": "S. Sutton",
+     "type": "Missing Fixture",
+     "reason": "Inactive"
+    }
+   ],
+   "venue": "Allianz Stadium",
+   "referee": null,
+   "api_league": "A-League",
+   "api_country": "Australia",
+   "p_market": [
+    0.5809503259585714,
+    0.22983075032162725,
+    0.18921892371980137
+   ],
+   "p_model": [
+    0.5809503259585714,
+    0.22983075032162725,
+    0.18921892371980134
+   ],
+   "market_sd": [
+    0.003912023033987667,
+    0.002309195489181368,
+    0.002341314209159555
+   ],
+   "ev": {
+    "H": -0.12276500780255717,
+    "D": -0.12664314877781646,
+    "A": -0.11634762622852779
+   },
+   "contrib": {
+    "market": 0.0,
+    "injury": 0.0,
+    "rest": -0.0,
+    "form": 0.0,
+    "llm": 0.5
+   },
+   "llm_raw": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "raw_factors": {
+    "injury_diff": 5.0,
+    "rest_diff": -5.0,
+    "form_diff": 5.0
+   },
+   "divergence": 2.7755575615628914e-17,
+   "intel": {
+    "direction": null,
+    "confidence": null,
+    "basis": null,
+    "risk": null,
+    "verify": null,
+    "conflict": null,
+    "sources": null
+   },
+   "form_home": {
+    "n": 5,
+    "pts": 11,
+    "gf": 8,
+    "ga": 4,
+    "last": "2026-12-06"
+   },
+   "form_away": {
+    "n": 5,
+    "pts": 6,
+    "gf": 7,
+    "ga": 5,
+    "last": "2026-12-11"
+   }
+  },
+  {
+   "num": "周五002",
+   "league": "法国杯",
+   "home": "尼斯",
+   "away": "图卢兹",
+   "date": "2026-12-19",
+   "time": "01:00",
+   "official": {
+    "H": 2.01,
+    "D": 3.2,
+    "A": 3.04
+   },
+   "books": {
+    "William Hill": {
+     "H": 2.15,
+     "D": 3.3,
+     "A": 3.0
+    },
+    "Bet365": {
+     "H": 2.0,
+     "D": 3.7,
+     "A": 2.9
+    },
+    "Marathonbet": {
+     "H": 2.1,
+     "D": 3.55,
+     "A": 3.04
+    },
+    "BetVictor": {
+     "H": 2.05,
+     "D": 3.5,
+     "A": 3.0
+    },
+    "Pinnacle": {
+     "H": 2.19,
+     "D": 3.63,
+     "A": 3.2
+    },
+    "1xBet": {
+     "H": 2.25,
+     "D": 3.8,
+     "A": 3.25
+    }
+   },
+   "injuries_home": [],
+   "injuries_away": [],
+   "venue": "Allianz Riviera",
+   "referee": "J. Pignard",
+   "api_league": "Coupe de France",
+   "api_country": "France",
+   "p_market": [
+    0.4449150341565801,
+    0.25465117883348165,
+    0.30043378700993817
+   ],
+   "p_model": [
+    0.4449150341565801,
+    0.25465117883348165,
+    0.30043378700993817
+   ],
+   "market_sd": [
+    0.008411796198791989,
+    0.010717653831247781,
+    0.003165058917032313
+   ],
+   "ev": {
+    "H": -0.10572078134527407,
+    "D": -0.18511622773285863,
+    "A": -0.08668128748978798
+   },
+   "contrib": {
+    "market": 0.0,
+    "injury": 0.0,
+    "rest": -0.0,
+    "form": 0.0,
+    "llm": 0.5
+   },
+   "llm_raw": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "raw_factors": {
+    "injury_diff": 0.0,
+    "rest_diff": -5.0,
+    "form_diff": 0.0
+   },
+   "divergence": 0.0,
+   "intel": {
+    "direction": null,
+    "confidence": null,
+    "basis": null,
+    "risk": null,
+    "verify": null,
+    "conflict": null,
+    "sources": null
+   },
+   "form_home": {
+    "n": 5,
+    "pts": 9,
+    "gf": 10,
+    "ga": 7,
+    "last": "2026-12-07"
+   },
+   "form_away": {
+    "n": 5,
+    "pts": 9,
+    "gf": 7,
+    "ga": 8,
+    "last": "2026-12-12"
+   }
+  },
+  {
+   "num": "周五003",
+   "league": "德乙",
+   "home": "纽伦堡",
+   "away": "奥斯纳",
+   "date": "2026-12-19",
+   "time": "01:30",
+   "official": {
+    "H": 1.58,
+    "D": 3.76,
+    "A": 4.15
+   },
+   "books": {
+    "William Hill": {
+     "H": 1.83,
+     "D": 3.6,
+     "A": 3.75
+    },
+    "Bet365": {
+     "H": 1.75,
+     "D": 3.9,
+     "A": 3.9
+    },
+    "Marathonbet": {
+     "H": 1.76,
+     "D": 3.92,
+     "A": 3.96
+    },
+    "BetVictor": {
+     "H": 1.8,
+     "D": 3.75,
+     "A": 3.75
+    },
+    "Pinnacle": {
+     "H": 1.87,
+     "D": 3.98,
+     "A": 3.98
+    },
+    "1xBet": {
+     "H": 1.78,
+     "D": 3.92,
+     "A": 3.94
+    }
+   },
+   "injuries_home": [],
+   "injuries_away": [],
+   "venue": "Max-Morlock-Stadion",
+   "referee": "Marc Philip Eckermann",
+   "api_league": "2. Bundesliga",
+   "api_country": "Germany",
+   "p_market": [
+    0.5300430135197245,
+    0.23577883502592278,
+    0.23417815145435278
+   ],
+   "p_model": [
+    0.5300430135197244,
+    0.23577883502592278,
+    0.23417815145435275
+   ],
+   "market_sd": [
+    0.010120452657773841,
+    0.005707322979767477,
+    0.0048370398094389555
+   ],
+   "ev": {
+    "H": -0.16253203863883547,
+    "D": -0.11347158030253035,
+    "A": -0.028160671464436016
+   },
+   "contrib": {
+    "market": 0.0,
+    "injury": 0.0,
+    "rest": 0.0,
+    "form": 0.0,
+    "llm": 0.5
+   },
+   "llm_raw": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "raw_factors": {
+    "injury_diff": 0.0,
+    "rest_diff": null,
+    "form_diff": null
+   },
+   "divergence": 1.1102230246251565e-16,
+   "intel": {
+    "direction": null,
+    "confidence": null,
+    "basis": null,
+    "risk": null,
+    "verify": null,
+    "conflict": null,
+    "sources": null
+   },
+   "form_home": {
+    "n": 3,
+    "pts": 6,
+    "gf": 3,
+    "ga": 5,
+    "last": "2026-12-12"
+   },
+   "form_away": null
+  },
+  {
+   "num": "周五004",
+   "league": "意甲",
+   "home": "弗洛西诺",
+   "away": "拉齐奥",
+   "date": "2026-12-19",
+   "time": "01:30",
+   "official": {
+    "H": 2.76,
+    "D": 3.9,
+    "A": 1.92
+   },
+   "books": {
+    "William Hill": {
+     "H": 2.9,
+     "D": 3.7,
+     "A": 2.1
+    },
+    "Bet365": {
+     "H": 3.1,
+     "D": 4.0,
+     "A": 2.1
+    },
+    "Marathonbet": {
+     "H": 3.12,
+     "D": 3.95,
+     "A": 2.18
+    },
+    "BetVictor": {
+     "H": 3.0,
+     "D": 3.9,
+     "A": 2.05
+    },
+    "Pinnacle": {
+     "H": 3.16,
+     "D": 4.05,
+     "A": 2.14
+    },
+    "1xBet": {
+     "H": 3.18,
+     "D": 4.01,
+     "A": 2.22
+    }
+   },
+   "injuries_home": [
+    {
+     "player": "D. Birligea",
+     "type": "Missing Fixture",
+     "reason": "Thigh Injury"
+    },
+    {
+     "player": "I. Monterisi",
+     "type": "Missing Fixture",
+     "reason": "Yellow Cards"
+    }
+   ],
+   "injuries_away": [
+    {
+     "player": "A. Furlanetto",
+     "type": "Missing Fixture",
+     "reason": "Knee Injury"
+    },
+    {
+     "player": "A. Pedraza",
+     "type": "Missing Fixture",
+     "reason": "Muscle Injury"
+    },
+    {
+     "player": "J. Sutalo",
+     "type": "Missing Fixture",
+     "reason": "Muscle Injury"
+    },
+    {
+     "player": "M. Zaccagni",
+     "type": "Questionable",
+     "reason": "Knee Injury"
+    }
+   ],
+   "venue": "PSC Arena",
+   "referee": "Simone Sozza",
+   "api_league": "Serie A",
+   "api_country": "Italy",
+   "p_market": [
+    0.3081777678594933,
+    0.23854316524076327,
+    0.45327906689974334
+   ],
+   "p_model": [
+    0.3081777678594933,
+    0.23854316524076324,
+    0.45327906689974334
+   ],
+   "market_sd": [
+    0.0024999382281688303,
+    0.004014868485897464,
+    0.005929294001419685
+   ],
+   "ev": {
+    "H": -0.14942936070779855,
+    "D": -0.06968165556102335,
+    "A": -0.1297041915524928
+   },
+   "contrib": {
+    "market": 0.0,
+    "injury": 0.0,
+    "rest": -0.0,
+    "form": -0.0,
+    "llm": 0.5
+   },
+   "llm_raw": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "raw_factors": {
+    "injury_diff": 2.0,
+    "rest_diff": -1.0,
+    "form_diff": -6.0
+   },
+   "divergence": 2.7755575615628914e-17,
+   "intel": {
+    "direction": null,
+    "confidence": null,
+    "basis": null,
+    "risk": null,
+    "verify": null,
+    "conflict": null,
+    "sources": null
+   },
+   "form_home": {
+    "n": 5,
+    "pts": 7,
+    "gf": 11,
+    "ga": 12,
+    "last": "2026-12-12"
+   },
+   "form_away": {
+    "n": 5,
+    "pts": 13,
+    "gf": 9,
+    "ga": 6,
+    "last": "2026-12-13"
+   }
+  },
+  {
+   "num": "周五005",
+   "league": "荷乙",
+   "home": "格拉夫",
+   "away": "赫拉克勒",
+   "date": "2026-12-19",
+   "time": "03:00",
+   "official": {
+    "H": 4.18,
+    "D": 4.2,
+    "A": 1.51
+   },
+   "books": {
+    "William Hill": {
+     "H": 3.9,
+     "D": 4.0,
+     "A": 1.7
+    },
+    "Bet365": {
+     "H": 4.0,
+     "D": 4.5,
+     "A": 1.7
+    },
+    "Marathonbet": {
+     "H": 4.05,
+     "D": 4.35,
+     "A": 1.64
+    },
+    "BetVictor": {
+     "H": 4.0,
+     "D": 4.2,
+     "A": 1.67
+    },
+    "Pinnacle": {
+     "H": 4.01,
+     "D": 4.55,
+     "A": 1.71
+    },
+    "1xBet": {
+     "H": 4.04,
+     "D": 4.35,
+     "A": 1.66
+    }
+   },
+   "injuries_home": [],
+   "injuries_away": [],
+   "venue": "De Vijverberg",
+   "referee": null,
+   "api_league": "Eerste Divisie",
+   "api_country": "Netherlands",
+   "p_market": [
+    0.22640134704669,
+    0.2051008404248833,
+    0.5684978125284267
+   ],
+   "p_model": [
+    0.22640134704669002,
+    0.2051008404248833,
+    0.5684978125284267
+   ],
+   "market_sd": [
+    0.0052887470020068425,
+    0.005068215698568588,
+    0.006701444338608711
+   ],
+   "ev": {
+    "H": -0.053642369344835794,
+    "D": -0.13857647021549013,
+    "A": -0.14156830308207569
+   },
+   "contrib": {
+    "market": 0.0,
+    "injury": 0.0,
+    "rest": 0.0,
+    "form": -0.0,
+    "llm": 0.5
+   },
+   "llm_raw": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "raw_factors": {
+    "injury_diff": 0.0,
+    "rest_diff": 7.0,
+    "form_diff": -3.0
+   },
+   "divergence": 2.7755575615628914e-17,
+   "intel": {
+    "direction": null,
+    "confidence": null,
+    "basis": null,
+    "risk": null,
+    "verify": null,
+    "conflict": null,
+    "sources": null
+   },
+   "form_home": {
+    "n": 2,
+    "pts": 6,
+    "gf": 3,
+    "ga": 1,
+    "last": "2026-10-31"
+   },
+   "form_away": {
+    "n": 3,
+    "pts": 9,
+    "gf": 6,
+    "ga": 1,
+    "last": "2026-10-24"
+   }
+  },
+  {
+   "num": "周五006",
+   "league": "德甲",
+   "home": "拜仁",
+   "away": "不来梅",
+   "date": "2026-12-19",
+   "time": "03:30",
+   "official": {
+    "H": 1.22,
+    "D": 5.45,
+    "A": 7.35
+   },
+   "books": {
+    "William Hill": {
+     "H": 1.36,
+     "D": 5.0,
+     "A": 6.5
+    },
+    "Bet365": {
+     "H": 1.33,
+     "D": 6.0,
+     "A": 7.5
+    },
+    "Marathonbet": {
+     "H": 1.39,
+     "D": 5.65,
+     "A": 7.4
+    },
+    "BetVictor": {
+     "H": 1.3,
+     "D": 5.25,
+     "A": 7.0
+    },
+    "Pinnacle": {
+     "H": 1.36,
+     "D": 6.03,
+     "A": 7.49
+    },
+    "1xBet": {
+     "H": 1.41,
+     "D": 5.74,
+     "A": 7.5
+    }
+   },
+   "injuries_home": [
+    {
+     "player": "H. Kane",
+     "type": "Missing Fixture",
+     "reason": "Ankle Injury"
+    },
+    {
+     "player": "J. Kimmich",
+     "type": "Missing Fixture",
+     "reason": "Red Card"
+    },
+    {
+     "player": "K. Laimer",
+     "type": "Missing Fixture",
+     "reason": "Ankle Injury"
+    },
+    {
+     "player": "J. Musiala",
+     "type": "Missing Fixture",
+     "reason": "Muscle Injury"
+    },
+    {
+     "player": "M. Neuer",
+     "type": "Missing Fixture",
+     "reason": "Foot Injury"
+    },
+    {
+     "player": "M. Olise",
+     "type": "Missing Fixture",
+     "reason": "Foot Injury"
+    },
+    {
+     "player": "I. Saibari",
+     "type": "Missing Fixture",
+     "reason": "Ankle Injury"
+    },
+    {
+     "player": "J. Urbig",
+     "type": "Missing Fixture",
+     "reason": "Head Injury"
+    },
+    {
+     "player": "L. Karl",
+     "type": "Questionable",
+     "reason": "Injury"
+    }
+   ],
+   "injuries_away": [
+    {
+     "player": "S. Alvero",
+     "type": "Missing Fixture",
+     "reason": "Illness"
+    },
+    {
+     "player": "O. Deman",
+     "type": "Missing Fixture",
+     "reason": "Foot Injury"
+    },
+    {
+     "player": "M. Friedl",
+     "type": "Missing Fixture",
+     "reason": "Red Card"
+    },
+    {
+     "player": "S. Musah",
+     "type": "Missing Fixture",
+     "reason": "Muscle Injury"
+    },
+    {
+     "player": "M. N'Diaye",
+     "type": "Missing Fixture",
+     "reason": "Groin Injury"
+    },
+    {
+     "player": "K. Quetant",
+     "type": "Missing Fixture",
+     "reason": "Illness"
+    },
+    {
+     "player": "Y. Regeer",
+     "type": "Missing Fixture",
+     "reason": "Concussion"
+    },
+    {
+     "player": "J. Stage",
+     "type": "Missing Fixture",
+     "reason": "Muscle Injury"
+    },
+    {
+     "player": "K. Topp",
+     "type": "Missing Fixture",
+     "reason": "Knee Injury - ACL"
+    },
+    {
+     "player": "M. Weiser",
+     "type": "Missing Fixture",
+     "reason": "Muscle Injury"
+    }
+   ],
+   "venue": "Allianz Arena",
+   "referee": "Timo Gerach",
+   "api_league": "Bundesliga",
+   "api_country": "Germany",
+   "p_market": [
+    0.718819312326655,
+    0.15890001352642077,
+    0.12228067414692421
+   ],
+   "p_model": [
+    0.718819312326655,
+    0.15890001352642077,
+    0.1222806741469242
+   ],
+   "market_sd": [
+    0.011451837382746192,
+    0.007512358786969799,
+    0.00477459380202727
+   ],
+   "ev": {
+    "H": -0.12304043896148098,
+    "D": -0.13399492628100673,
+    "A": -0.10123704502010722
+   },
+   "contrib": {
+    "market": 0.0,
+    "injury": 0.0,
+    "rest": 0.0,
+    "form": -0.0,
+    "llm": 0.5
+   },
+   "llm_raw": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "raw_factors": {
+    "injury_diff": 1.0,
+    "rest_diff": 7.0,
+    "form_diff": -4.0
+   },
+   "divergence": 1.3877787807814457e-17,
+   "intel": {
+    "direction": null,
+    "confidence": null,
+    "basis": null,
+    "risk": null,
+    "verify": null,
+    "conflict": null,
+    "sources": null
+   },
+   "form_home": {
+    "n": 5,
+    "pts": 3,
+    "gf": 6,
+    "ga": 10,
+    "last": "2026-12-14"
+   },
+   "form_away": {
+    "n": 5,
+    "pts": 7,
+    "gf": 10,
+    "ga": 6,
+    "last": "2026-12-06"
+   }
+  },
+  {
+   "num": "周五007",
+   "league": "英冠",
+   "home": "西布罗姆",
+   "away": "谢菲联",
+   "date": "2026-12-19",
+   "time": "04:00",
+   "official": {
+    "H": 1.86,
+    "D": 2.9,
+    "A": 3.9
+   },
+   "books": {
+    "William Hill": {
+     "H": 1.95,
+     "D": 3.2,
+     "A": 3.8
+    },
+    "Bet365": {
+     "H": 2.0,
+     "D": 3.3,
+     "A": 4.0
+    },
+    "Marathonbet": {
+     "H": 1.95,
+     "D": 3.34,
+     "A": 3.8
+    },
+    "BetVictor": {
+     "H": 1.95,
+     "D": 3.3,
+     "A": 3.6
+    },
+    "Pinnacle": {
+     "H": 2.03,
+     "D": 3.41,
+     "A": 3.96
+    },
+    "1xBet": {
+     "H": 1.97,
+     "D": 3.34,
+     "A": 3.8
+    }
+   },
+   "injuries_home": [],
+   "injuries_away": [
+    {
+     "player": "R. Donovan",
+     "type": "Missing Fixture",
+     "reason": "Inactive"
+    },
+    {
+     "player": "T. Chong",
+     "type": "Missing Fixture",
+     "reason": "Inactive"
+    }
+   ],
+   "venue": "The Hawthorns",
+   "referee": "Matt Donohue",
+   "api_league": "Championship",
+   "api_country": "England",
+   "p_market": [
+    0.481662353842406,
+    0.27927241568331246,
+    0.2390652304742816
+   ],
+   "p_model": [
+    0.481662353842406,
+    0.27927241568331246,
+    0.23906523047428158
+   ],
+   "market_sd": [
+    0.0026126294204885355,
+    0.0042696990139308635,
+    0.003880281961035223
+   ],
+   "ev": {
+    "H": -0.10410802185312473,
+    "D": -0.19010999451839394,
+    "A": -0.06764560115030183
+   },
+   "contrib": {
+    "market": 0.0,
+    "injury": 0.0,
+    "rest": 0.0,
+    "form": -0.0,
+    "llm": 0.5
+   },
+   "llm_raw": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "raw_factors": {
+    "injury_diff": 2.0,
+    "rest_diff": 7.0,
+    "form_diff": -7.0
+   },
+   "divergence": 2.7755575615628914e-17,
+   "intel": {
+    "direction": null,
+    "confidence": null,
+    "basis": null,
+    "risk": null,
+    "verify": null,
+    "conflict": null,
+    "sources": null
+   },
+   "form_home": {
+    "n": 2,
+    "pts": 0,
+    "gf": 0,
+    "ga": 2,
+    "last": "2026-12-12"
+   },
+   "form_away": {
+    "n": 4,
+    "pts": 7,
+    "gf": 4,
+    "ga": 4,
+    "last": "2026-12-05"
+   }
+  },
+  {
+   "num": "周五008",
+   "league": "美职",
+   "home": "温哥华",
+   "away": "新英格兰",
+   "date": "2026-12-19",
+   "time": "10:00",
+   "official": {
+    "H": 1.43,
+    "D": 3.75,
+    "A": 5.75
+   },
+   "books": {
+    "William Hill": {
+     "H": 1.5,
+     "D": 4.0,
+     "A": 5.5
+    },
+    "Bet365": {
+     "H": 1.48,
+     "D": 4.5,
+     "A": 6.5
+    },
+    "Marathonbet": {
+     "H": 1.47,
+     "D": 4.4,
+     "A": 5.95
+    },
+    "BetVictor": {
+     "H": 1.45,
+     "D": 4.2,
+     "A": 6.0
+    },
+    "Pinnacle": {
+     "H": 1.48,
+     "D": 4.56,
+     "A": 6.24
+    }
+   },
+   "injuries_home": [
+    {
+     "player": "S. Adekugbe",
+     "type": "Missing Fixture",
+     "reason": "Muscle Injury"
+    },
+    {
+     "player": "K. G. Cabrera Nakamura",
+     "type": "Missing Fixture",
+     "reason": "Foot Injury"
+    },
+    {
+     "player": "R. Elloumi",
+     "type": "Missing Fixture",
+     "reason": "Foot Injury"
+    },
+    {
+     "player": "B. Halbouni",
+     "type": "Missing Fixture",
+     "reason": "Illness"
+    },
+    {
+     "player": "J. Badwal",
+     "type": "Questionable",
+     "reason": "Leg Injury"
+    }
+   ],
+   "injuries_away": [
+    {
+     "player": "L. Campana",
+     "type": "Missing Fixture",
+     "reason": "Hamstring Injury"
+    },
+    {
+     "player": "M. Polster",
+     "type": "Missing Fixture",
+     "reason": "Lower-Body Injury"
+    },
+    {
+     "player": "G. Yow",
+     "type": "Missing Fixture",
+     "reason": "Lower-Body Injury"
+    }
+   ],
+   "venue": "BC Place",
+   "referee": null,
+   "api_league": "Major League Soccer",
+   "api_country": "USA",
+   "p_market": [
+    0.6529507680675446,
+    0.2040499328890077,
+    0.14299929904344777
+   ],
+   "p_model": [
+    0.6529507680675446,
+    0.20404993288900763,
+    0.14299929904344777
+   ],
+   "market_sd": [
+    0.007396981665600546,
+    0.004828305413916947,
+    0.003966004097428981
+   ],
+   "ev": {
+    "H": -0.06628040166341131,
+    "D": -0.2348127516662214,
+    "A": -0.17775403050017535
+   },
+   "contrib": {
+    "market": 0.0,
+    "injury": -0.0,
+    "rest": -0.0,
+    "form": -0.0,
+    "llm": 0.5
+   },
+   "llm_raw": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "raw_factors": {
+    "injury_diff": -2.0,
+    "rest_diff": -7.0,
+    "form_diff": -3.0
+   },
+   "divergence": 5.551115123125783e-17,
+   "intel": {
+    "direction": null,
+    "confidence": null,
+    "basis": null,
+    "risk": null,
+    "verify": null,
+    "conflict": null,
+    "sources": null
+   },
+   "form_home": {
+    "n": 2,
+    "pts": 3,
+    "gf": 1,
+    "ga": 3,
+    "last": "2026-10-15"
+   },
+   "form_away": {
+    "n": 4,
+    "pts": 6,
+    "gf": 4,
+    "ga": 5,
+    "last": "2026-12-13"
+   }
+  }
+ ],
+ "tickets_front": [
+  {
+   "variant": "base",
+   "alpha": 0,
+   "legs": [
+    {
+     "num": "周五006",
+     "league": "德甲",
+     "home": "拜仁",
+     "away": "不来梅",
+     "pick": "H",
+     "p": 0.718819312326655,
+     "o": 1.22
+    },
+    {
+     "num": "周五008",
+     "league": "美职",
+     "home": "温哥华",
+     "away": "新英格兰",
+     "pick": "H",
+     "p": 0.6529507680675446,
+     "o": 1.43
+    },
+    {
+     "num": "周五001",
+     "league": "澳超",
+     "home": "悉尼FC",
+     "away": "珀斯",
+     "pick": "H",
+     "p": 0.5809503259585714,
+     "o": 1.51
+    },
+    {
+     "num": "周五005",
+     "league": "荷乙",
+     "home": "格拉夫",
+     "away": "赫拉克勒",
+     "pick": "A",
+     "p": 0.5684978125284267,
+     "o": 1.51
+    },
+    {
+     "num": "周五003",
+     "league": "德乙",
+     "home": "纽伦堡",
+     "away": "奥斯纳",
+     "pick": "H",
+     "p": 0.5300430135197244,
+     "o": 1.58
+    },
+    {
+     "num": "周五007",
+     "league": "英冠",
+     "home": "西布罗姆",
+     "away": "谢菲联",
+     "pick": "H",
+     "p": 0.481662353842406,
+     "o": 1.86
+    },
+    {
+     "num": "周五004",
+     "league": "意甲",
+     "home": "弗洛西诺",
+     "away": "拉齐奥",
+     "pick": "A",
+     "p": 0.45327906689974334,
+     "o": 1.92
+    },
+    {
+     "num": "周五002",
+     "league": "法国杯",
+     "home": "尼斯",
+     "away": "图卢兹",
+     "pick": "H",
+     "p": 0.4449150341565801,
+     "o": 2.01
+    }
+   ],
+   "hit": 0.007981132741092746,
+   "odds": 45.11459676839131,
+   "ev": -0.6399344146305952
+  }
+ ],
+ "tickets_all": [
+  {
+   "variant": "base",
+   "alpha": 0,
+   "legs": [
+    {
+     "num": "周五006",
+     "league": "德甲",
+     "home": "拜仁",
+     "away": "不来梅",
+     "pick": "H",
+     "p": 0.718819312326655,
+     "o": 1.22
+    },
+    {
+     "num": "周五008",
+     "league": "美职",
+     "home": "温哥华",
+     "away": "新英格兰",
+     "pick": "H",
+     "p": 0.6529507680675446,
+     "o": 1.43
+    },
+    {
+     "num": "周五001",
+     "league": "澳超",
+     "home": "悉尼FC",
+     "away": "珀斯",
+     "pick": "H",
+     "p": 0.5809503259585714,
+     "o": 1.51
+    },
+    {
+     "num": "周五005",
+     "league": "荷乙",
+     "home": "格拉夫",
+     "away": "赫拉克勒",
+     "pick": "A",
+     "p": 0.5684978125284267,
+     "o": 1.51
+    },
+    {
+     "num": "周五003",
+     "league": "德乙",
+     "home": "纽伦堡",
+     "away": "奥斯纳",
+     "pick": "H",
+     "p": 0.5300430135197244,
+     "o": 1.58
+    },
+    {
+     "num": "周五007",
+     "league": "英冠",
+     "home": "西布罗姆",
+     "away": "谢菲联",
+     "pick": "H",
+     "p": 0.481662353842406,
+     "o": 1.86
+    },
+    {
+     "num": "周五004",
+     "league": "意甲",
+     "home": "弗洛西诺",
+     "away": "拉齐奥",
+     "pick": "A",
+     "p": 0.45327906689974334,
+     "o": 1.92
+    },
+    {
+     "num": "周五002",
+     "league": "法国杯",
+     "home": "尼斯",
+     "away": "图卢兹",
+     "pick": "H",
+     "p": 0.4449150341565801,
+     "o": 2.01
+    }
+   ],
+   "hit": 0.007981132741092746,
+   "odds": 45.11459676839131,
+   "ev": -0.6399344146305952
+  }
+ ]
+}

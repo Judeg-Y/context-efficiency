@@ -1,0 +1,362 @@
+[
+ {
+  "businessDate": "2026-12-18",
+  "num": "周五001",
+  "home": "悉尼FC",
+  "away": "珀斯",
+  "p_market": [
+   0.5809503259585714,
+   0.22983075032162725,
+   0.18921892371980137
+  ],
+  "p_model": [
+   0.5809503259585714,
+   0.22983075032162725,
+   0.18921892371980134
+  ],
+  "official": {
+   "H": 1.51,
+   "D": 3.8,
+   "A": 4.67
+  },
+  "contrib": {
+   "market": 0.0,
+   "injury": 0.0,
+   "rest": -0.0,
+   "form": 0.0,
+   "llm": 0.5
+  },
+  "raw_factors": {
+   "injury_diff": 5.0,
+   "rest_diff": -5.0,
+   "form_diff": 5.0
+  },
+  "llm_used": false,
+  "intel": {
+   "direction": null,
+   "confidence": null,
+   "basis": null,
+   "risk": null,
+   "verify": null,
+   "conflict": null,
+   "sources": null
+  },
+  "created": "2026-12-18 13:45:13",
+  "settled": null
+ },
+ {
+  "businessDate": "2026-12-18",
+  "num": "周五002",
+  "home": "尼斯",
+  "away": "图卢兹",
+  "p_market": [
+   0.4449150341565801,
+   0.25465117883348165,
+   0.30043378700993817
+  ],
+  "p_model": [
+   0.4449150341565801,
+   0.25465117883348165,
+   0.30043378700993817
+  ],
+  "official": {
+   "H": 2.01,
+   "D": 3.2,
+   "A": 3.04
+  },
+  "contrib": {
+   "market": 0.0,
+   "injury": 0.0,
+   "rest": -0.0,
+   "form": 0.0,
+   "llm": 0.5
+  },
+  "raw_factors": {
+   "injury_diff": 0.0,
+   "rest_diff": -5.0,
+   "form_diff": 0.0
+  },
+  "llm_used": false,
+  "intel": {
+   "direction": null,
+   "confidence": null,
+   "basis": null,
+   "risk": null,
+   "verify": null,
+   "conflict": null,
+   "sources": null
+  },
+  "created": "2026-12-18 13:45:13",
+  "settled": null
+ },
+ {
+  "businessDate": "2026-12-18",
+  "num": "周五003",
+  "home": "纽伦堡",
+  "away": "奥斯纳",
+  "p_market": [
+   0.5300430135197245,
+   0.23577883502592278,
+   0.23417815145435278
+  ],
+  "p_model": [
+   0.5300430135197244,
+   0.23577883502592278,
+   0.23417815145435275
+  ],
+  "official": {
+   "H": 1.58,
+   "D": 3.76,
+   "A": 4.15
+  },
+  "contrib": {
+   "market": 0.0,
+   "injury": 0.0,
+   "rest": 0.0,
+   "form": 0.0,
+   "llm": 0.5
+  },
+  "raw_factors": {
+   "injury_diff": 0.0,
+   "rest_diff": null,
+   "form_diff": null
+  },
+  "llm_used": false,
+  "intel": {
+   "direction": null,
+   "confidence": null,
+   "basis": null,
+   "risk": null,
+   "verify": null,
+   "conflict": null,
+   "sources": null
+  },
+  "created": "2026-12-18 13:45:13",
+  "settled": null
+ },
+ {
+  "businessDate": "2026-12-18",
+  "num": "周五004",
+  "home": "弗洛西诺",
+  "away": "拉齐奥",
+  "p_market": [
+   0.3081777678594933,
+   0.23854316524076327,
+   0.45327906689974334
+  ],
+  "p_model": [
+   0.3081777678594933,
+   0.23854316524076324,
+   0.45327906689974334
+  ],
+  "official": {
+   "H": 2.76,
+   "D": 3.9,
+   "A": 1.92
+  },
+  "contrib": {
+   "market": 0.0,
+   "injury": 0.0,
+   "rest": -0.0,
+   "form": -0.0,
+   "llm": 0.5
+  },
+  "raw_factors": {
+   "injury_diff": 2.0,
+   "rest_diff": -1.0,
+   "form_diff": -6.0
+  },
+  "llm_used": false,
+  "intel": {
+   "direction": null,
+   "confidence": null,
+   "basis": null,
+   "risk": null,
+   "verify": null,
+   "conflict": null,
+   "sources": null
+  },
+  "created": "2026-12-18 13:45:13",
+  "settled": null
+ },
+ {
+  "businessDate": "2026-12-18",
+  "num": "周五005",
+  "home": "格拉夫",
+  "away": "赫拉克勒",
+  "p_market": [
+   0.22640134704669,
+   0.2051008404248833,
+   0.5684978125284267
+  ],
+  "p_model": [
+   0.22640134704669002,
+   0.2051008404248833,
+   0.5684978125284267
+  ],
+  "official": {
+   "H": 4.18,
+   "D": 4.2,
+   "A": 1.51
+  },
+  "contrib": {
+   "market": 0.0,
+   "injury": 0.0,
+   "rest": 0.0,
+   "form": -0.0,
+   "llm": 0.5
+  },
+  "raw_factors": {
+   "injury_diff": 0.0,
+   "rest_diff": 7.0,
+   "form_diff": -3.0
+  },
+  "llm_used": false,
+  "intel": {
+   "direction": null,
+   "confidence": null,
+   "basis": null,
+   "risk": null,
+   "verify": null,
+   "conflict": null,
+   "sources": null
+  },
+  "created": "2026-12-18 13:45:13",
+  "settled": null
+ },
+ {
+  "businessDate": "2026-12-18",
+  "num": "周五006",
+  "home": "拜仁",
+  "away": "不来梅",
+  "p_market": [
+   0.718819312326655,
+   0.15890001352642077,
+   0.12228067414692421
+  ],
+  "p_model": [
+   0.718819312326655,
+   0.15890001352642077,
+   0.1222806741469242
+  ],
+  "official": {
+   "H": 1.22,
+   "D": 5.45,
+   "A": 7.35
+  },
+  "contrib": {
+   "market": 0.0,
+   "injury": 0.0,
+   "rest": 0.0,
+   "form": -0.0,
+   "llm": 0.5
+  },
+  "raw_factors": {
+   "injury_diff": 1.0,
+   "rest_diff": 7.0,
+   "form_diff": -4.0
+  },
+  "llm_used": false,
+  "intel": {
+   "direction": null,
+   "confidence": null,
+   "basis": null,
+   "risk": null,
+   "verify": null,
+   "conflict": null,
+   "sources": null
+  },
+  "created": "2026-12-18 13:45:13",
+  "settled": null
+ },
+ {
+  "businessDate": "2026-12-18",
+  "num": "周五007",
+  "home": "西布罗姆",
+  "away": "谢菲联",
+  "p_market": [
+   0.481662353842406,
+   0.27927241568331246,
+   0.2390652304742816
+  ],
+  "p_model": [
+   0.481662353842406,
+   0.27927241568331246,
+   0.23906523047428158
+  ],
+  "official": {
+   "H": 1.86,
+   "D": 2.9,
+   "A": 3.9
+  },
+  "contrib": {
+   "market": 0.0,
+   "injury": 0.0,
+   "rest": 0.0,
+   "form": -0.0,
+   "llm": 0.5
+  },
+  "raw_factors": {
+   "injury_diff": 2.0,
+   "rest_diff": 7.0,
+   "form_diff": -7.0
+  },
+  "llm_used": false,
+  "intel": {
+   "direction": null,
+   "confidence": null,
+   "basis": null,
+   "risk": null,
+   "verify": null,
+   "conflict": null,
+   "sources": null
+  },
+  "created": "2026-12-18 13:45:13",
+  "settled": null
+ },
+ {
+  "businessDate": "2026-12-18",
+  "num": "周五008",
+  "home": "温哥华",
+  "away": "新英格兰",
+  "p_market": [
+   0.6529507680675446,
+   0.2040499328890077,
+   0.14299929904344777
+  ],
+  "p_model": [
+   0.6529507680675446,
+   0.20404993288900763,
+   0.14299929904344777
+  ],
+  "official": {
+   "H": 1.43,
+   "D": 3.75,
+   "A": 5.75
+  },
+  "contrib": {
+   "market": 0.0,
+   "injury": -0.0,
+   "rest": -0.0,
+   "form": -0.0,
+   "llm": 0.5
+  },
+  "raw_factors": {
+   "injury_diff": -2.0,
+   "rest_diff": -7.0,
+   "form_diff": -3.0
+  },
+  "llm_used": false,
+  "intel": {
+   "direction": null,
+   "confidence": null,
+   "basis": null,
+   "risk": null,
+   "verify": null,
+   "conflict": null,
+   "sources": null
+  },
+  "created": "2026-12-18 13:45:13",
+  "settled": null
+ }
+]
