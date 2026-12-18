@@ -1,0 +1,328 @@
+{
+ "jingcai": {
+  "n": 2015,
+  "mean_overround": 0.132,
+  "per_leg_implied_return": 2.6501,
+  "single_top1": {
+   "n": 2015,
+   "hit": 0.5429,
+   "implied": 0.5385,
+   "roi": -0.1086,
+   "t": -5.63
+  },
+  "by_prob_bucket": [
+   {
+    "n": 264,
+    "hit": 0.4129,
+    "implied": 0.3757,
+    "roi": -0.0267,
+    "t": -0.37,
+    "range": "30-40%"
+   },
+   {
+    "n": 622,
+    "hit": 0.4453,
+    "implied": 0.4477,
+    "roi": -0.1167,
+    "t": -2.94,
+    "range": "40-50%"
+   },
+   {
+    "n": 485,
+    "hit": 0.5093,
+    "implied": 0.5488,
+    "roi": -0.1813,
+    "t": -4.95,
+    "range": "50-60%"
+   },
+   {
+    "n": 408,
+    "hit": 0.652,
+    "implied": 0.6475,
+    "roi": -0.1098,
+    "t": -3.4,
+    "range": "60-70%"
+   },
+   {
+    "n": 236,
+    "hit": 0.8263,
+    "implied": 0.7501,
+    "roi": -0.0272,
+    "t": -0.93,
+    "range": "70-90%"
+   }
+  ],
+  "parlay_by_legs": [
+   {
+    "legs": 1,
+    "n_periods": 194,
+    "all_hit_rate": 0.7784,
+    "median_odds": 1.2,
+    "mean_odds": 1.3,
+    "theoretical_ev": -0.1164,
+    "realized_roi": -0.0345
+   },
+   {
+    "legs": 2,
+    "n_periods": 187,
+    "all_hit_rate": 0.5455,
+    "median_odds": 1.6,
+    "mean_odds": 1.8,
+    "theoretical_ev": -0.2193,
+    "realized_roi": -0.1219
+   },
+   {
+    "legs": 3,
+    "n_periods": 177,
+    "all_hit_rate": 0.3559,
+    "median_odds": 2.4,
+    "mean_odds": 2.7,
+    "theoretical_ev": -0.3103,
+    "realized_roi": -0.2076
+   },
+   {
+    "legs": 4,
+    "n_periods": 157,
+    "all_hit_rate": 0.2166,
+    "median_odds": 3.5,
+    "mean_odds": 4.3,
+    "theoretical_ev": -0.3912,
+    "realized_roi": -0.3517
+   },
+   {
+    "legs": 5,
+    "n_periods": 141,
+    "all_hit_rate": 0.1277,
+    "median_odds": 5.1,
+    "mean_odds": 6.6,
+    "theoretical_ev": -0.4627,
+    "realized_roi": -0.4227
+   },
+   {
+    "legs": 6,
+    "n_periods": 129,
+    "all_hit_rate": 0.0698,
+    "median_odds": 7.7,
+    "mean_odds": 10.8,
+    "theoretical_ev": -0.5253,
+    "realized_roi": -0.6886
+   },
+   {
+    "legs": 7,
+    "n_periods": 124,
+    "all_hit_rate": 0.0565,
+    "median_odds": 13.3,
+    "mean_odds": 20.0,
+    "theoretical_ev": -0.5806,
+    "realized_roi": -0.5965
+   },
+   {
+    "legs": 8,
+    "n_periods": 113,
+    "all_hit_rate": 0.0177,
+    "median_odds": 21.5,
+    "mean_odds": 35.5,
+    "theoretical_ev": -0.6293,
+    "realized_roi": -0.9166
+   }
+  ]
+ },
+ "vig_comparison": {
+  "竞彩": 0.132,
+  "fd_开盘Avg": 0.0771,
+  "fd_收盘Avg": 0.0749,
+  "fd_收盘B365": 0.075,
+  "fd_收盘BFE交易所": 0.009,
+  "fd_收盘Max": 0.0311,
+  "fd_收盘OU2.5": 0.0725,
+  "fd_收盘AH": 0.0731
+ },
+ "fd_close_test": {
+  "top1": {
+   "n": 554,
+   "hit": 0.4819,
+   "implied": 0.51,
+   "roi": -0.134,
+   "t": -3.37
+  },
+  "by_prob_bucket": [
+   {
+    "n": 95,
+    "hit": 0.2737,
+    "implied": 0.3759,
+    "roi": -0.3301,
+    "t": -2.93,
+    "range": "30-40%"
+   },
+   {
+    "n": 202,
+    "hit": 0.4406,
+    "implied": 0.4478,
+    "roi": -0.0848,
+    "t": -1.16,
+    "range": "40-50%"
+   },
+   {
+    "n": 147,
+    "hit": 0.5374,
+    "implied": 0.5452,
+    "roi": -0.089,
+    "t": -1.27,
+    "range": "50-60%"
+   },
+   {
+    "n": 71,
+    "hit": 0.5915,
+    "implied": 0.6494,
+    "roi": -0.1528,
+    "t": -1.81,
+    "range": "60-70%"
+   },
+   {
+    "n": 39,
+    "hit": 0.7949,
+    "implied": 0.7722,
+    "roi": -0.0462,
+    "t": -0.58,
+    "range": "70-90%"
+   }
+  ],
+  "underdog": {
+   "n": 554,
+   "hit": 0.2292,
+   "roi": -0.0623,
+   "t": -0.78
+  },
+  "strategies": {
+   "always_top1": {
+    "n": 554,
+    "hit": 0.4819,
+    "implied": 0.51,
+    "roi": -0.134,
+    "t": -3.37
+   },
+   "fav_drift_up_gt2pp": {
+    "n": 138,
+    "hit": 0.5507,
+    "implied": 0.5221,
+    "roi": -0.039,
+    "t": -0.5
+   },
+   "fav_drift_down_gt2pp": {
+    "n": 99,
+    "hit": 0.4747,
+    "implied": 0.4882,
+    "roi": -0.0976,
+    "t": -0.98
+   },
+   "fav_low_disp": {
+    "n": 277,
+    "hit": 0.4224,
+    "implied": 0.474,
+    "roi": -0.1774,
+    "t": -3.0
+   },
+   "fav_high_disp": {
+    "n": 277,
+    "hit": 0.5415,
+    "implied": 0.546,
+    "roi": -0.0905,
+    "t": -1.7
+   },
+   "home_when_ah_gt_1x2_3pp": {
+    "n": 295,
+    "hit": 0.3966,
+    "implied": 0.4503,
+    "roi": -0.1904,
+    "t": -3.19
+   },
+   "away_when_ah_gt_1x2_3pp": {
+    "n": 164,
+    "hit": 0.6402,
+    "implied": 0.6316,
+    "roi": -0.0557,
+    "t": -0.98
+   }
+  },
+  "parlay_by_legs": [
+   {
+    "legs": 1,
+    "n_periods": 23,
+    "all_hit_rate": 0.6522,
+    "mean_odds": 1.4,
+    "theoretical_ev": -0.0663,
+    "realized_roi": -0.1478
+   },
+   {
+    "legs": 2,
+    "n_periods": 19,
+    "all_hit_rate": 0.4737,
+    "mean_odds": 1.9,
+    "theoretical_ev": -0.1317,
+    "realized_roi": -0.2733
+   },
+   {
+    "legs": 3,
+    "n_periods": 19,
+    "all_hit_rate": 0.3158,
+    "mean_odds": 3.1,
+    "theoretical_ev": -0.1942,
+    "realized_roi": -0.3243
+   },
+   {
+    "legs": 4,
+    "n_periods": 18,
+    "all_hit_rate": 0.3333,
+    "mean_odds": 5.4,
+    "theoretical_ev": -0.2505,
+    "realized_roi": 0.0034
+   },
+   {
+    "legs": 5,
+    "n_periods": 17,
+    "all_hit_rate": 0.2941,
+    "mean_odds": 7.9,
+    "theoretical_ev": -0.3035,
+    "realized_roi": 0.4442
+   },
+   {
+    "legs": 6,
+    "n_periods": 17,
+    "all_hit_rate": 0.2353,
+    "mean_odds": 15.0,
+    "theoretical_ev": -0.3544,
+    "realized_roi": 1.3091
+   },
+   {
+    "legs": 7,
+    "n_periods": 17,
+    "all_hit_rate": 0.1176,
+    "mean_odds": 30.9,
+    "theoretical_ev": -0.399,
+    "realized_roi": -0.0416
+   },
+   {
+    "legs": 8,
+    "n_periods": 17,
+    "all_hit_rate": 0.0588,
+    "mean_odds": 67.5,
+    "theoretical_ev": -0.4383,
+    "realized_roi": -0.074
+   }
+  ]
+ },
+ "low_vig_mirror": {
+  "Avg收盘(7.6%)": {
+   "mean_single_ev": -0.0706,
+   "implied_8leg_ev": -0.4432
+  },
+  "BFE交易所(0.8%)": {
+   "mean_single_ev": -0.023,
+   "implied_8leg_ev": -0.17
+  },
+  "B365收盘(7.2%)": {
+   "mean_single_ev": -0.0704,
+   "implied_8leg_ev": -0.4425
+  }
+ }
+}
