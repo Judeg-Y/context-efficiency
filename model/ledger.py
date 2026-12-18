@@ -426,9 +426,18 @@ def cmd_review(args):
     allrows = []
     for f in files:
         d = json.loads(f.read_text(encoding="utf-8"))
+        # 情报标记以 ledger/intel/<bday>.json 为准（冻结后再补录的也能纳入复盘；
+        # 补录条目标记为 retroactive，统计时单独区分）
+        ip = LEDGER / "intel" / f"{d['bday']}.json"
+        by_num = {}
+        if ip.exists():
+            for fl in (json.loads(ip.read_text(encoding="utf-8")).get("flags") or []):
+                by_num.setdefault(fl.get("num"), []).append(fl)
         for r in d["rows"]:
             r["bday"] = d["bday"]
             r["model_version"] = d["model_version"]
+            if by_num.get(r["num"]):
+                r["intel_flags"] = by_num[r["num"]]
             allrows.append(r)
     n = len(allrows)
     print(f"汇总 {len(files)} 个业务日 / {n} 场\n")

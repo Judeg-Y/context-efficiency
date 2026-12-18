@@ -60,6 +60,7 @@ LEAGUE_MAP = {
     "德甲": [78], "德乙": [79], "葡超": [94], "挪超": [103], "苏超": [179],
     "比甲": [144], "土超": [203], "瑞超": [113], "奥甲": [218], "美职": [253],
     "韩职": [292], "中超": [169], "巴甲": [71], "阿甲": [128], "墨超": [262],
+    "法国杯": [66], "荷乙": [89],
 }
 
 # 队名别名表：竞彩简称 -> api-football 名称片段（小写）。补全这张表是覆盖率的关键。
@@ -152,6 +153,13 @@ ALIAS = {
     "布兰": ["brann", "sk brann"],
     "阿贾克斯": ["ajax", "ajax amsterdam"],
     "赫塔费": ["getafe"],
+    "悉尼FC": ["sydney fc", "sydney"], "珀斯": ["perth glory", "perth"],
+    "图卢兹": ["toulouse"], "纽伦堡": ["nurnberg", "nürnberg"],
+    "奥斯纳": ["osnabruck", "osnabrück"], "弗洛西诺": ["frosinone"],
+    "格拉夫": ["de graafschap", "graafschap"], "赫拉克勒": ["heracles"],
+    "不来梅": ["werder bremen"], "西布罗姆": ["west bromwich albion", "west brom"],
+    "谢菲联": ["sheffield united"], "温哥华": ["vancouver whitecaps", "vancouver"],
+    "新英格兰": ["new england revolution", "new england"],
 }
 
 # 因子默认权重。进化机制会改写 jc_data/weights.json（需人工确认才生效）
@@ -452,7 +460,10 @@ def fixture_candidates(pool_rows, fixtures):
         t0 = datetime.datetime.strptime(f"{row['date']} {row['time']}", "%Y-%m-%d %H:%M")
         cands = []
         for f in fixtures:
-            fdt = datetime.datetime.fromisoformat(f["fixture"]["date"]).replace(tzinfo=None)
+            _fd = datetime.datetime.fromisoformat(f["fixture"]["date"])
+            if _fd.tzinfo is not None:
+                _fd = _fd.astimezone(datetime.timezone(datetime.timedelta(hours=8)))
+            fdt = _fd.replace(tzinfo=None)
             if abs((fdt - t0).total_seconds()) <= 3 * 3600:
                 cands.append(f)
         cands.sort(key=lambda f: (0 if f["league"]["id"] in lids else 1))
