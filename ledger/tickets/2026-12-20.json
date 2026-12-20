@@ -1,0 +1,174 @@
+{
+  "business_date": "2026-12-20",
+  "frozen_at": "2026-12-20T12:40:07+08:00",
+  "source_prediction": "ledger/predictions/2026-12-20_25c5a9cd6941.json",
+  "probability_basis": "竞彩官方去水（v0-market-only）",
+  "tickets": [
+    {
+      "id": "user_9leg",
+      "owner": "user",
+      "type": "9串1",
+      "stake_yuan": 2.0,
+      "legs": [
+        {
+          "num": "周日007",
+          "match": "诺丁汉 vs 埃弗顿",
+          "pick": "A",
+          "pick_label": "客胜",
+          "odds": 3.32,
+          "p_official_devig": 0.2645
+        },
+        {
+          "num": "周日008",
+          "match": "威尼斯 vs 蒙扎",
+          "pick": "A",
+          "pick_label": "客胜",
+          "odds": 2.95,
+          "p_official_devig": 0.2974
+        },
+        {
+          "num": "周日009",
+          "match": "都灵 vs 卡利亚里",
+          "pick": "D",
+          "pick_label": "平",
+          "odds": 3.1,
+          "p_official_devig": 0.2831
+        },
+        {
+          "num": "周日010",
+          "match": "弗赖堡 vs 斯图加特",
+          "pick": "H",
+          "pick_label": "主胜",
+          "odds": 1.73,
+          "p_official_devig": 0.5072
+        },
+        {
+          "num": "周日011",
+          "match": "塞尔塔 vs 马竞",
+          "pick": "A",
+          "pick_label": "客胜",
+          "odds": 1.74,
+          "p_official_devig": 0.5042
+        },
+        {
+          "num": "周日012",
+          "match": "阿森纳 vs 曼联",
+          "pick": "A",
+          "pick_label": "客胜",
+          "odds": 7.5,
+          "p_official_devig": 0.117
+        },
+        {
+          "num": "周日013",
+          "match": "柏林联合 vs 霍芬海姆",
+          "pick": "A",
+          "pick_label": "客胜",
+          "odds": 1.64,
+          "p_official_devig": 0.5351
+        },
+        {
+          "num": "周日014",
+          "match": "沙尔克04 vs 门兴",
+          "pick": "A",
+          "pick_label": "客胜",
+          "odds": 2.9,
+          "p_official_devig": 0.3025
+        },
+        {
+          "num": "周日015",
+          "match": "亚特兰大 vs 那不勒斯",
+          "pick": "H",
+          "pick_label": "主胜",
+          "odds": 2.33,
+          "p_official_devig": 0.3771
+        }
+      ],
+      "n_legs": 9,
+      "odds": 7595.85,
+      "hit_prob": 4.1e-05,
+      "hit_prob_pct": 0.0041,
+      "potential_payout_yuan": 15191.69,
+      "ev": -0.691,
+      "note": "用户自选方案；全部为胜平负盘"
+    },
+    {
+      "id": "agent_B_8leg",
+      "owner": "agent",
+      "type": "8串1（情报过滤版B）",
+      "stake_yuan": 2.0,
+      "legs": [
+        {
+          "num": "周日004",
+          "match": "巴列卡诺 vs 马拉加",
+          "pick": "H",
+          "pick_label": "主胜",
+          "odds": 1.4,
+          "p_official_devig": 0.6273
+        },
+        {
+          "num": "周日005",
+          "match": "里昂 vs 南锡",
+          "pick": "H",
+          "pick_label": "主胜",
+          "odds": 1.23,
+          "p_official_devig": 0.7136
+        },
+        {
+          "num": "周日008",
+          "match": "威尼斯 vs 蒙扎",
+          "pick": "H",
+          "pick_label": "主胜",
+          "odds": 2.04,
+          "p_official_devig": 0.4301
+        },
+        {
+          "num": "周日009",
+          "match": "都灵 vs 卡利亚里",
+          "pick": "H",
+          "pick_label": "主胜",
+          "odds": 1.84,
+          "p_official_devig": 0.477
+        },
+        {
+          "num": "周日010",
+          "match": "弗赖堡 vs 斯图加特",
+          "pick": "H",
+          "pick_label": "主胜",
+          "odds": 1.73,
+          "p_official_devig": 0.5072
+        },
+        {
+          "num": "周日012",
+          "match": "阿森纳 vs 曼联",
+          "pick": "H",
+          "pick_label": "主胜",
+          "odds": 1.24,
+          "p_official_devig": 0.7075
+        },
+        {
+          "num": "周日013",
+          "match": "柏林联合 vs 霍芬海姆",
+          "pick": "A",
+          "pick_label": "客胜",
+          "odds": 1.64,
+          "p_official_devig": 0.5351
+        },
+        {
+          "num": "周日014",
+          "match": "沙尔克04 vs 门兴",
+          "pick": "H",
+          "pick_label": "主胜",
+          "odds": 1.97,
+          "p_official_devig": 0.4454
+        }
+      ],
+      "n_legs": 8,
+      "odds": 44.8,
+      "hit_prob": 0.007854,
+      "hit_prob_pct": 0.7854,
+      "potential_payout_yuan": 89.6,
+      "ev": -0.6481,
+      "note": "推荐方案B：剔除情报标谨慎的 007/011，由 008/014 替补；概率未改"
+    }
+  ]
+}
