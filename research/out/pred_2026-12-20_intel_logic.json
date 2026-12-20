@@ -1,0 +1,595 @@
+{
+ "bday": "2026-12-20",
+ "rows": [
+  {
+   "num": "周日004",
+   "league": "西甲",
+   "home": "巴列卡诺",
+   "away": "马拉加",
+   "time": "21:00",
+   "official": {
+    "H": 1.4,
+    "D": 4.15,
+    "A": 5.45
+   },
+   "p": {
+    "H": 0.6273,
+    "D": 0.2116,
+    "A": 0.1611
+   },
+   "fav": "H",
+   "fav_cn": "主胜",
+   "fav_p": 0.6273,
+   "fav_odd": 1.4,
+   "intel_for": 1,
+   "intel_against": 0,
+   "intel_neutral": 0,
+   "grade": "支持",
+   "flags": [
+    {
+     "direction": "for_favorite",
+     "claim": "马拉加6人伤缺（萨利纳斯鼻骨骨折、多托尔、达尼-洛伦索、加里多等），征召多名青训小将",
+     "original": null
+    }
+   ]
+  },
+  {
+   "num": "周日005",
+   "league": "法国杯",
+   "home": "里昂",
+   "away": "南锡",
+   "time": "21:45",
+   "official": {
+    "H": 1.23,
+    "D": 5.05,
+    "A": 7.8
+   },
+   "p": {
+    "H": 0.7136,
+    "D": 0.1738,
+    "A": 0.1125
+   },
+   "fav": "H",
+   "fav_cn": "主胜",
+   "fav_p": 0.7136,
+   "fav_odd": 1.23,
+   "intel_for": 1,
+   "intel_against": 0,
+   "intel_neutral": 2,
+   "grade": "支持",
+   "flags": [
+    {
+     "direction": "neutral",
+     "claim": "里昂9人伤缺：Ouédraogo、Mata、Morton、Bidstrup、Sulc、Openda、Gomes Rodriguez、Descamps、Nuamah",
+     "original": "against_favorite"
+    },
+    {
+     "direction": "neutral",
+     "claim": "里昂中卫尼亚哈特（Niakhaté）被安排轮休、已提前休假，未入法国杯名单",
+     "original": "against_favorite"
+    },
+    {
+     "direction": "for_favorite",
+     "claim": "南锡本身伤兵较多（法乙长期缺阵名单长）",
+     "original": null
+    }
+   ]
+  },
+  {
+   "num": "周日006",
+   "league": "英超",
+   "home": "桑德兰",
+   "away": "水晶宫",
+   "time": "22:00",
+   "official": {
+    "H": 2.23,
+    "D": 2.94,
+    "A": 2.85
+   },
+   "p": {
+    "H": 0.3936,
+    "D": 0.2985,
+    "A": 0.3079
+   },
+   "fav": "H",
+   "fav_cn": "主胜",
+   "fav_p": 0.3936,
+   "fav_odd": 2.23,
+   "intel_for": 1,
+   "intel_against": 0,
+   "intel_neutral": 1,
+   "grade": "支持",
+   "flags": [
+    {
+     "direction": "neutral",
+     "claim": "桑德兰伤6疑3停1：扎卡、伊西多尔、塔勒比、萨迪基、巴拉德、布朗、蒙德尔等缺阵",
+     "original": "against_favorite"
+    },
+    {
+     "direction": "for_favorite",
+     "claim": "水晶宫：Ahanor腿筋伤数周、Timber踝韧带伤2-3周、Doucouré轻伤、Mitchell存疑、Sarr恢复跑步未合练",
+     "original": null
+    }
+   ]
+  },
+  {
+   "num": "周日007",
+   "league": "英超",
+   "home": "诺丁汉",
+   "away": "埃弗顿",
+   "time": "22:00",
+   "official": {
+    "H": 1.95,
+    "D": 3.08,
+    "A": 3.32
+   },
+   "p": {
+    "H": 0.4504,
+    "D": 0.2851,
+    "A": 0.2645
+   },
+   "fav": "H",
+   "fav_cn": "主胜",
+   "fav_p": 0.4504,
+   "fav_odd": 1.95,
+   "intel_for": 0,
+   "intel_against": 1,
+   "intel_neutral": 0,
+   "grade": "谨慎（看衰热门）",
+   "flags": [
+    {
+     "direction": "against_favorite",
+     "claim": "诺丁汉：伍德腿筋伤缺2-3周、穆里略停赛（第5黄）、麦卡蒂伤缺；热苏斯病愈可出战",
+     "original": null
+    }
+   ]
+  },
+  {
+   "num": "周日008",
+   "league": "意甲",
+   "home": "威尼斯",
+   "away": "蒙扎",
+   "time": "22:00",
+   "official": {
+    "H": 2.04,
+    "D": 3.22,
+    "A": 2.95
+   },
+   "p": {
+    "H": 0.4301,
+    "D": 0.2725,
+    "A": 0.2974
+   },
+   "fav": "H",
+   "fav_cn": "主胜",
+   "fav_p": 0.4301,
+   "fav_odd": 2.04,
+   "intel_for": 1,
+   "intel_against": 0,
+   "intel_neutral": 0,
+   "grade": "支持",
+   "flags": [
+    {
+     "direction": "for_favorite",
+     "claim": "威尼斯大名单仅斯维尔科、弗兰伊奇、邓肯3人缺阵",
+     "original": null
+    }
+   ]
+  },
+  {
+   "num": "周日009",
+   "league": "意甲",
+   "home": "都灵",
+   "away": "卡利亚里",
+   "time": "22:00",
+   "official": {
+    "H": 1.84,
+    "D": 3.1,
+    "A": 3.66
+   },
+   "p": {
+    "H": 0.477,
+    "D": 0.2831,
+    "A": 0.2398
+   },
+   "fav": "H",
+   "fav_cn": "主胜",
+   "fav_p": 0.477,
+   "fav_odd": 1.84,
+   "intel_for": 1,
+   "intel_against": 0,
+   "intel_neutral": 1,
+   "grade": "支持",
+   "flags": [
+    {
+     "direction": "neutral",
+     "claim": "都灵：科穆佐停赛、贝尔加利肩伤缺阵、卡恰马尼回归",
+     "original": "against_favorite"
+    },
+    {
+     "direction": "for_favorite",
+     "claim": "卡利亚里：科夫勒、利特塔、卡洛斯、费里奇缺阵，门迪停赛，米纳康复可首发",
+     "original": null
+    }
+   ]
+  },
+  {
+   "num": "周日010",
+   "league": "德甲",
+   "home": "弗赖堡",
+   "away": "斯图加特",
+   "time": "22:30",
+   "official": {
+    "H": 1.73,
+    "D": 3.68,
+    "A": 3.45
+   },
+   "p": {
+    "H": 0.5072,
+    "D": 0.2384,
+    "A": 0.2543
+   },
+   "fav": "H",
+   "fav_cn": "主胜",
+   "fav_p": 0.5072,
+   "fav_odd": 1.73,
+   "intel_for": 1,
+   "intel_against": 0,
+   "intel_neutral": 1,
+   "grade": "支持",
+   "flags": [
+    {
+     "direction": "neutral",
+     "claim": "弗赖堡：Muslija、Scherhant伤缺",
+     "original": "against_favorite"
+    },
+    {
+     "direction": "for_favorite",
+     "claim": "斯图加特：Chabot、Diehl、Hendriks、Spalt伤缺；Seimen伤愈将首发门将",
+     "original": null
+    }
+   ]
+  },
+  {
+   "num": "周日011",
+   "league": "西甲",
+   "home": "塞尔塔",
+   "away": "马竞",
+   "time": "23:15",
+   "official": {
+    "H": 3.75,
+    "D": 3.35,
+    "A": 1.74
+   },
+   "p": {
+    "H": 0.2339,
+    "D": 0.2619,
+    "A": 0.5042
+   },
+   "fav": "A",
+   "fav_cn": "客胜",
+   "fav_p": 0.5042,
+   "fav_odd": 1.74,
+   "intel_for": 1,
+   "intel_against": 1,
+   "intel_neutral": 0,
+   "grade": "谨慎（看衰热门）",
+   "flags": [
+    {
+     "direction": "against_favorite",
+     "claim": "马竞5将缺阵：阿尔瓦雷斯（脚跟）、瑟洛特、卢克曼、巴埃纳、希乌尔曼",
+     "original": null
+    },
+    {
+     "direction": "for_favorite",
+     "claim": "塞尔塔：Febas停赛，阿斯帕斯、努涅斯、卡塞雷斯伤缺",
+     "original": null
+    }
+   ]
+  },
+  {
+   "num": "周日012",
+   "league": "英超",
+   "home": "阿森纳",
+   "away": "曼联",
+   "time": "00:30",
+   "official": {
+    "H": 1.24,
+    "D": 5.0,
+    "A": 7.5
+   },
+   "p": {
+    "H": 0.7075,
+    "D": 0.1755,
+    "A": 0.117
+   },
+   "fav": "H",
+   "fav_cn": "主胜",
+   "fav_p": 0.7075,
+   "fav_odd": 1.24,
+   "intel_for": 1,
+   "intel_against": 0,
+   "intel_neutral": 0,
+   "grade": "支持",
+   "flags": [
+    {
+     "direction": "for_favorite",
+     "claim": "曼联：约罗、巴莱巴、谢什科、乌加特确认缺席；马丁内斯、德里赫特、库尼亚存疑",
+     "original": null
+    }
+   ]
+  },
+  {
+   "num": "周日013",
+   "league": "德甲",
+   "home": "柏林联合",
+   "away": "霍芬海姆",
+   "time": "00:30",
+   "official": {
+    "H": 3.75,
+    "D": 3.8,
+    "A": 1.64
+   },
+   "p": {
+    "H": 0.234,
+    "D": 0.2309,
+    "A": 0.5351
+   },
+   "fav": "A",
+   "fav_cn": "客胜",
+   "fav_p": 0.5351,
+   "fav_odd": 1.64,
+   "intel_for": 1,
+   "intel_against": 0,
+   "intel_neutral": 0,
+   "grade": "支持",
+   "flags": [
+    {
+     "direction": "for_favorite",
+     "claim": "柏林联合：Khedira、Nsoki、Uduokhai、Juranović缺阵，Köhn黄红停赛",
+     "original": null
+    }
+   ]
+  },
+  {
+   "num": "周日014",
+   "league": "德甲",
+   "home": "沙尔克04",
+   "away": "门兴",
+   "time": "02:30",
+   "official": {
+    "H": 1.97,
+    "D": 3.48,
+    "A": 2.9
+   },
+   "p": {
+    "H": 0.4454,
+    "D": 0.2521,
+    "A": 0.3025
+   },
+   "fav": "H",
+   "fav_cn": "主胜",
+   "fav_p": 0.4454,
+   "fav_odd": 1.97,
+   "intel_for": 1,
+   "intel_against": 0,
+   "intel_neutral": 1,
+   "grade": "支持",
+   "flags": [
+    {
+     "direction": "for_favorite",
+     "claim": "门兴：Hashioka、Leopold、Leszczyński、Ullrich伤缺",
+     "original": null
+    },
+    {
+     "direction": "neutral",
+     "claim": "沙尔克：Schallenberg、Vozar存疑",
+     "original": "against_favorite"
+    }
+   ]
+  },
+  {
+   "num": "周日015",
+   "league": "意甲",
+   "home": "亚特兰大",
+   "away": "那不勒斯",
+   "time": "03:45",
+   "official": {
+    "H": 2.33,
+    "D": 3.38,
+    "A": 2.42
+   },
+   "p": {
+    "H": 0.3771,
+    "D": 0.2599,
+    "A": 0.363
+   },
+   "fav": "H",
+   "fav_cn": "主胜",
+   "fav_p": 0.3771,
+   "fav_odd": 2.33,
+   "intel_for": 1,
+   "intel_against": 0,
+   "intel_neutral": 1,
+   "grade": "支持",
+   "flags": [
+    {
+     "direction": "for_favorite",
+     "claim": "那不勒斯8人伤缺：德布劳内、安古伊萨、梅雷特、博恩焦尔诺、贝乌凯马、内雷斯、维尔加拉、吉奥瓦内；拉赫马尼、卢卡未入选",
+     "original": null
+    },
+    {
+     "direction": "neutral",
+     "claim": "亚特兰大：Carnesecchi、Hien伤缺",
+     "original": "against_favorite"
+    }
+   ]
+  }
+ ],
+ "ticket_A_market": {
+  "nums": [
+   "周日005",
+   "周日012",
+   "周日004",
+   "周日013",
+   "周日010",
+   "周日011",
+   "周日009",
+   "周日007"
+  ],
+  "legs": [
+   {
+    "num": "周日004",
+    "pick": "H",
+    "pick_cn": "主胜",
+    "odd": 1.4,
+    "p": 0.6273,
+    "ev_factor": 0.8782
+   },
+   {
+    "num": "周日005",
+    "pick": "H",
+    "pick_cn": "主胜",
+    "odd": 1.23,
+    "p": 0.7136,
+    "ev_factor": 0.8777
+   },
+   {
+    "num": "周日007",
+    "pick": "H",
+    "pick_cn": "主胜",
+    "odd": 1.95,
+    "p": 0.4504,
+    "ev_factor": 0.8783
+   },
+   {
+    "num": "周日009",
+    "pick": "H",
+    "pick_cn": "主胜",
+    "odd": 1.84,
+    "p": 0.477,
+    "ev_factor": 0.8777
+   },
+   {
+    "num": "周日010",
+    "pick": "H",
+    "pick_cn": "主胜",
+    "odd": 1.73,
+    "p": 0.5072,
+    "ev_factor": 0.8775
+   },
+   {
+    "num": "周日011",
+    "pick": "A",
+    "pick_cn": "客胜",
+    "odd": 1.74,
+    "p": 0.5042,
+    "ev_factor": 0.8773
+   },
+   {
+    "num": "周日012",
+    "pick": "H",
+    "pick_cn": "主胜",
+    "odd": 1.24,
+    "p": 0.7075,
+    "ev_factor": 0.8773
+   },
+   {
+    "num": "周日013",
+    "pick": "A",
+    "pick_cn": "客胜",
+    "odd": 1.64,
+    "p": 0.5351,
+    "ev_factor": 0.8776
+   }
+  ],
+  "odds": 37.82,
+  "hit_prob": 0.009311,
+  "hit_pct": 0.931,
+  "ev": -0.6478,
+  "ev_pct": -64.8
+ },
+ "ticket_B_intel_filtered": {
+  "nums": [
+   "周日005",
+   "周日012",
+   "周日004",
+   "周日013",
+   "周日010",
+   "周日009",
+   "周日014",
+   "周日008"
+  ],
+  "legs": [
+   {
+    "num": "周日004",
+    "pick": "H",
+    "pick_cn": "主胜",
+    "odd": 1.4,
+    "p": 0.6273,
+    "ev_factor": 0.8782
+   },
+   {
+    "num": "周日005",
+    "pick": "H",
+    "pick_cn": "主胜",
+    "odd": 1.23,
+    "p": 0.7136,
+    "ev_factor": 0.8777
+   },
+   {
+    "num": "周日008",
+    "pick": "H",
+    "pick_cn": "主胜",
+    "odd": 2.04,
+    "p": 0.4301,
+    "ev_factor": 0.8774
+   },
+   {
+    "num": "周日009",
+    "pick": "H",
+    "pick_cn": "主胜",
+    "odd": 1.84,
+    "p": 0.477,
+    "ev_factor": 0.8777
+   },
+   {
+    "num": "周日010",
+    "pick": "H",
+    "pick_cn": "主胜",
+    "odd": 1.73,
+    "p": 0.5072,
+    "ev_factor": 0.8775
+   },
+   {
+    "num": "周日012",
+    "pick": "H",
+    "pick_cn": "主胜",
+    "odd": 1.24,
+    "p": 0.7075,
+    "ev_factor": 0.8773
+   },
+   {
+    "num": "周日013",
+    "pick": "A",
+    "pick_cn": "客胜",
+    "odd": 1.64,
+    "p": 0.5351,
+    "ev_factor": 0.8776
+   },
+   {
+    "num": "周日014",
+    "pick": "H",
+    "pick_cn": "主胜",
+    "odd": 1.97,
+    "p": 0.4454,
+    "ev_factor": 0.8774
+   }
+  ],
+  "odds": 44.8,
+  "hit_prob": 0.007854,
+  "hit_pct": 0.785,
+  "ev": -0.6481,
+  "ev_pct": -64.8
+ }
+}
