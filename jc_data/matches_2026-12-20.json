@@ -1,1 +1,587 @@
-[]
+[
+ {
+  "num": "周日001",
+  "league": "澳超",
+  "home": "阿德莱德",
+  "away": "纽喷气机",
+  "date": "2026-12-20",
+  "time": "16:00",
+  "businessDate": "2026-12-20",
+  "official": {
+   "H": 2.14,
+   "D": 3.7,
+   "A": 2.49
+  },
+  "hhad": {
+   "H": 4.08,
+   "D": 4.3,
+   "A": 1.51,
+   "line": "-1"
+  },
+  "fixture_id": null,
+  "api_league": "",
+  "api_country": "",
+  "api_home": "阿德莱德",
+  "api_away": "纽喷气机",
+  "venue": null,
+  "referee": null,
+  "match_score": 0,
+  "books": {},
+  "per_book": {},
+  "market": [
+   0.4102032093180645,
+   0.23725266701098863,
+   0.35254412367094695
+  ],
+  "market_sd": null,
+  "market_source": "official_devig_fallback(api-football suspended)",
+  "injuries_home": [],
+  "injuries_away": []
+ },
+ {
+  "num": "周日002",
+  "league": "荷甲",
+  "home": "奈梅亨",
+  "away": "海牙",
+  "date": "2026-12-20",
+  "time": "19:15",
+  "businessDate": "2026-12-20",
+  "official": {
+   "H": 1.34,
+   "D": 4.65,
+   "A": 5.6
+  },
+  "hhad": {
+   "H": 2.05,
+   "D": 3.7,
+   "A": 2.62,
+   "line": "-1"
+  },
+  "fixture_id": null,
+  "api_league": "",
+  "api_country": "",
+  "api_home": "奈梅亨",
+  "api_away": "海牙",
+  "venue": null,
+  "referee": null,
+  "match_score": 0,
+  "books": {},
+  "per_book": {},
+  "market": [
+   0.6546825895663104,
+   0.18866121935889377,
+   0.15665619107479573
+  ],
+  "market_sd": null,
+  "market_source": "official_devig_fallback(api-football suspended)",
+  "injuries_home": [],
+  "injuries_away": []
+ },
+ {
+  "num": "周日003",
+  "league": "意甲",
+  "home": "佛罗伦萨",
+  "away": "博洛尼亚",
+  "date": "2026-12-20",
+  "time": "19:30",
+  "businessDate": "2026-12-20",
+  "official": {
+   "H": 2.01,
+   "D": 3.2,
+   "A": 3.05
+  },
+  "hhad": {
+   "H": 4.4,
+   "D": 3.65,
+   "A": 1.57,
+   "line": "-1"
+  },
+  "fixture_id": null,
+  "api_league": "",
+  "api_country": "",
+  "api_home": "佛罗伦萨",
+  "api_away": "博洛尼亚",
+  "venue": null,
+  "referee": null,
+  "match_score": 0,
+  "books": {},
+  "per_book": {},
+  "market": [
+   0.43722701310337103,
+   0.2746332176055549,
+   0.28813976929107404
+  ],
+  "market_sd": null,
+  "market_source": "official_devig_fallback(api-football suspended)",
+  "injuries_home": [],
+  "injuries_away": []
+ },
+ {
+  "num": "周日004",
+  "league": "西甲",
+  "home": "巴列卡诺",
+  "away": "马拉加",
+  "date": "2026-12-20",
+  "time": "21:00",
+  "businessDate": "2026-12-20",
+  "official": {
+   "H": 1.4,
+   "D": 4.15,
+   "A": 5.45
+  },
+  "hhad": {
+   "H": 2.3,
+   "D": 3.48,
+   "A": 2.4,
+   "line": "-1"
+  },
+  "fixture_id": null,
+  "api_league": "",
+  "api_country": "",
+  "api_home": "巴列卡诺",
+  "api_away": "马拉加",
+  "venue": null,
+  "referee": null,
+  "match_score": 0,
+  "books": {},
+  "per_book": {},
+  "market": [
+   0.6272620120640643,
+   0.2116064619011301,
+   0.1611315260348055
+  ],
+  "market_sd": null,
+  "market_source": "official_devig_fallback(api-football suspended)",
+  "injuries_home": [],
+  "injuries_away": []
+ },
+ {
+  "num": "周日005",
+  "league": "法国杯",
+  "home": "里昂",
+  "away": "南锡",
+  "date": "2026-12-20",
+  "time": "21:45",
+  "businessDate": "2026-12-20",
+  "official": {
+   "H": 1.23,
+   "D": 5.05,
+   "A": 7.8
+  },
+  "hhad": {
+   "H": 1.82,
+   "D": 3.7,
+   "A": 3.13,
+   "line": "-1"
+  },
+  "fixture_id": null,
+  "api_league": "",
+  "api_country": "",
+  "api_home": "里昂",
+  "api_away": "南锡",
+  "venue": null,
+  "referee": null,
+  "match_score": 0,
+  "books": {},
+  "per_book": {},
+  "market": [
+   0.7136451341141942,
+   0.17381851781395224,
+   0.11253634807185371
+  ],
+  "market_sd": null,
+  "market_source": "official_devig_fallback(api-football suspended)",
+  "injuries_home": [],
+  "injuries_away": []
+ },
+ {
+  "num": "周日006",
+  "league": "英超",
+  "home": "桑德兰",
+  "away": "水晶宫",
+  "date": "2026-12-20",
+  "time": "22:00",
+  "businessDate": "2026-12-20",
+  "official": {
+   "H": 2.23,
+   "D": 2.94,
+   "A": 2.85
+  },
+  "hhad": {
+   "H": 5.15,
+   "D": 3.85,
+   "A": 1.46,
+   "line": "-1"
+  },
+  "fixture_id": null,
+  "api_league": "",
+  "api_country": "",
+  "api_home": "桑德兰",
+  "api_away": "水晶宫",
+  "venue": null,
+  "referee": null,
+  "match_score": 0,
+  "books": {},
+  "per_book": {},
+  "market": [
+   0.39355211430342824,
+   0.29851061731178397,
+   0.3079372683847877
+  ],
+  "market_sd": null,
+  "market_source": "official_devig_fallback(api-football suspended)",
+  "injuries_home": [],
+  "injuries_away": []
+ },
+ {
+  "num": "周日007",
+  "league": "英超",
+  "home": "诺丁汉",
+  "away": "埃弗顿",
+  "date": "2026-12-20",
+  "time": "22:00",
+  "businessDate": "2026-12-20",
+  "official": {
+   "H": 1.95,
+   "D": 3.08,
+   "A": 3.32
+  },
+  "hhad": {
+   "H": 4.0,
+   "D": 3.62,
+   "A": 1.63,
+   "line": "-1"
+  },
+  "fixture_id": null,
+  "api_league": "",
+  "api_country": "",
+  "api_home": "诺丁汉",
+  "api_away": "埃弗顿",
+  "venue": null,
+  "referee": null,
+  "match_score": 0,
+  "books": {},
+  "per_book": {},
+  "market": [
+   0.45035585934747374,
+   0.28512789796349797,
+   0.26451624268902824
+  ],
+  "market_sd": null,
+  "market_source": "official_devig_fallback(api-football suspended)",
+  "injuries_home": [],
+  "injuries_away": []
+ },
+ {
+  "num": "周日008",
+  "league": "意甲",
+  "home": "威尼斯",
+  "away": "蒙扎",
+  "date": "2026-12-20",
+  "time": "22:00",
+  "businessDate": "2026-12-20",
+  "official": {
+   "H": 2.04,
+   "D": 3.22,
+   "A": 2.95
+  },
+  "hhad": {
+   "H": 4.2,
+   "D": 3.85,
+   "A": 1.56,
+   "line": "-1"
+  },
+  "fixture_id": null,
+  "api_league": "",
+  "api_country": "",
+  "api_home": "威尼斯",
+  "api_away": "蒙扎",
+  "venue": null,
+  "referee": null,
+  "match_score": 0,
+  "books": {},
+  "per_book": {},
+  "market": [
+   0.43009535538671906,
+   0.27248277173568536,
+   0.2974218728775956
+  ],
+  "market_sd": null,
+  "market_source": "official_devig_fallback(api-football suspended)",
+  "injuries_home": [],
+  "injuries_away": []
+ },
+ {
+  "num": "周日009",
+  "league": "意甲",
+  "home": "都灵",
+  "away": "卡利亚里",
+  "date": "2026-12-20",
+  "time": "22:00",
+  "businessDate": "2026-12-20",
+  "official": {
+   "H": 1.84,
+   "D": 3.1,
+   "A": 3.66
+  },
+  "hhad": {
+   "H": 3.8,
+   "D": 3.45,
+   "A": 1.71,
+   "line": "-1"
+  },
+  "fixture_id": null,
+  "api_league": "",
+  "api_country": "",
+  "api_home": "都灵",
+  "api_away": "卡利亚里",
+  "venue": null,
+  "referee": null,
+  "match_score": 0,
+  "books": {},
+  "per_book": {},
+  "market": [
+   0.47703536772001814,
+   0.2831435730983334,
+   0.23982105918164845
+  ],
+  "market_sd": null,
+  "market_source": "official_devig_fallback(api-football suspended)",
+  "injuries_home": [],
+  "injuries_away": []
+ },
+ {
+  "num": "周日010",
+  "league": "德甲",
+  "home": "弗赖堡",
+  "away": "斯图加特",
+  "date": "2026-12-20",
+  "time": "22:30",
+  "businessDate": "2026-12-20",
+  "official": {
+   "H": 1.73,
+   "D": 3.68,
+   "A": 3.45
+  },
+  "hhad": {
+   "H": 3.2,
+   "D": 3.65,
+   "A": 1.81,
+   "line": "-1"
+  },
+  "fixture_id": null,
+  "api_league": "",
+  "api_country": "",
+  "api_home": "弗赖堡",
+  "api_away": "斯图加特",
+  "venue": null,
+  "referee": null,
+  "match_score": 0,
+  "books": {},
+  "per_book": {},
+  "market": [
+   0.5072130846274006,
+   0.23844528163190296,
+   0.2543416337406965
+  ],
+  "market_sd": null,
+  "market_source": "official_devig_fallback(api-football suspended)",
+  "injuries_home": [],
+  "injuries_away": []
+ },
+ {
+  "num": "周日011",
+  "league": "西甲",
+  "home": "塞尔塔",
+  "away": "马竞",
+  "date": "2026-12-20",
+  "time": "23:15",
+  "businessDate": "2026-12-20",
+  "official": {
+   "H": 3.75,
+   "D": 3.35,
+   "A": 1.74
+  },
+  "hhad": {
+   "H": 1.79,
+   "D": 3.28,
+   "A": 3.62,
+   "line": "+1"
+  },
+  "fixture_id": null,
+  "api_league": "",
+  "api_country": "",
+  "api_home": "塞尔塔",
+  "api_away": "马竞",
+  "venue": null,
+  "referee": null,
+  "match_score": 0,
+  "books": {},
+  "per_book": {},
+  "market": [
+   0.233941364156282,
+   0.26187466136897236,
+   0.5041839744747457
+  ],
+  "market_sd": null,
+  "market_source": "official_devig_fallback(api-football suspended)",
+  "injuries_home": [],
+  "injuries_away": []
+ },
+ {
+  "num": "周日012",
+  "league": "英超",
+  "home": "阿森纳",
+  "away": "曼联",
+  "date": "2026-12-21",
+  "time": "00:30",
+  "businessDate": "2026-12-20",
+  "official": {
+   "H": 1.24,
+   "D": 5.0,
+   "A": 7.5
+  },
+  "hhad": {
+   "H": 1.81,
+   "D": 3.72,
+   "A": 3.15,
+   "line": "-1"
+  },
+  "fixture_id": null,
+  "api_league": "",
+  "api_country": "",
+  "api_home": "阿森纳",
+  "api_away": "曼联",
+  "venue": null,
+  "referee": null,
+  "match_score": 0,
+  "books": {},
+  "per_book": {},
+  "market": [
+   0.7075471698113207,
+   0.17547169811320754,
+   0.11698113207547169
+  ],
+  "market_sd": null,
+  "market_source": "official_devig_fallback(api-football suspended)",
+  "injuries_home": [],
+  "injuries_away": []
+ },
+ {
+  "num": "周日013",
+  "league": "德甲",
+  "home": "柏林联合",
+  "away": "霍芬海姆",
+  "date": "2026-12-21",
+  "time": "00:30",
+  "businessDate": "2026-12-20",
+  "official": {
+   "H": 3.75,
+   "D": 3.8,
+   "A": 1.64
+  },
+  "hhad": {
+   "H": 1.95,
+   "D": 3.71,
+   "A": 2.8,
+   "line": "+1"
+  },
+  "fixture_id": null,
+  "api_league": "",
+  "api_country": "",
+  "api_home": "柏林联合",
+  "api_away": "霍芬海姆",
+  "venue": null,
+  "referee": null,
+  "match_score": 0,
+  "books": {},
+  "per_book": {},
+  "market": [
+   0.23400420546710723,
+   0.23092520276359266,
+   0.5350705917693
+  ],
+  "market_sd": null,
+  "market_source": "official_devig_fallback(api-football suspended)",
+  "injuries_home": [],
+  "injuries_away": []
+ },
+ {
+  "num": "周日014",
+  "league": "德甲",
+  "home": "沙尔克04",
+  "away": "门兴",
+  "date": "2026-12-21",
+  "time": "02:30",
+  "businessDate": "2026-12-20",
+  "official": {
+   "H": 1.97,
+   "D": 3.48,
+   "A": 2.9
+  },
+  "hhad": {
+   "H": 3.82,
+   "D": 3.95,
+   "A": 1.6,
+   "line": "-1"
+  },
+  "fixture_id": null,
+  "api_league": "",
+  "api_country": "",
+  "api_home": "沙尔克04",
+  "api_away": "门兴",
+  "venue": null,
+  "referee": null,
+  "match_score": 0,
+  "books": {},
+  "per_book": {},
+  "market": [
+   0.44535449193754795,
+   0.2521115945738418,
+   0.3025339134886102
+  ],
+  "market_sd": null,
+  "market_source": "official_devig_fallback(api-football suspended)",
+  "injuries_home": [],
+  "injuries_away": []
+ },
+ {
+  "num": "周日015",
+  "league": "意甲",
+  "home": "亚特兰大",
+  "away": "那不勒斯",
+  "date": "2026-12-21",
+  "time": "03:45",
+  "businessDate": "2026-12-20",
+  "official": {
+   "H": 2.33,
+   "D": 3.38,
+   "A": 2.42
+  },
+  "hhad": {
+   "H": 1.4,
+   "D": 4.4,
+   "A": 5.05,
+   "line": "+1"
+  },
+  "fixture_id": null,
+  "api_league": "",
+  "api_country": "",
+  "api_home": "亚特兰大",
+  "api_away": "那不勒斯",
+  "venue": null,
+  "referee": null,
+  "match_score": 0,
+  "books": {},
+  "per_book": {},
+  "market": [
+   0.3770512962348343,
+   0.2599199763985692,
+   0.36302872736659664
+  ],
+  "market_sd": null,
+  "market_source": "official_devig_fallback(api-football suspended)",
+  "injuries_home": [],
+  "injuries_away": []
+ }
+]

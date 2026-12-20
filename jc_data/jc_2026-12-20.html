@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="zh"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>竞彩 8串1 选腿台</title>
+<style>
+:root{--bg:#0f1218;--card:#171b24;--line:#262c3a;--fg:#e6e9ef;--dim:#8b93a5;--acc:#4c9aff;--ok:#3fb950;--warn:#d29922;--bad:#f85149}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:14px/1.55 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
+header{padding:14px 18px;border-bottom:1px solid var(--line);display:flex;gap:16px;align-items:baseline;flex-wrap:wrap}
+h1{font-size:16px;margin:0;font-weight:600}
+.meta{color:var(--dim);font-size:12px}
+.wrap{display:grid;grid-template-columns:1fr 340px;gap:16px;padding:16px;align-items:start}
+@media(max-width:1000px){.wrap{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.mhead{display:flex;justify-content:space-between;gap:10px;align-items:baseline;flex-wrap:wrap}
+.mtitle{font-weight:600}
+.tag{font-size:11px;padding:1px 6px;border-radius:4px;border:1px solid var(--line);color:var(--dim)}
+.tag.flag{border-color:var(--warn);color:var(--warn)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}
+.opt{border:1px solid var(--line);border-radius:8px;padding:8px;cursor:pointer;background:#12151d;transition:.12s}
+.opt:hover{border-color:var(--acc)}
+.opt.sel{border-color:var(--acc);background:#13233a}
+.opt .k{font-size:12px;color:var(--dim)}
+.opt .p{font-size:18px;font-weight:600}
+.opt .o{font-size:12px;color:var(--dim)}
+.row{display:flex;gap:14px;flex-wrap:wrap;margin-top:8px;font-size:12px;color:var(--dim)}
+.row b{color:var(--fg);font-weight:600}
+.pos{color:var(--ok)}.neg{color:var(--bad)}
+.intel{margin-top:8px;padding-top:8px;border-top:1px dashed var(--line);font-size:12.5px}
+.intel div{margin:3px 0}
+.src a{color:var(--acc);text-decoration:none;margin-right:8px}
+aside{position:sticky;top:12px}
+.ticket .leg{display:flex;justify-content:space-between;gap:8px;padding:5px 0;border-bottom:1px solid var(--line);font-size:13px}
+.ticket .leg:last-child{border-bottom:none}
+button{background:var(--acc);color:#fff;border:none;border-radius:6px;padding:7px 12px;cursor:pointer;font-size:13px}
+button.ghost{background:transparent;border:1px solid var(--line);color:var(--fg)}
+.presets button{display:block;width:100%;text-align:left;margin-bottom:6px;background:#12151d;border:1px solid var(--line);color:var(--fg)}
+.presets button:hover{border-color:var(--acc)}
+.small{font-size:12px;color:var(--dim)}
+</style></head><body>
+<header>
+  <h1>竞彩 8串1 选腿台</h1>
+  <span class="meta" id="meta"></span>
+</header>
+<div class="wrap">
+  <main id="list"></main>
+  <aside>
+    <div class="card">
+      <div class="mtitle">候选方案（点选载入）</div>
+      <div class="presets" id="presets"></div>
+      <div class="small">α=0 纯命中率，α=1 纯期望值。均为单式，每场只押一个结果。</div>
+    </div>
+    <div class="card ticket">
+      <div class="mtitle">我的 8串1 <span class="small" id="cnt"></span></div>
+      <div id="legs"></div>
+      <div class="row"><span>合计赔率 <b id="to"></b></span><span>命中率 <b id="th"></b></span><span>EV <b id="te"></b></span></div>
+      <div style="margin-top:10px;display:flex;gap:8px">
+        <button id="copy">复制方案</button><button class="ghost" id="clear">清空</button>
+      </div>
+    </div>
+  </aside>
+</div>
+<script>
+const D = {"businessDate": "2026-12-20", "generated": "2026-12-20 11:56:38", "weights": {"market": 1.0, "llm": 0.5, "injury": 0.0, "rest": 0.0, "form": 0.0}, "matches": [{"num": "周日001", "league": "澳超", "home": "阿德莱德", "away": "纽喷气机", "date": "2026-12-20", "time": "16:00", "official": {"H": 2.14, "D": 3.7, "A": 2.49}, "books": {}, "injuries_home": [], "injuries_away": [], "venue": null, "referee": null, "api_league": "", "api_country": "", "p_market": [0.4102032093180645, 0.23725266701098863, 0.35254412367094695], "p_model": [0.4102032093180645, 0.23725266701098857, 0.35254412367094695], "market_sd": null, "ev": {"H": -0.12216513205934199, "D": -0.12216513205934221, "A": -0.12216513205934199}, "contrib": {"market": 0.0, "injury": 0.0, "rest": 0.0, "form": 0.0, "llm": 0.5}, "llm_raw": [0.0, 0.0, 0.0], "raw_factors": {"injury_diff": 0.0, "rest_diff": 3.0, "form_diff": 1.0}, "divergence": 5.551115123125783e-17, "intel": {"direction": "", "confidence": "", "basis": "", "risk": "", "verify": "", "conflict": "", "sources": []}, "form_home": {"n": 5, "pts": 1, "gf": 5, "ga": 10, "last": "2026-12-15"}, "form_away": {"n": 5, "pts": 0, "gf": 7, "ga": 15, "last": "2026-12-12"}}, {"num": "周日002", "league": "荷甲", "home": "奈梅亨", "away": "海牙", "date": "2026-12-20", "time": "19:15", "official": {"H": 1.34, "D": 4.65, "A": 5.6}, "books": {}, "injuries_home": [], "injuries_away": [], "venue": null, "referee": null, "api_league": "", "api_country": "", "p_market": [0.6546825895663104, 0.18866121935889377, 0.15665619107479573], "p_model": [0.6546825895663104, 0.18866121935889377, 0.15665619107479575], "market_sd": null, "ev": {"H": -0.12272532998114394, "D": -0.12272532998114394, "A": -0.12272532998114383}, "contrib": {"market": 0.0, "injury": 0.0, "rest": -0.0, "form": 0.0, "llm": 0.5}, "llm_raw": [0.0, 0.0, 0.0], "raw_factors": {"injury_diff": 0.0, "rest_diff": -2.0, "form_diff": 9.0}, "divergence": 2.7755575615628914e-17, "intel": {"direction": "", "confidence": "", "basis": "", "risk": "", "verify": "", "conflict": "", "sources": []}, "form_home": {"n": 4, "pts": 9, "gf": 11, "ga": 8, "last": "2026-11-27"}, "form_away": {"n": 2, "pts": 0, "gf": 3, "ga": 5, "last": "2026-11-29"}}, {"num": "周日003", "league": "意甲", "home": "佛罗伦萨", "away": "博洛尼亚", "date": "2026-12-20", "time": "19:30", "official": {"H": 2.01, "D": 3.2, "A": 3.05}, "books": {}, "injuries_home": [], "injuries_away": [], "venue": null, "referee": null, "api_league": "", "api_country": "", "p_market": [0.43722701310337103, 0.2746332176055549, 0.28813976929107404], "p_model": [0.43722701310337103, 0.2746332176055549, 0.28813976929107404], "market_sd": null, "ev": {"H": -0.12117370366222435, "D": -0.12117370366222424, "A": -0.12117370366222424}, "contrib": {"market": 0.0, "injury": 0.0, "rest": 0.0, "form": -0.0, "llm": 0.5}, "llm_raw": [0.0, 0.0, 0.0], "raw_factors": {"injury_diff": 0.0, "rest_diff": 4.0, "form_diff": -4.0}, "divergence": 0.0, "intel": {"direction": "", "confidence": "", "basis": "", "risk": "", "verify": "", "conflict": "", "sources": []}, "form_home": {"n": 5, "pts": 6, "gf": 4, "ga": 7, "last": "2026-12-17"}, "form_away": {"n": 5, "pts": 10, "gf": 5, "ga": 4, "last": "2026-12-13"}}, {"num": "周日004", "league": "西甲", "home": "巴列卡诺", "away": "马拉加", "date": "2026-12-20", "time": "21:00", "official": {"H": 1.4, "D": 4.15, "A": 5.45}, "books": {}, "injuries_home": [], "injuries_away": [], "venue": null, "referee": null, "api_league": "", "api_country": "", "p_market": [0.6272620120640643, 0.2116064619011301, 0.1611315260348055], "p_model": [0.6272620120640644, 0.21160646190113014, 0.1611315260348055], "market_sd": null, "ev": {"H": -0.12183318311030988, "D": -0.12183318311030988, "A": -0.1218331831103101}, "contrib": {"market": 0.0, "injury": 0.0, "rest": -0.0, "form": 0.0, "llm": 0.5}, "llm_raw": [0.0, 0.0, 0.0], "raw_factors": {"injury_diff": 0.0, "rest_diff": -7.0, "form_diff": 6.0}, "divergence": 1.1102230246251565e-16, "intel": {"direction": "", "confidence": "", "basis": "", "risk": "", "verify": "", "conflict": "", "sources": []}, "form_home": {"n": 5, "pts": 9, "gf": 5, "ga": 5, "last": "2026-11-28"}, "form_away": {"n": 5, "pts": 3, "gf": 6, "ga": 16, "last": "2026-12-08"}}, {"num": "周日005", "league": "法国杯", "home": "里昂", "away": "南锡", "date": "2026-12-20", "time": "21:45", "official": {"H": 1.23, "D": 5.05, "A": 7.8}, "books": {}, "injuries_home": [], "injuries_away": [], "venue": null, "referee": null, "api_league": "", "api_country": "", "p_market": [0.7136451341141942, 0.17381851781395224, 0.11253634807185371], "p_model": [0.7136451341141941, 0.1738185178139522, 0.1125363480718537], "market_sd": null, "ev": {"H": -0.1222164850395413, "D": -0.12221648503954152, "A": -0.12221648503954119}, "contrib": {"market": 0.0, "injury": 0.0, "rest": 0.0, "form": 0.0, "llm": 0.5}, "llm_raw": [0.0, 0.0, 0.0], "raw_factors": {"injury_diff": 0.0, "rest_diff": 7.0, "form_diff": 4.0}, "divergence": 1.1102230246251565e-16, "intel": {"direction": "", "confidence": "", "basis": "", "risk": "", "verify": "", "conflict": "", "sources": []}, "form_home": {"n": 5, "pts": 7, "gf": 7, "ga": 9, "last": "2026-12-14"}, "form_away": {"n": 1, "pts": 3, "gf": 4, "ga": 1, "last": "2026-11-03"}}, {"num": "周日006", "league": "英超", "home": "桑德兰", "away": "水晶宫", "date": "2026-12-20", "time": "22:00", "official": {"H": 2.23, "D": 2.94, "A": 2.85}, "books": {}, "injuries_home": [], "injuries_away": [], "venue": null, "referee": null, "api_league": "", "api_country": "", "p_market": [0.39355211430342824, 0.29851061731178397, 0.3079372683847877], "p_model": [0.39355211430342824, 0.298510617311784, 0.3079372683847877], "market_sd": null, "ev": {"H": -0.12237878510335509, "D": -0.12237878510335498, "A": -0.12237878510335509}, "contrib": {"market": 0.0, "injury": 0.0, "rest": 0.0, "form": -0.0, "llm": 0.5}, "llm_raw": [0.0, 0.0, 0.0], "raw_factors": {"injury_diff": 0.0, "rest_diff": 0.0, "form_diff": -8.0}, "divergence": 5.551115123125783e-17, "intel": {"direction": "", "confidence": "", "basis": "", "risk": "", "verify": "", "conflict": "", "sources": []}, "form_home": {"n": 5, "pts": 4, "gf": 4, "ga": 8, "last": "2026-12-17"}, "form_away": {"n": 5, "pts": 12, "gf": 9, "ga": 8, "last": "2026-12-17"}}, {"num": "周日007", "league": "英超", "home": "诺丁汉", "away": "埃弗顿", "date": "2026-12-20", "time": "22:00", "official": {"H": 1.95, "D": 3.08, "A": 3.32}, "books": {}, "injuries_home": [], "injuries_away": [], "venue": null, "referee": null, "api_league": "", "api_country": "", "p_market": [0.45035585934747374, 0.28512789796349797, 0.26451624268902824], "p_model": [0.45035585934747374, 0.28512789796349797, 0.26451624268902824], "market_sd": null, "ev": {"H": -0.12180607427242618, "D": -0.12180607427242629, "A": -0.12180607427242629}, "contrib": {"market": 0.0, "injury": 0.0, "rest": 0.0, "form": 0.0, "llm": 0.5}, "llm_raw": [0.0, 0.0, 0.0], "raw_factors": {"injury_diff": 0.0, "rest_diff": 7.0, "form_diff": 7.0}, "divergence": 0.0, "intel": {"direction": "", "confidence": "", "basis": "", "risk": "", "verify": "", "conflict": "", "sources": []}, "form_home": {"n": 5, "pts": 12, "gf": 9, "ga": 8, "last": "2026-12-13"}, "form_away": {"n": 5, "pts": 5, "gf": 7, "ga": 10, "last": "2026-12-06"}}, {"num": "周日008", "league": "意甲", "home": "威尼斯", "away": "蒙扎", "date": "2026-12-20", "time": "22:00", "official": {"H": 2.04, "D": 3.22, "A": 2.95}, "books": {}, "injuries_home": [], "injuries_away": [], "venue": null, "referee": null, "api_league": "", "api_country": "", "p_market": [0.43009535538671906, 0.27248277173568536, 0.2974218728775956], "p_model": [0.430095355386719, 0.2724827717356853, 0.2974218728775956], "market_sd": null, "ev": {"H": -0.1226054750110932, "D": -0.12260547501109331, "A": -0.12260547501109298}, "contrib": {"market": 0.0, "injury": 0.0, "rest": -0.0, "form": 0.0, "llm": 0.5}, "llm_raw": [0.0, 0.0, 0.0], "raw_factors": {"injury_diff": 0.0, "rest_diff": -3.0, "form_diff": 1.0}, "divergence": 5.551115123125783e-17, "intel": {"direction": "", "confidence": "", "basis": "", "risk": "", "verify": "", "conflict": "", "sources": []}, "form_home": {"n": 5, "pts": 10, "gf": 4, "ga": 6, "last": "2026-12-12"}, "form_away": {"n": 5, "pts": 9, "gf": 8, "ga": 4, "last": "2026-12-15"}}, {"num": "周日009", "league": "意甲", "home": "都灵", "away": "卡利亚里", "date": "2026-12-20", "time": "22:00", "official": {"H": 1.84, "D": 3.1, "A": 3.66}, "books": {}, "injuries_home": [], "injuries_away": [], "venue": null, "referee": null, "api_league": "", "api_country": "", "p_market": [0.47703536772001814, 0.2831435730983334, 0.23982105918164845], "p_model": [0.4770353677200181, 0.28314357309833343, 0.23982105918164845], "market_sd": null, "ev": {"H": -0.12225492339516664, "D": -0.1222549233951663, "A": -0.12225492339516664}, "contrib": {"market": 0.0, "injury": 0.0, "rest": -0.0, "form": 0.0, "llm": 0.5}, "llm_raw": [0.0, 0.0, 0.0], "raw_factors": {"injury_diff": 0.0, "rest_diff": -6.0, "form_diff": 0.0}, "divergence": 5.551115123125783e-17, "intel": {"direction": "", "confidence": "", "basis": "", "risk": "", "verify": "", "conflict": "", "sources": []}, "form_home": {"n": 5, "pts": 4, "gf": 5, "ga": 10, "last": "2026-12-06"}, "form_away": {"n": 5, "pts": 4, "gf": 2, "ga": 6, "last": "2026-12-12"}}, {"num": "周日010", "league": "德甲", "home": "弗赖堡", "away": "斯图加特", "date": "2026-12-20", "time": "22:30", "official": {"H": 1.73, "D": 3.68, "A": 3.45}, "books": {}, "injuries_home": [], "injuries_away": [], "venue": null, "referee": null, "api_league": "", "api_country": "", "p_market": [0.5072130846274006, 0.23844528163190296, 0.2543416337406965], "p_model": [0.5072130846274006, 0.23844528163190296, 0.2543416337406965], "market_sd": null, "ev": {"H": -0.12252136359459709, "D": -0.12252136359459709, "A": -0.12252136359459698}, "contrib": {"market": 0.0, "injury": 0.0, "rest": 0.0, "form": 0.0, "llm": 0.5}, "llm_raw": [0.0, 0.0, 0.0], "raw_factors": {"injury_diff": 0.0, "rest_diff": 3.0, "form_diff": 7.0}, "divergence": 0.0, "intel": {"direction": "", "confidence": "", "basis": "", "risk": "", "verify": "", "conflict": "", "sources": []}, "form_home": {"n": 5, "pts": 11, "gf": 11, "ga": 6, "last": "2026-12-13"}, "form_away": {"n": 5, "pts": 4, "gf": 4, "ga": 10, "last": "2026-12-10"}}, {"num": "周日011", "league": "西甲", "home": "塞尔塔", "away": "马竞", "date": "2026-12-20", "time": "23:15", "official": {"H": 3.75, "D": 3.35, "A": 1.74}, "books": {}, "injuries_home": [], "injuries_away": [], "venue": null, "referee": null, "api_league": "", "api_country": "", "p_market": [0.233941364156282, 0.26187466136897236, 0.5041839744747457], "p_model": [0.233941364156282, 0.2618746613689723, 0.5041839744747457], "market_sd": null, "ev": {"H": -0.12271988441394255, "D": -0.12271988441394277, "A": -0.12271988441394244}, "contrib": {"market": 0.0, "injury": 0.0, "rest": 0.0, "form": 0.0, "llm": 0.5}, "llm_raw": [0.0, 0.0, 0.0], "raw_factors": {"injury_diff": 0.0, "rest_diff": 2.0, "form_diff": 0.0}, "divergence": 5.551115123125783e-17, "intel": {"direction": "", "confidence": "", "basis": "", "risk": "", "verify": "", "conflict": "", "sources": []}, "form_home": {"n": 5, "pts": 7, "gf": 4, "ga": 6, "last": "2026-12-15"}, "form_away": {"n": 5, "pts": 7, "gf": 12, "ga": 13, "last": "2026-12-13"}}, {"num": "周日012", "league": "英超", "home": "阿森纳", "away": "曼联", "date": "2026-12-21", "time": "00:30", "official": {"H": 1.24, "D": 5.0, "A": 7.5}, "books": {}, "injuries_home": [], "injuries_away": [], "venue": null, "referee": null, "api_league": "", "api_country": "", "p_market": [0.7075471698113207, 0.17547169811320754, 0.11698113207547169], "p_model": [0.7075471698113207, 0.17547169811320756, 0.11698113207547167], "market_sd": null, "ev": {"H": -0.12264150943396235, "D": -0.12264150943396213, "A": -0.12264150943396246}, "contrib": {"market": 0.0, "injury": 0.0, "rest": -0.0, "form": 0.0, "llm": 0.5}, "llm_raw": [0.0, 0.0, 0.0], "raw_factors": {"injury_diff": 0.0, "rest_diff": -1.0, "form_diff": 7.0}, "divergence": 2.7755575615628914e-17, "intel": {"direction": "", "confidence": "", "basis": "", "risk": "", "verify": "", "conflict": "", "sources": []}, "form_home": {"n": 5, "pts": 11, "gf": 9, "ga": 6, "last": "2026-12-13"}, "form_away": {"n": 5, "pts": 4, "gf": 6, "ga": 10, "last": "2026-12-14"}}, {"num": "周日013", "league": "德甲", "home": "柏林联合", "away": "霍芬海姆", "date": "2026-12-21", "time": "00:30", "official": {"H": 3.75, "D": 3.8, "A": 1.64}, "books": {}, "injuries_home": [], "injuries_away": [], "venue": null, "referee": null, "api_league": "", "api_country": "", "p_market": [0.23400420546710723, 0.23092520276359266, 0.5350705917693], "p_model": [0.23400420546710723, 0.23092520276359269, 0.5350705917693], "market_sd": null, "ev": {"H": -0.12248422949834792, "D": -0.12248422949834781, "A": -0.12248422949834792}, "contrib": {"market": 0.0, "injury": 0.0, "rest": -0.0, "form": -0.0, "llm": 0.5}, "llm_raw": [0.0, 0.0, 0.0], "raw_factors": {"injury_diff": 0.0, "rest_diff": -7.0, "form_diff": -11.0}, "divergence": 2.7755575615628914e-17, "intel": {"direction": "", "confidence": "", "basis": "", "risk": "", "verify": "", "conflict": "", "sources": []}, "form_home": {"n": 5, "pts": 1, "gf": 4, "ga": 12, "last": "2026-12-05"}, "form_away": {"n": 5, "pts": 12, "gf": 11, "ga": 8, "last": "2026-12-14"}}, {"num": "周日014", "league": "德甲", "home": "沙尔克04", "away": "门兴", "date": "2026-12-21", "time": "02:30", "official": {"H": 1.97, "D": 3.48, "A": 2.9}, "books": {}, "injuries_home": [], "injuries_away": [], "venue": null, "referee": null, "api_league": "", "api_country": "", "p_market": [0.44535449193754795, 0.2521115945738418, 0.3025339134886102], "p_model": [0.44535449193754795, 0.2521115945738418, 0.3025339134886102], "market_sd": null, "ev": {"H": -0.12265165088303054, "D": -0.12265165088303054, "A": -0.12265165088303043}, "contrib": {"market": 0.0, "injury": 0.0, "rest": -0.0, "form": -0.0, "llm": 0.5}, "llm_raw": [0.0, 0.0, 0.0], "raw_factors": {"injury_diff": 0.0, "rest_diff": -1.0, "form_diff": -1.0}, "divergence": 0.0, "intel": {"direction": "", "confidence": "", "basis": "", "risk": "", "verify": "", "conflict": "", "sources": []}, "form_home": {"n": 5, "pts": 4, "gf": 5, "ga": 12, "last": "2026-12-12"}, "form_away": {"n": 5, "pts": 5, "gf": 6, "ga": 9, "last": "2026-12-13"}}, {"num": "周日015", "league": "意甲", "home": "亚特兰大", "away": "那不勒斯", "date": "2026-12-21", "time": "03:45", "official": {"H": 2.33, "D": 3.38, "A": 2.42}, "books": {}, "injuries_home": [], "injuries_away": [], "venue": null, "referee": null, "api_league": "", "api_country": "", "p_market": [0.3770512962348343, 0.2599199763985692, 0.36302872736659664], "p_model": [0.37705129623483424, 0.2599199763985692, 0.3630287273665966], "market_sd": null, "ev": {"H": -0.1214704797728362, "D": -0.1214704797728362, "A": -0.12147047977283632}, "contrib": {"market": 0.0, "injury": 0.0, "rest": 0.0, "form": -0.0, "llm": 0.5}, "llm_raw": [0.0, 0.0, 0.0], "raw_factors": {"injury_diff": 0.0, "rest_diff": 1.0, "form_diff": -1.0}, "divergence": 5.551115123125783e-17, "intel": {"direction": "", "confidence": "", "basis": "", "risk": "", "verify": "", "conflict": "", "sources": []}, "form_home": {"n": 5, "pts": 10, "gf": 13, "ga": 7, "last": "2026-12-18"}, "form_away": {"n": 5, "pts": 11, "gf": 6, "ga": 5, "last": "2026-12-17"}}], "tickets_front": [{"variant": "base", "alpha": 0, "legs": [{"num": "周日005", "league": "法国杯", "home": "里昂", "away": "南锡", "pick": "H", "p": 0.7136451341141941, "o": 1.23}, {"num": "周日012", "league": "英超", "home": "阿森纳", "away": "曼联", "pick": "H", "p": 0.7075471698113207, "o": 1.24}, {"num": "周日002", "league": "荷甲", "home": "奈梅亨", "away": "海牙", "pick": "H", "p": 0.6546825895663104, "o": 1.34}, {"num": "周日004", "league": "西甲", "home": "巴列卡诺", "away": "马拉加", "pick": "H", "p": 0.6272620120640644, "o": 1.4}, {"num": "周日013", "league": "德甲", "home": "柏林联合", "away": "霍芬海姆", "pick": "A", "p": 0.5350705917693, "o": 1.64}, {"num": "周日010", "league": "德甲", "home": "弗赖堡", "away": "斯图加特", "pick": "H", "p": 0.5072130846274006, "o": 1.73}, {"num": "周日011", "league": "西甲", "home": "塞尔塔", "away": "马竞", "pick": "A", "p": 0.5041839744747457, "o": 1.74}, {"num": "周日009", "league": "意甲", "home": "都灵", "away": "卡利亚里", "pick": "H", "p": 0.4770353677200181, "o": 1.84}], "hit": 0.013535011615757098, "odds": 25.9906208078039, "ev": -0.6482166454656361}, {"variant": "nofav", "alpha": 0, "legs": [{"num": "周日004", "league": "西甲", "home": "巴列卡诺", "away": "马拉加", "pick": "H", "p": 0.6272620120640644, "o": 1.4}, {"num": "周日013", "league": "德甲", "home": "柏林联合", "away": "霍芬海姆", "pick": "A", "p": 0.5350705917693, "o": 1.64}, {"num": "周日010", "league": "德甲", "home": "弗赖堡", "away": "斯图加特", "pick": "H", "p": 0.5072130846274006, "o": 1.73}, {"num": "周日011", "league": "西甲", "home": "塞尔塔", "away": "马竞", "pick": "A", "p": 0.5041839744747457, "o": 1.74}, {"num": "周日009", "league": "意甲", "home": "都灵", "away": "卡利亚里", "pick": "H", "p": 0.4770353677200181, "o": 1.84}, {"num": "周日007", "league": "英超", "home": "诺丁汉", "away": "埃弗顿", "pick": "H", "p": 0.45035585934747374, "o": 1.95}, {"num": "周日014", "league": "德甲", "home": "沙尔克04", "away": "门兴", "pick": "H", "p": 0.44535449193754795, "o": 1.97}, {"num": "周日003", "league": "意甲", "home": "佛罗伦萨", "away": "博洛尼亚", "pick": "H", "p": 0.43722701310337103, "o": 2.01}], "hit": 0.003590531777435135, "odds": 98.1933220231891, "ev": -0.6474337569438182}], "tickets_all": [{"variant": "base", "alpha": 0, "legs": [{"num": "周日005", "league": "法国杯", "home": "里昂", "away": "南锡", "pick": "H", "p": 0.7136451341141941, "o": 1.23}, {"num": "周日012", "league": "英超", "home": "阿森纳", "away": "曼联", "pick": "H", "p": 0.7075471698113207, "o": 1.24}, {"num": "周日002", "league": "荷甲", "home": "奈梅亨", "away": "海牙", "pick": "H", "p": 0.6546825895663104, "o": 1.34}, {"num": "周日004", "league": "西甲", "home": "巴列卡诺", "away": "马拉加", "pick": "H", "p": 0.6272620120640644, "o": 1.4}, {"num": "周日013", "league": "德甲", "home": "柏林联合", "away": "霍芬海姆", "pick": "A", "p": 0.5350705917693, "o": 1.64}, {"num": "周日010", "league": "德甲", "home": "弗赖堡", "away": "斯图加特", "pick": "H", "p": 0.5072130846274006, "o": 1.73}, {"num": "周日011", "league": "西甲", "home": "塞尔塔", "away": "马竞", "pick": "A", "p": 0.5041839744747457, "o": 1.74}, {"num": "周日009", "league": "意甲", "home": "都灵", "away": "卡利亚里", "pick": "H", "p": 0.4770353677200181, "o": 1.84}], "hit": 0.013535011615757098, "odds": 25.9906208078039, "ev": -0.6482166454656361}, {"variant": "nofav", "alpha": 0, "legs": [{"num": "周日004", "league": "西甲", "home": "巴列卡诺", "away": "马拉加", "pick": "H", "p": 0.6272620120640644, "o": 1.4}, {"num": "周日013", "league": "德甲", "home": "柏林联合", "away": "霍芬海姆", "pick": "A", "p": 0.5350705917693, "o": 1.64}, {"num": "周日010", "league": "德甲", "home": "弗赖堡", "away": "斯图加特", "pick": "H", "p": 0.5072130846274006, "o": 1.73}, {"num": "周日011", "league": "西甲", "home": "塞尔塔", "away": "马竞", "pick": "A", "p": 0.5041839744747457, "o": 1.74}, {"num": "周日009", "league": "意甲", "home": "都灵", "away": "卡利亚里", "pick": "H", "p": 0.4770353677200181, "o": 1.84}, {"num": "周日007", "league": "英超", "home": "诺丁汉", "away": "埃弗顿", "pick": "H", "p": 0.45035585934747374, "o": 1.95}, {"num": "周日014", "league": "德甲", "home": "沙尔克04", "away": "门兴", "pick": "H", "p": 0.44535449193754795, "o": 1.97}, {"num": "周日003", "league": "意甲", "home": "佛罗伦萨", "away": "博洛尼亚", "pick": "H", "p": 0.43722701310337103, "o": 2.01}], "hit": 0.003590531777435135, "odds": 98.1933220231891, "ev": -0.6474337569438182}]};
+const CN = {H:"胜",D:"平",A:"负"};
+const sel = {};
+const pct = x => (x*100).toFixed(1)+"%";
+document.getElementById('meta').textContent =
+  `业务日 ${D.businessDate} · 生成于 ${D.generated} · ${D.matches.length} 场 · 权重 ${JSON.stringify(D.weights)}`;
+
+function card(m){
+  const el = document.createElement('div'); el.className='card';
+  const flag = m.divergence >= 0.05;
+  const market = m.p_market ? m.p_market.map(p=>pct(p)).join(' / ') : '-';
+  const sd = m.market_sd ? m.market_sd.map(x=>(x*100).toFixed(1)+'%').join(' / ') : '-';
+  const books = Object.keys(m.books||{}).length;
+  el.innerHTML = `
+    <div class="mhead">
+      <div class="mtitle">${m.num} ${m.league} · ${m.home} vs ${m.away}</div>
+      <div><span class="tag">${m.date} ${m.time}</span>
+        ${m.api_country?`<span class="tag">${m.api_country}·${m.api_league}</span>`:''}
+        ${flag?'<span class="tag flag">模型与市场分歧大</span>':''}</div>
+    </div>
+    <div class="row">
+      <span>市场去水 <b>${market}</b></span>
+      <span>公司离散 <b>${sd}</b></span>
+      <span>公司数 <b>${books}</b></span>
+      ${m.referee?`<span>裁判 <b>${m.referee}</b></span>`:''}
+    </div>
+    <div class="grid">
+      ${['H','D','A'].map((k,i)=>{
+        const p=m.p_model[i], o=m.official[k], ev=m.ev[k];
+        const evc = ev==null?'':(ev>=0?'pos':'neg');
+        return `<div class="opt" data-num="${m.num}" data-k="${k}">
+          <div class="k">${CN[k]}</div>
+          <div class="p">${pct(p)}</div>
+          <div class="o">官方 ${o??'-'} · EV <span class="${evc}">${ev==null?'-':(ev*100).toFixed(1)+'%'}</span></div>
+        </div>`}).join('')}
+    </div>
+    <div class="row">
+      <span>伤停 主 <b>${(m.injuries_home||[]).length}</b> / 客 <b>${(m.injuries_away||[]).length}</b></span>
+      ${m.form_home?`<span>主近况 <b>${m.form_home.n}场${m.form_home.pts}分</b></span>`:''}
+      ${m.form_away?`<span>客近况 <b>${m.form_away.n}场${m.form_away.pts}分</b></span>`:''}
+      <span>修正 <b>LLM ${m.llm_raw.map(x=>x.toFixed(2)).join('/')}</b></span>
+    </div>
+    ${(m.injuries_home||[]).length||(m.injuries_away||[]).length?`<div class="row"><span>主缺: ${(m.injuries_home||[]).map(x=>x.player+'('+x.reason+')').join('、')||'无'}</span></div>
+      <div class="row"><span>客缺: ${(m.injuries_away||[]).map(x=>x.player+'('+x.reason+')').join('、')||'无'}</span></div>`:''}
+    ${m.intel&&(m.intel.direction||m.intel.basis)?`<div class="intel">
+      ${m.intel.direction?`<div><b>方向：</b>${m.intel.direction} ${m.intel.confidence?`<span class="tag">信心 ${m.intel.confidence}</span>`:''}</div>`:''}
+      ${m.intel.basis?`<div><b>依据：</b>${m.intel.basis}</div>`:''}
+      ${m.intel.risk?`<div><b>风险：</b>${m.intel.risk}</div>`:''}
+      ${m.intel.verify?`<div><b>临场核验：</b>${m.intel.verify}</div>`:''}
+      ${m.intel.conflict?`<div style="color:var(--warn)"><b>数据冲突：</b>${m.intel.conflict}</div>`:''}
+      ${(m.intel.sources||[]).length?`<div class="src">${m.intel.sources.map(s=>`<a href="${s.url||s}" target="_blank" rel="noopener">${s.title||s}</a>`).join('')}</div>`:''}
+    </div>`:''}
+  `;
+  return el;
+}
+
+function render(){
+  const list=document.getElementById('list'); list.innerHTML='';
+  D.matches.forEach(m=>list.appendChild(card(m)));
+  document.querySelectorAll('.opt').forEach(o=>o.onclick=()=>{
+    const n=o.dataset.num,k=o.dataset.k;
+    if(sel[n]===k) delete sel[n]; else sel[n]=k;
+    renderTicket(); markSel();
+  });
+  markSel(); renderTicket();
+}
+function markSel(){document.querySelectorAll('.opt').forEach(o=>{
+  o.classList.toggle('sel', sel[o.dataset.num]===o.dataset.k);});}
+
+function renderTicket(){
+  const legs=document.getElementById('legs'); legs.innerHTML='';
+  const nums=Object.keys(sel);
+  let odds=1,hit=1;
+  nums.forEach(n=>{
+    const m=D.matches.find(x=>x.num===n); const i=['H','D','A'].indexOf(sel[n]);
+    const p=m.p_model[i], o=m.official[sel[n]];
+    odds*=o; hit*=p;
+    const d=document.createElement('div'); d.className='leg';
+    d.innerHTML=`<span>${n} ${m.home}vs${m.away} <b>${CN[sel[n]]}</b></span><span class="small">${pct(p)} × ${o}</span>`;
+    legs.appendChild(d);
+  });
+  document.getElementById('cnt').textContent=`(${nums.length}/8)`;
+  document.getElementById('to').textContent=nums.length?odds.toFixed(2):'-';
+  document.getElementById('th').textContent=nums.length?pct(hit):'-';
+  const ev=hit*odds-1; const te=document.getElementById('te');
+  te.textContent=nums.length?(ev*100).toFixed(1)+'%':'-'; te.className=ev>=0?'pos':'neg';
+  window._ticket={nums,sel,odds,hit,ev};
+}
+document.getElementById('clear').onclick=()=>{for(const k in sel)delete sel[k];renderTicket();markSel();};
+document.getElementById('copy').onclick=()=>{
+  const t=window._ticket||{};
+  const txt=(t.nums||[]).map(n=>{const m=D.matches.find(x=>x.num===n);
+    return `${n} ${m.home}vs${m.away} ${CN[t.sel[n]]}`;}).join('\n')
+    +`\n合计赔率 ${t.odds?.toFixed(2)} 命中率 ${pct(t.hit||0)} EV ${((t.ev||0)*100).toFixed(1)}%`;
+  navigator.clipboard.writeText(txt).then(()=>alert('已复制'));
+};
+
+const pres=document.getElementById('presets');
+(D.tickets_front||[]).forEach((t,i)=>{
+  const b=document.createElement('button');
+  b.innerHTML=`方案${i+1} · 命中率 ${pct(t.hit)} · 赔率 ${t.odds.toFixed(1)} · EV ${(t.ev*100).toFixed(1)}%<br>
+    <span class="small">${t.legs.map(l=>l.num+CN[l.pick]).join(' ')}</span>`;
+  b.onclick=()=>{for(const k in sel)delete sel[k];
+    t.legs.forEach(l=>sel[l.num]=l.pick); renderTicket(); markSel();};
+  pres.appendChild(b);
+});
+render();
+</script></body></html>
