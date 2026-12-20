@@ -1,0 +1,349 @@
+{
+ "jingcai": {
+  "n": 2015,
+  "plain_draw": {
+   "n_draw": 500,
+   "rate": 0.2481
+  },
+  "hcap_draw": {
+   "n_draw": 497,
+   "rate": 0.2467
+  },
+  "either_draw_or_hcap_draw": 0.4948,
+  "goalLine_dist": {
+   "-1": 1257,
+   "1": 680,
+   "-2": 53,
+   "2": 25
+  },
+  "by_line": {
+   "2": {
+    "n": 25,
+    "hcap_draw": 0.2,
+    "plain_draw": 0.04
+   },
+   "1": {
+    "n": 680,
+    "hcap_draw": 0.2441,
+    "plain_draw": 0.2471
+   },
+   "-1": {
+    "n": 1257,
+    "hcap_draw": 0.2498,
+    "plain_draw": 0.2601
+   },
+   "-2": {
+    "n": 53,
+    "hcap_draw": 0.2264,
+    "plain_draw": 0.0755
+   }
+  },
+  "by_fav_prob": [
+   {
+    "fav_p": "0-40%",
+    "n": 264,
+    "plain_draw_rate": 0.3068,
+    "hcap_draw_rate": 0.2538,
+    "implied_draw": 0.2934,
+    "draw_roi": -0.0678
+   },
+   {
+    "fav_p": "40-45%",
+    "n": 333,
+    "plain_draw_rate": 0.2763,
+    "hcap_draw_rate": 0.2613,
+    "implied_draw": 0.2798,
+    "draw_roi": -0.1365
+   },
+   {
+    "fav_p": "45-50%",
+    "n": 289,
+    "plain_draw_rate": 0.2976,
+    "hcap_draw_rate": 0.2388,
+    "implied_draw": 0.2629,
+    "draw_roi": -0.0061
+   },
+   {
+    "fav_p": "50-55%",
+    "n": 255,
+    "plain_draw_rate": 0.3255,
+    "hcap_draw_rate": 0.2471,
+    "implied_draw": 0.2464,
+    "draw_roi": 0.162
+   },
+   {
+    "fav_p": "55-60%",
+    "n": 230,
+    "plain_draw_rate": 0.2174,
+    "hcap_draw_rate": 0.2435,
+    "implied_draw": 0.2323,
+    "draw_roi": -0.1782
+   },
+   {
+    "fav_p": "60-70%",
+    "n": 408,
+    "plain_draw_rate": 0.2034,
+    "hcap_draw_rate": 0.2377,
+    "implied_draw": 0.2011,
+    "draw_roi": -0.11
+   },
+   {
+    "fav_p": "70-101%",
+    "n": 236,
+    "plain_draw_rate": 0.1059,
+    "hcap_draw_rate": 0.2458,
+    "implied_draw": 0.1559,
+    "draw_roi": -0.4175
+   }
+  ],
+  "by_implied_draw": [
+   {
+    "implied_draw": "0-22%",
+    "n": 669,
+    "actual_draw": 0.1689,
+    "avg_oddsD": 4.92,
+    "draw_roi": -0.2136,
+    "t": -3.13
+   },
+   {
+    "implied_draw": "22-25%",
+    "n": 474,
+    "actual_draw": 0.2595,
+    "avg_oddsD": 3.75,
+    "draw_roi": -0.0345,
+    "t": -0.46
+   },
+   {
+    "implied_draw": "25-28%",
+    "n": 458,
+    "actual_draw": 0.2773,
+    "avg_oddsD": 3.34,
+    "draw_roi": -0.0723,
+    "t": -1.03
+   },
+   {
+    "implied_draw": "28-31%",
+    "n": 280,
+    "actual_draw": 0.325,
+    "avg_oddsD": 3.02,
+    "draw_roi": -0.0227,
+    "t": -0.27
+   },
+   {
+    "implied_draw": "31-101%",
+    "n": 134,
+    "actual_draw": 0.3433,
+    "avg_oddsD": 2.72,
+    "draw_roi": -0.0711,
+    "t": -0.64
+   }
+  ],
+  "draw_bet_all": {
+   "n": 2015,
+   "hit": 0.2481,
+   "roi": -0.1033,
+   "t": -2.9
+  },
+  "hcap_draw_rate_by_fav": [
+   {
+    "fav_p": "0-40%",
+    "n": 264,
+    "plain_draw_rate": 0.3068,
+    "hcap_draw_rate": 0.2538,
+    "implied_draw": 0.2934,
+    "draw_roi": -0.0678
+   },
+   {
+    "fav_p": "40-45%",
+    "n": 333,
+    "plain_draw_rate": 0.2763,
+    "hcap_draw_rate": 0.2613,
+    "implied_draw": 0.2798,
+    "draw_roi": -0.1365
+   },
+   {
+    "fav_p": "45-50%",
+    "n": 289,
+    "plain_draw_rate": 0.2976,
+    "hcap_draw_rate": 0.2388,
+    "implied_draw": 0.2629,
+    "draw_roi": -0.0061
+   },
+   {
+    "fav_p": "50-55%",
+    "n": 255,
+    "plain_draw_rate": 0.3255,
+    "hcap_draw_rate": 0.2471,
+    "implied_draw": 0.2464,
+    "draw_roi": 0.162
+   },
+   {
+    "fav_p": "55-60%",
+    "n": 230,
+    "plain_draw_rate": 0.2174,
+    "hcap_draw_rate": 0.2435,
+    "implied_draw": 0.2323,
+    "draw_roi": -0.1782
+   },
+   {
+    "fav_p": "60-70%",
+    "n": 408,
+    "plain_draw_rate": 0.2034,
+    "hcap_draw_rate": 0.2377,
+    "implied_draw": 0.2011,
+    "draw_roi": -0.11
+   },
+   {
+    "fav_p": "70-101%",
+    "n": 236,
+    "plain_draw_rate": 0.1059,
+    "hcap_draw_rate": 0.2458,
+    "implied_draw": 0.1559,
+    "draw_roi": -0.4175
+   }
+  ]
+ },
+ "fd": {
+  "n": 2770,
+  "draw_rate": 0.2527,
+  "draw_bet_all": {
+   "n": 2770,
+   "hit": 0.2527,
+   "roi": -0.0643,
+   "t": -2.04
+  },
+  "draw_by_implied": [
+   {
+    "implied_draw": "0-22%",
+    "n": 549,
+    "actual_draw": 0.1475,
+    "avg_oddsD": 5.48,
+    "draw_roi": -0.2198
+   },
+   {
+    "implied_draw": "22-25%",
+    "n": 528,
+    "actual_draw": 0.2633,
+    "avg_oddsD": 3.93,
+    "draw_roi": 0.0389
+   },
+   {
+    "implied_draw": "25-28%",
+    "n": 1074,
+    "actual_draw": 0.2598,
+    "avg_oddsD": 3.51,
+    "draw_roi": -0.0886
+   },
+   {
+    "implied_draw": "28-31%",
+    "n": 574,
+    "actual_draw": 0.3293,
+    "avg_oddsD": 3.18,
+    "draw_roi": 0.0478
+   },
+   {
+    "implied_draw": "31-101%",
+    "n": 45,
+    "actual_draw": 0.2667,
+    "avg_oddsD": 2.92,
+    "draw_roi": -0.2282
+   }
+  ],
+  "fav_margin_by_prob": [
+   {
+    "fav_p": "0-40%",
+    "n": 525,
+    "fav_win_by_1": 0.1886,
+    "fav_win_by_2": 0.101,
+    "home_win_by_1": 0.1581,
+    "away_win_by_1": 0.2019
+   },
+   {
+    "fav_p": "40-45%",
+    "n": 588,
+    "fav_win_by_1": 0.2194,
+    "fav_win_by_2": 0.131,
+    "home_win_by_1": 0.2092,
+    "away_win_by_1": 0.2041
+   },
+   {
+    "fav_p": "45-50%",
+    "n": 482,
+    "fav_win_by_1": 0.2261,
+    "fav_win_by_2": 0.1328,
+    "home_win_by_1": 0.2158,
+    "away_win_by_1": 0.1618
+   },
+   {
+    "fav_p": "50-55%",
+    "n": 349,
+    "fav_win_by_1": 0.2407,
+    "fav_win_by_2": 0.1318,
+    "home_win_by_1": 0.235,
+    "away_win_by_1": 0.1318
+   },
+   {
+    "fav_p": "55-60%",
+    "n": 274,
+    "fav_win_by_1": 0.2336,
+    "fav_win_by_2": 0.1898,
+    "home_win_by_1": 0.208,
+    "away_win_by_1": 0.1533
+   },
+   {
+    "fav_p": "60-70%",
+    "n": 336,
+    "fav_win_by_1": 0.2738,
+    "fav_win_by_2": 0.1845,
+    "home_win_by_1": 0.2113,
+    "away_win_by_1": 0.1399
+   },
+   {
+    "fav_p": "70-101%",
+    "n": 216,
+    "fav_win_by_1": 0.2824,
+    "fav_win_by_2": 0.1481,
+    "home_win_by_1": 0.2269,
+    "away_win_by_1": 0.0972
+   }
+  ],
+  "fav_win_by_1_all": 0.2303,
+  "fav_win_by_2_all": 0.1394,
+  "home_by_1_all": 0.2054,
+  "away_by_1_all": 0.1661
+ },
+ "jingcai_hhad_snapshot": {
+  "n_rows": 74,
+  "mean_oddsD": 3.7,
+  "median_oddsD": 3.69,
+  "mean_pD_raw_implied": 0.2716,
+  "mean_pD_devig": 0.2384,
+  "by_line": {
+   "+1": {
+    "n": 17,
+    "mean_oddsD": 3.72,
+    "mean_pD_devig": 0.2379
+   },
+   "+2": {
+    "n": 1,
+    "mean_oddsD": 4.24,
+    "mean_pD_devig": 0.207
+   },
+   "-1": {
+    "n": 51,
+    "mean_oddsD": 3.66,
+    "mean_pD_devig": 0.2408
+   },
+   "-2": {
+    "n": 4,
+    "mean_oddsD": 3.89,
+    "mean_pD_devig": 0.2259
+   },
+   "-3": {
+    "n": 1,
+    "mean_oddsD": 4.26,
+    "mean_pD_devig": 0.2059
+   }
+  }
+ }
+}
