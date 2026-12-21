@@ -16,7 +16,11 @@
           "pick": "A",
           "pick_label": "客胜",
           "odds": 3.32,
-          "p_official_devig": 0.2645
+          "p_official_devig": 0.2645,
+          "actual_score": "2:1",
+          "actual_label": "H",
+          "actual_label_cn": "主胜",
+          "hit": false
         },
         {
           "num": "周日008",
@@ -24,7 +28,11 @@
           "pick": "A",
           "pick_label": "客胜",
           "odds": 2.95,
-          "p_official_devig": 0.2974
+          "p_official_devig": 0.2974,
+          "actual_score": "1:2",
+          "actual_label": "A",
+          "actual_label_cn": "客胜",
+          "hit": true
         },
         {
           "num": "周日009",
@@ -32,7 +40,11 @@
           "pick": "D",
           "pick_label": "平",
           "odds": 3.1,
-          "p_official_devig": 0.2831
+          "p_official_devig": 0.2831,
+          "actual_score": "1:0",
+          "actual_label": "H",
+          "actual_label_cn": "主胜",
+          "hit": false
         },
         {
           "num": "周日010",
@@ -40,7 +52,11 @@
           "pick": "H",
           "pick_label": "主胜",
           "odds": 1.73,
-          "p_official_devig": 0.5072
+          "p_official_devig": 0.5072,
+          "actual_score": "2:1",
+          "actual_label": "H",
+          "actual_label_cn": "主胜",
+          "hit": true
         },
         {
           "num": "周日011",
@@ -48,7 +64,11 @@
           "pick": "A",
           "pick_label": "客胜",
           "odds": 1.74,
-          "p_official_devig": 0.5042
+          "p_official_devig": 0.5042,
+          "actual_score": "0:2",
+          "actual_label": "A",
+          "actual_label_cn": "客胜",
+          "hit": true
         },
         {
           "num": "周日012",
@@ -56,7 +76,11 @@
           "pick": "A",
           "pick_label": "客胜",
           "odds": 7.5,
-          "p_official_devig": 0.117
+          "p_official_devig": 0.117,
+          "actual_score": "3:2",
+          "actual_label": "H",
+          "actual_label_cn": "主胜",
+          "hit": false
         },
         {
           "num": "周日013",
@@ -64,7 +88,11 @@
           "pick": "A",
           "pick_label": "客胜",
           "odds": 1.64,
-          "p_official_devig": 0.5351
+          "p_official_devig": 0.5351,
+          "actual_score": "1:5",
+          "actual_label": "A",
+          "actual_label_cn": "客胜",
+          "hit": true
         },
         {
           "num": "周日014",
@@ -72,7 +100,11 @@
           "pick": "A",
           "pick_label": "客胜",
           "odds": 2.9,
-          "p_official_devig": 0.3025
+          "p_official_devig": 0.3025,
+          "actual_score": "2:1",
+          "actual_label": "H",
+          "actual_label_cn": "主胜",
+          "hit": false
         },
         {
           "num": "周日015",
@@ -80,7 +112,11 @@
           "pick": "H",
           "pick_label": "主胜",
           "odds": 2.33,
-          "p_official_devig": 0.3771
+          "p_official_devig": 0.3771,
+          "actual_score": "2:2",
+          "actual_label": "D",
+          "actual_label_cn": "平",
+          "hit": false
         }
       ],
       "n_legs": 9,
@@ -89,7 +125,15 @@
       "hit_prob_pct": 0.0041,
       "potential_payout_yuan": 15191.69,
       "ev": -0.691,
-      "note": "用户自选方案；全部为胜平负盘"
+      "note": "用户自选方案；全部为胜平负盘",
+      "settlement": {
+        "hits": 4,
+        "n_legs": 9,
+        "won": false,
+        "stake_yuan": 2.0,
+        "payout_yuan": 0.0,
+        "profit_yuan": -2.0
+      }
     },
     {
       "id": "agent_B_8leg",
@@ -103,7 +147,11 @@
           "pick": "H",
           "pick_label": "主胜",
           "odds": 1.4,
-          "p_official_devig": 0.6273
+          "p_official_devig": 0.6273,
+          "actual_score": "3:2",
+          "actual_label": "H",
+          "actual_label_cn": "主胜",
+          "hit": true
         },
         {
           "num": "周日005",
@@ -111,7 +159,11 @@
           "pick": "H",
           "pick_label": "主胜",
           "odds": 1.23,
-          "p_official_devig": 0.7136
+          "p_official_devig": 0.7136,
+          "actual_score": "2:2",
+          "actual_label": "D",
+          "actual_label_cn": "平",
+          "hit": false
         },
         {
           "num": "周日008",
@@ -119,7 +171,11 @@
           "pick": "H",
           "pick_label": "主胜",
           "odds": 2.04,
-          "p_official_devig": 0.4301
+          "p_official_devig": 0.4301,
+          "actual_score": "1:2",
+          "actual_label": "A",
+          "actual_label_cn": "客胜",
+          "hit": false
         },
         {
           "num": "周日009",
@@ -127,7 +183,11 @@
           "pick": "H",
           "pick_label": "主胜",
           "odds": 1.84,
-          "p_official_devig": 0.477
+          "p_official_devig": 0.477,
+          "actual_score": "1:0",
+          "actual_label": "H",
+          "actual_label_cn": "主胜",
+          "hit": true
         },
         {
           "num": "周日010",
@@ -135,7 +195,11 @@
           "pick": "H",
           "pick_label": "主胜",
           "odds": 1.73,
-          "p_official_devig": 0.5072
+          "p_official_devig": 0.5072,
+          "actual_score": "2:1",
+          "actual_label": "H",
+          "actual_label_cn": "主胜",
+          "hit": true
         },
         {
           "num": "周日012",
@@ -143,7 +207,11 @@
           "pick": "H",
           "pick_label": "主胜",
           "odds": 1.24,
-          "p_official_devig": 0.7075
+          "p_official_devig": 0.7075,
+          "actual_score": "3:2",
+          "actual_label": "H",
+          "actual_label_cn": "主胜",
+          "hit": true
         },
         {
           "num": "周日013",
@@ -151,7 +219,11 @@
           "pick": "A",
           "pick_label": "客胜",
           "odds": 1.64,
-          "p_official_devig": 0.5351
+          "p_official_devig": 0.5351,
+          "actual_score": "1:5",
+          "actual_label": "A",
+          "actual_label_cn": "客胜",
+          "hit": true
         },
         {
           "num": "周日014",
@@ -159,7 +231,11 @@
           "pick": "H",
           "pick_label": "主胜",
           "odds": 1.97,
-          "p_official_devig": 0.4454
+          "p_official_devig": 0.4454,
+          "actual_score": "2:1",
+          "actual_label": "H",
+          "actual_label_cn": "主胜",
+          "hit": true
         }
       ],
       "n_legs": 8,
@@ -168,7 +244,16 @@
       "hit_prob_pct": 0.7854,
       "potential_payout_yuan": 89.6,
       "ev": -0.6481,
-      "note": "推荐方案B：剔除情报标谨慎的 007/011，由 008/014 替补；概率未改"
+      "note": "推荐方案B：剔除情报标谨慎的 007/011，由 008/014 替补；概率未改",
+      "settlement": {
+        "hits": 6,
+        "n_legs": 8,
+        "won": false,
+        "stake_yuan": 2.0,
+        "payout_yuan": 0.0,
+        "profit_yuan": -2.0
+      }
     }
-  ]
+  ],
+  "settled_at": "2026-12-21T08:48:42+08:00"
 }
