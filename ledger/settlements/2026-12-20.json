@@ -1,16 +1,13 @@
 {
  "bday": "2026-12-20",
- "settled_at": "2026-12-21T08:48:36+08:00",
+ "settled_at": "2026-12-21T09:48:24",
  "pred_file": "2026-12-20_25c5a9cd6941.json",
  "pred_sha256": "25c5a9cd6941f8c492bc0ee6a2f067ff0cf14fbc743232b342f6b97dd2b9c5d4",
  "model_version": "v0-market-only",
  "n_predicted": 15,
  "n_settled": 15,
  "anomalies": [],
- "results_source": "001-003 官方赛果接口；004-015 官方接口暂未开奖，按官网/主流媒体比分人工核对录入（待官方接口更新后复核）",
- "score_notes": {
-  "周日005": "90分钟2:2（点球4-1晋级），竞彩按90分钟计平"
- },
+ "results_overrides": null,
  "metrics": {
   "brier_final": 0.5381743702927444,
   "brier_market": 0.5381743702927444,
@@ -48,8 +45,7 @@
    "hit_final": false,
    "hit_market": false,
    "divergence": 5.551115123125783e-17,
-   "intel_flags": [],
-   "score_source": "sporttery"
+   "intel_flags": []
   },
   {
    "num": "周日002",
@@ -79,8 +75,7 @@
    "hit_final": true,
    "hit_market": true,
    "divergence": 2.7755575615628914e-17,
-   "intel_flags": [],
-   "score_source": "sporttery"
+   "intel_flags": []
   },
   {
    "num": "周日003",
@@ -110,8 +105,7 @@
    "hit_final": false,
    "hit_market": false,
    "divergence": 0.0,
-   "intel_flags": [],
-   "score_source": "sporttery"
+   "intel_flags": []
   },
   {
    "num": "周日004",
@@ -141,8 +135,7 @@
    "hit_final": true,
    "hit_market": true,
    "divergence": 1.1102230246251565e-16,
-   "intel_flags": [],
-   "score_source": "web"
+   "intel_flags": []
   },
   {
    "num": "周日005",
@@ -172,8 +165,7 @@
    "hit_final": false,
    "hit_market": false,
    "divergence": 1.1102230246251565e-16,
-   "intel_flags": [],
-   "score_source": "web"
+   "intel_flags": []
   },
   {
    "num": "周日006",
@@ -203,8 +195,7 @@
    "hit_final": false,
    "hit_market": false,
    "divergence": 5.551115123125783e-17,
-   "intel_flags": [],
-   "score_source": "web"
+   "intel_flags": []
   },
   {
    "num": "周日007",
@@ -234,8 +225,7 @@
    "hit_final": true,
    "hit_market": true,
    "divergence": 0.0,
-   "intel_flags": [],
-   "score_source": "web"
+   "intel_flags": []
   },
   {
    "num": "周日008",
@@ -265,8 +255,7 @@
    "hit_final": false,
    "hit_market": false,
    "divergence": 5.551115123125783e-17,
-   "intel_flags": [],
-   "score_source": "web"
+   "intel_flags": []
   },
   {
    "num": "周日009",
@@ -296,8 +285,7 @@
    "hit_final": true,
    "hit_market": true,
    "divergence": 5.551115123125783e-17,
-   "intel_flags": [],
-   "score_source": "web"
+   "intel_flags": []
   },
   {
    "num": "周日010",
@@ -327,8 +315,7 @@
    "hit_final": true,
    "hit_market": true,
    "divergence": 0.0,
-   "intel_flags": [],
-   "score_source": "web"
+   "intel_flags": []
   },
   {
    "num": "周日011",
@@ -358,8 +345,7 @@
    "hit_final": true,
    "hit_market": true,
    "divergence": 5.551115123125783e-17,
-   "intel_flags": [],
-   "score_source": "web"
+   "intel_flags": []
   },
   {
    "num": "周日012",
@@ -389,8 +375,7 @@
    "hit_final": true,
    "hit_market": true,
    "divergence": 2.7755575615628914e-17,
-   "intel_flags": [],
-   "score_source": "web"
+   "intel_flags": []
   },
   {
    "num": "周日013",
@@ -420,8 +405,7 @@
    "hit_final": true,
    "hit_market": true,
    "divergence": 2.7755575615628914e-17,
-   "intel_flags": [],
-   "score_source": "web"
+   "intel_flags": []
   },
   {
    "num": "周日014",
@@ -451,8 +435,7 @@
    "hit_final": true,
    "hit_market": true,
    "divergence": 0.0,
-   "intel_flags": [],
-   "score_source": "web"
+   "intel_flags": []
   },
   {
    "num": "周日015",
@@ -482,8 +465,7 @@
    "hit_final": false,
    "hit_market": false,
    "divergence": 5.551115123125783e-17,
-   "intel_flags": [],
-   "score_source": "web"
+   "intel_flags": []
   }
  ]
 }

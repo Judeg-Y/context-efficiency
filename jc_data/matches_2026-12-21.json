@@ -1,0 +1,158 @@
+[
+ {
+  "num": "周一001",
+  "league": "澳超",
+  "home": "麦克阿瑟",
+  "away": "中央海岸",
+  "date": "2026-12-21",
+  "time": "16:00",
+  "businessDate": "2026-12-21",
+  "official": {
+   "H": 1.6,
+   "D": 3.78,
+   "A": 4.0
+  },
+  "hhad": {
+   "H": 2.81,
+   "D": 3.5,
+   "A": 2.01,
+   "line": "-1"
+  },
+  "fixture_id": null,
+  "api_league": "",
+  "api_country": "",
+  "api_home": "麦克阿瑟",
+  "api_away": "中央海岸",
+  "venue": null,
+  "referee": null,
+  "match_score": null,
+  "books": {},
+  "per_book": {},
+  "market": [
+   0.5484619849100406,
+   0.23215322112594314,
+   0.21938479396401622
+  ],
+  "market_sd": null,
+  "market_source": "official_devig_fallback",
+  "injuries_home": [],
+  "injuries_away": []
+ },
+ {
+  "num": "周一003",
+  "league": "英超",
+  "home": "切尔西",
+  "away": "维拉",
+  "date": "2026-12-22",
+  "time": "04:00",
+  "businessDate": "2026-12-21",
+  "official": {
+   "H": 1.84,
+   "D": 3.6,
+   "A": 3.15
+  },
+  "hhad": {
+   "H": 3.35,
+   "D": 3.85,
+   "A": 1.72,
+   "line": "-1"
+  },
+  "fixture_id": null,
+  "api_league": "",
+  "api_country": "",
+  "api_home": "切尔西",
+  "api_away": "维拉",
+  "venue": null,
+  "referee": null,
+  "match_score": null,
+  "books": {},
+  "per_book": {},
+  "market": [
+   0.4772727272727273,
+   0.24393939393939398,
+   0.2787878787878788
+  ],
+  "market_sd": null,
+  "market_source": "official_devig_fallback",
+  "injuries_home": [],
+  "injuries_away": []
+ },
+ {
+  "num": "周一004",
+  "league": "西甲",
+  "home": "毕尔巴鄂",
+  "away": "贝蒂斯",
+  "date": "2026-12-22",
+  "time": "04:00",
+  "businessDate": "2026-12-21",
+  "official": {
+   "H": 1.87,
+   "D": 3.3,
+   "A": 3.32
+  },
+  "hhad": {
+   "H": 3.65,
+   "D": 3.61,
+   "A": 1.7,
+   "line": "-1"
+  },
+  "fixture_id": null,
+  "api_league": "",
+  "api_country": "",
+  "api_home": "毕尔巴鄂",
+  "api_away": "贝蒂斯",
+  "venue": null,
+  "referee": null,
+  "match_score": null,
+  "books": {},
+  "per_book": {},
+  "market": [
+   0.46950127274441406,
+   0.2660507212218347,
+   0.26444800603375135
+  ],
+  "market_sd": null,
+  "market_source": "official_devig_fallback",
+  "injuries_home": [],
+  "injuries_away": []
+ },
+ {
+  "num": "周一005",
+  "league": "葡超",
+  "home": "法马利康",
+  "away": "波尔图",
+  "date": "2026-12-22",
+  "time": "04:45",
+  "businessDate": "2026-12-21",
+  "official": {
+   "H": 7.3,
+   "D": 4.4,
+   "A": 1.29
+  },
+  "hhad": {
+   "H": 2.8,
+   "D": 3.45,
+   "A": 2.03,
+   "line": "+1"
+  },
+  "fixture_id": null,
+  "api_league": "",
+  "api_country": "",
+  "api_home": "法马利康",
+  "api_away": "波尔图",
+  "venue": null,
+  "referee": null,
+  "match_score": null,
+  "books": {},
+  "per_book": {},
+  "market": [
+   0.1202211255374579,
+   0.19945777645987334,
+   0.6803210980026687
+  ],
+  "market_sd": null,
+  "market_source": "official_devig_fallback",
+  "injuries_home": [],
+  "injuries_away": []
+ }
+]

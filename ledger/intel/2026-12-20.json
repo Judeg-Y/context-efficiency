@@ -21,7 +21,7 @@
    "category": "injury",
    "claim": "里昂9人伤缺：Ouédraogo、Mata、Morton、Bidstrup、Sulc、Openda、Gomes Rodriguez、Descamps、Nuamah",
    "affects": "H",
-   "direction": "neutral",
+   "direction": "against_favorite",
    "position": "多人",
    "source": "https://www.butfootballclub.fr/1723042-ol-le-groupe-de-carlos-vicens-pour-nancy-avec-10-absents/",
    "source_date": "2026-12-20",
@@ -31,14 +31,15 @@
    "added_at": "2026-12-20T11:57:44",
    "note": "",
    "direction_original": "against_favorite",
-   "retag_note": "按 12-18 复盘逻辑降级 neutral：杯赛对低级别南锡（热门71.4%），轮换/伤缺已被赔率定价，且对手也有伤"
+   "retag_reverted": true,
+   "retag_status": "reverted_after_2026-12-20_review"
   },
   {
    "num": "周日005",
    "category": "rotation",
    "claim": "里昂中卫尼亚哈特（Niakhaté）被安排轮休、已提前休假，未入法国杯名单",
    "affects": "H",
-   "direction": "neutral",
+   "direction": "against_favorite",
    "position": "中卫",
    "source": "https://www.olympique-et-lyonnais.com/lol-devra-faire-sans-nuamah-ni-niakhate-contre-nancy,417349.html",
    "source_date": "2026-12-20",
@@ -48,7 +49,8 @@
    "added_at": "2026-12-20T11:57:44",
    "note": "",
    "direction_original": "against_favorite",
-   "retag_note": "按 12-18 复盘逻辑降级 neutral：杯赛对低级别南锡（热门71.4%），轮换/伤缺已被赔率定价，且对手也有伤"
+   "retag_reverted": true,
+   "retag_status": "reverted_after_2026-12-20_review"
   },
   {
    "num": "周日005",
@@ -70,7 +72,7 @@
    "category": "injury",
    "claim": "桑德兰伤6疑3停1：扎卡、伊西多尔、塔勒比、萨迪基、巴拉德、布朗、蒙德尔等缺阵",
    "affects": "H",
-   "direction": "neutral",
+   "direction": "against_favorite",
    "position": "多人",
    "source": "http://sports.sina.com.cn/l/2026-12-19/doc-inkermpr0969816.shtml",
    "source_date": "2026-12-19",
@@ -80,7 +82,8 @@
    "added_at": "2026-12-20T11:57:44",
    "note": "",
    "direction_original": "against_favorite",
-   "retag_note": "按 12-18 复盘逻辑降级 neutral：双方均有核心伤缺（水晶宫 Ahanor/Timber/Doucouré 等），对冲"
+   "retag_reverted": true,
+   "retag_status": "reverted_after_2026-12-20_review"
   },
   {
    "num": "周日006",
@@ -133,7 +136,7 @@
    "category": "injury",
    "claim": "都灵：科穆佐停赛、贝尔加利肩伤缺阵、卡恰马尼回归",
    "affects": "H",
-   "direction": "neutral",
+   "direction": "against_favorite",
    "position": "后卫",
    "source": "https://m.dongqiudi.com/xinwen/472336",
    "source_date": "2026-12-20",
@@ -143,7 +146,8 @@
    "added_at": "2026-12-20T11:57:44",
    "note": "",
    "direction_original": "against_favorite",
-   "retag_note": "按 12-18 复盘逻辑降级 neutral：卡利亚里同样多人缺阵+门迪停赛，对冲"
+   "retag_reverted": true,
+   "retag_status": "reverted_after_2026-12-20_review"
   },
   {
    "num": "周日009",
@@ -165,7 +169,7 @@
    "category": "injury",
    "claim": "弗赖堡：Muslija、Scherhant伤缺",
    "affects": "H",
-   "direction": "neutral",
+   "direction": "against_favorite",
    "position": "多人",
    "source": "https://www.fotmob.com/en-GB/matches/freiburg-vs-vfb-stuttgart/2vapn0",
    "source_date": "2026-12-20",
@@ -175,7 +179,8 @@
    "added_at": "2026-12-20T11:57:45",
    "note": "",
    "direction_original": "against_favorite",
-   "retag_note": "按 12-18 复盘逻辑降级 neutral：Muslija/Scherhant 非核心主力"
+   "retag_reverted": true,
+   "retag_status": "reverted_after_2026-12-20_review"
   },
   {
    "num": "周日010",
@@ -273,7 +278,7 @@
    "category": "injury",
    "claim": "沙尔克：Schallenberg、Vozar存疑",
    "affects": "H",
-   "direction": "neutral",
+   "direction": "against_favorite",
    "position": "多人",
    "source": "https://www.bundesliga.com/en/bundesliga/news/team-news-line-ups-2026-27-bayern-dortmund-fantasy-20707?matchday=14",
    "source_date": "2026-12-20",
@@ -283,7 +288,8 @@
    "added_at": "2026-12-20T11:57:45",
    "note": "",
    "direction_original": "against_favorite",
-   "retag_note": "按 12-18 复盘逻辑降级 neutral：Schallenberg/Vozar 仅为存疑(reported)且非核心"
+   "retag_reverted": true,
+   "retag_status": "reverted_after_2026-12-20_review"
   },
   {
    "num": "周日015",
@@ -305,7 +311,7 @@
    "category": "injury",
    "claim": "亚特兰大：Carnesecchi、Hien伤缺",
    "affects": "H",
-   "direction": "neutral",
+   "direction": "against_favorite",
    "position": "门将/后卫",
    "source": "https://www.fotmob.com/matches/atalanta-vs-napoli/2ss9sz",
    "source_date": "2026-12-20",
@@ -315,7 +321,9 @@
    "added_at": "2026-12-20T11:57:45",
    "note": "",
    "direction_original": "against_favorite",
-   "retag_note": "按 12-18 复盘逻辑降级 neutral：那不勒斯 8 人伤缺（含德布劳内等）明显对冲且更重"
+   "retag_reverted": true,
+   "retag_status": "reverted_after_2026-12-20_review"
   }
- ]
+ ],
+ "revision_note": "2026-12-21 回滚：12-20复盘显示按 against_favorite 硬剔除热门属小样本过拟合；已恢复原方向，情报仅陈列、不参与概率/选腿。"
 }

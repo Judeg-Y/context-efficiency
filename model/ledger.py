@@ -332,6 +332,19 @@ def cmd_settle(args):
         except Exception as ex:
             print(f"  赛果抓取失败 {d}: {ex}")
 
+    # 人工核对赛果覆盖（官方接口未及时开奖时使用）：ledger/results_overrides/<bday>.json
+    ovp = LEDGER / "results_overrides" / f"{args.bday}.json"
+    if ovp.exists():
+        ov = json.loads(ovp.read_text(encoding="utf-8"))
+        for num, v in ov.items():
+            if isinstance(v, str):
+                v = {"score": v, "winFlag": ""}
+            r = res.setdefault(num, {"matchNumStr": num})
+            r["sectionsNo999"] = v.get("score", r.get("sectionsNo999", ""))
+            if v.get("winFlag"):
+                r["winFlag"] = v["winFlag"]
+        print(f"  人工核对赛果覆盖 {ovp.name}: {len(ov)} 条")
+
     rows, anomalies = [], []
     for m in pred["matches"]:
         if m["excluded"]:
@@ -376,12 +389,19 @@ def cmd_settle(args):
         })
 
     n = len(rows)
+    n_expected = pred["n_matches"] - pred["n_excluded"]
+    if (anomalies or n != n_expected) and not getattr(args, "force_partial", False):
+        print(f"\n!! 结算不完整：已结算 {n}/{n_expected}，异常 {len(anomalies)} 条；未落盘。")
+        print(f"   请在官方开奖后重跑，或补充 ledger/results_overrides/{args.bday}.json（人工核对赛果）")
+        print(f"   如确需落盘部分结果，加 --force-partial")
+        return 1
     out = {
         "bday": args.bday, "settled_at": now(),
         "pred_file": fn.name, "pred_sha256": stored,
         "model_version": pred["model_version"],
-        "n_predicted": pred["n_matches"] - pred["n_excluded"],
+        "n_predicted": n_expected,
         "n_settled": n, "anomalies": anomalies,
+        "results_overrides": ovp.name if ovp.exists() else None,
         "metrics": {
             "brier_final": sum(r["brier_final"] for r in rows) / n if n else None,
             "brier_market": sum(r["brier_market"] for r in rows) / n if n else None,
@@ -700,6 +720,7 @@ def main():
 
     p = sub.add_parser("settle")
     p.add_argument("--bday", required=True)
+    p.add_argument("--force-partial", action="store_true", help="即使有异常/缺赛果也强制落盘")
     p.set_defaults(fn=cmd_settle)
 
     p = sub.add_parser("review")

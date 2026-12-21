@@ -496,9 +496,20 @@ def cmd_sync(args):
     log("抓官方赛果历史…")
     end = datetime.date.fromisoformat(bd)
     begin = end - datetime.timedelta(days=args.history_days)
-    hist = fetch_results(begin.isoformat(), (end - datetime.timedelta(days=1)).isoformat())
-    write_json(DATA / "history.json", hist)
-    log(f"  赛果 {len(hist)} 场")
+    hist = None
+    for attempt in range(3):
+        try:
+            hist = fetch_results(begin.isoformat(), (end - datetime.timedelta(days=1)).isoformat())
+            break
+        except Exception as e:
+            log(f"  赛果抓取失败({attempt + 1}/3): {e}")
+            time.sleep(2)
+    if hist:
+        write_json(DATA / "history.json", hist)
+        log(f"  赛果 {len(hist)} 场")
+    else:
+        hist = read_json(DATA / "history.json", []) or []
+        log(f"  赛果抓取失败，沿用已有 history.json（{len(hist)} 场）")
 
     fixtures = []
     for d in sorted(set(r["date"] for r in rows)):
@@ -553,6 +564,16 @@ def cmd_sync(args):
                         if len(d) == 3:
                             books[bk["name"]] = d
         cons, per, sd = market_consensus(books)
+        if not cons:
+            o = row.get("odds") or {}
+            if all(o.get(k) for k in ("H", "D", "A")):
+                imp = [1.0 / float(o[k]) for k in ("H", "D", "A")]
+                s_imp = sum(imp)
+                cons = [x / s_imp for x in imp]
+                log(f"    odds {row['num']} 无锐利赔率，回退官方去水")
+            else:
+                log(f"    odds {row['num']} 无锐利赔率且无官方胜平负，跳过")
+                continue
         inj_h = [x for x in inj if x["fixture"]["id"] == fid and
                  x["team"]["id"] == f["teams"]["home"]["id"]]
         inj_a = [x for x in inj if x["fixture"]["id"] == fid and
@@ -576,7 +597,30 @@ def cmd_sync(args):
         log(f"    {row['num']} {row['home']} vs {row['away']} | 公司 {len(books)} | "
             f"市场 {None if not cons else [round(x, 3) for x in cons]}")
 
-    write_json(DATA / f"matches_{bd}.json", out)
+    if not out:
+        log("  api-football 不可用（无匹配/无赔率），回退官方去水构建 matches（仅含开售胜平负的场次）")
+        for row in rows:
+            o = row.get("odds") or {}
+            if not all(o.get(k) for k in ("H", "D", "A")):
+                log(f"    跳过 {row['num']} {row['home']} vs {row['away']}（未开售胜平负）")
+                continue
+            imp = [1.0 / float(o[k]) for k in ("H", "D", "A")]
+            s_imp = sum(imp)
+            out.append({
+                "num": row["num"], "league": row["league"], "home": row["home"], "away": row["away"],
+                "date": row["date"], "time": row["time"], "businessDate": row["businessDate"],
+                "official": o, "hhad": row.get("hhad"),
+                "fixture_id": None, "api_league": "", "api_country": "",
+                "api_home": row["home"], "api_away": row["away"], "venue": None, "referee": None,
+                "match_score": None, "books": {}, "per_book": {},
+                "market": [x / s_imp for x in imp], "market_sd": None,
+                "market_source": "official_devig_fallback",
+                "injuries_home": [], "injuries_away": [],
+            })
+    if not out:
+        log("  无可用场次，保留原 matches 文件不变（不覆盖）")
+    else:
+        write_json(DATA / f"matches_{bd}.json", out)
     q, _ = _quota()
     log(f"[{now_str()}] 完成。api-football 今日已用 {q['count']}/{APIFB_DAILY_LIMIT}")
     return out
