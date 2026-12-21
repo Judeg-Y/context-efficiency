@@ -1,0 +1,331 @@
+{
+ "bday": "2026-12-21",
+ "frozen_at": "2026-12-21T09:59:37",
+ "model_version": "v0-market-only",
+ "data_version": {
+  "audit/std_dataset.jsonl": "6fd0daf9cdca6e21",
+  "audit/raw_results.json": "a0b346ab40e5a3c7",
+  "audit/fd_cache": "426af905f2898daa"
+ },
+ "weights": {
+  "market": 1.0,
+  "elo": 0.0,
+  "llm": 0.0,
+  "injury": 0.0,
+  "rest": 0.0,
+  "form": 0.0
+ },
+ "n_matches": 5,
+ "n_excluded": 0,
+ "matches": [
+  {
+   "num": "周一001",
+   "league": "澳超",
+   "home": "麦克阿瑟",
+   "away": "中央海岸",
+   "date": "2026-12-21",
+   "time": "16:00",
+   "status": "ok",
+   "excluded": false,
+   "market_type": "had",
+   "hhad_line": null,
+   "odds_official": {
+    "H": 1.6,
+    "D": 3.78,
+    "A": 4.0
+   },
+   "overround": 0.13955026455026465,
+   "p_market": {
+    "H": 0.5484619849100406,
+    "D": 0.23215322112594314,
+    "A": 0.21938479396401622
+   },
+   "p_submodels": {
+    "market": {
+     "H": 0.5484619849100406,
+     "D": 0.23215322112594314,
+     "A": 0.21938479396401622
+    }
+   },
+   "p_final": {
+    "H": 0.5484619849100406,
+    "D": 0.23215322112594317,
+    "A": 0.21938479396401622
+   },
+   "adj_clr": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "divergence": 2.7755575615628914e-17,
+   "enabled_factors": [
+    "market"
+   ],
+   "weights": {
+    "market": 1.0,
+    "elo": 0.0,
+    "llm": 0.0,
+    "injury": 0.0,
+    "rest": 0.0,
+    "form": 0.0
+   },
+   "evidence": [],
+   "intel_flags": [],
+   "shadow": {
+    "p_poisson": null,
+    "p_dixon_coles": null,
+    "note": "队名未映射到 football-data",
+    "affects_production": false
+   }
+  },
+  {
+   "num": "周一002",
+   "league": "葡超",
+   "home": "里奥阿维",
+   "away": "本菲卡",
+   "date": "2026-12-22",
+   "time": "02:45",
+   "status": "ok",
+   "excluded": false,
+   "market_type": "hhad",
+   "hhad_line": "+2",
+   "odds_official": {
+    "H": 2.8,
+    "D": 4.24,
+    "A": 1.83
+   },
+   "overround": 0.13944000117832456,
+   "p_market": {
+    "H": 0.313437176835574,
+    "D": 0.20698681489141676,
+    "A": 0.47957600827300934
+   },
+   "p_submodels": {
+    "market": {
+     "H": 0.313437176835574,
+     "D": 0.20698681489141676,
+     "A": 0.47957600827300934
+    }
+   },
+   "p_final": {
+    "H": 0.313437176835574,
+    "D": 0.20698681489141676,
+    "A": 0.4795760082730093
+   },
+   "adj_clr": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "divergence": 5.551115123125783e-17,
+   "enabled_factors": [
+    "market"
+   ],
+   "weights": {
+    "market": 1.0,
+    "elo": 0.0,
+    "llm": 0.0,
+    "injury": 0.0,
+    "rest": 0.0,
+    "form": 0.0
+   },
+   "evidence": [],
+   "intel_flags": [],
+   "shadow": {
+    "p_poisson": [
+     0.020354955955549644,
+     0.04023120945477944,
+     0.939413834589671
+    ],
+    "p_dixon_coles": [
+     0.019751176749743176,
+     0.04143876786639237,
+     0.9388100553838644
+    ],
+    "note": "λh=0.89 λa=4.93",
+    "affects_production": false
+   }
+  },
+  {
+   "num": "周一003",
+   "league": "英超",
+   "home": "切尔西",
+   "away": "维拉",
+   "date": "2026-12-22",
+   "time": "04:00",
+   "status": "ok",
+   "excluded": false,
+   "market_type": "had",
+   "hhad_line": null,
+   "odds_official": {
+    "H": 1.84,
+    "D": 3.6,
+    "A": 3.15
+   },
+   "overround": 0.1387163561076603,
+   "p_market": {
+    "H": 0.4772727272727273,
+    "D": 0.24393939393939398,
+    "A": 0.2787878787878788
+   },
+   "p_submodels": {
+    "market": {
+     "H": 0.4772727272727273,
+     "D": 0.24393939393939398,
+     "A": 0.2787878787878788
+    }
+   },
+   "p_final": {
+    "H": 0.47727272727272724,
+    "D": 0.24393939393939396,
+    "A": 0.2787878787878788
+   },
+   "adj_clr": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "divergence": 5.551115123125783e-17,
+   "enabled_factors": [
+    "market"
+   ],
+   "weights": {
+    "market": 1.0,
+    "elo": 0.0,
+    "llm": 0.0,
+    "injury": 0.0,
+    "rest": 0.0,
+    "form": 0.0
+   },
+   "evidence": [],
+   "intel_flags": [],
+   "shadow": {
+    "p_poisson": null,
+    "p_dixon_coles": null,
+    "note": "队名未映射到 football-data",
+    "affects_production": false
+   }
+  },
+  {
+   "num": "周一004",
+   "league": "西甲",
+   "home": "毕尔巴鄂",
+   "away": "贝蒂斯",
+   "date": "2026-12-22",
+   "time": "04:00",
+   "status": "ok",
+   "excluded": false,
+   "market_type": "had",
+   "hhad_line": null,
+   "odds_official": {
+    "H": 1.87,
+    "D": 3.3,
+    "A": 3.32
+   },
+   "overround": 0.13899448059618136,
+   "p_market": {
+    "H": 0.46950127274441406,
+    "D": 0.2660507212218347,
+    "A": 0.26444800603375135
+   },
+   "p_submodels": {
+    "market": {
+     "H": 0.46950127274441406,
+     "D": 0.2660507212218347,
+     "A": 0.26444800603375135
+    }
+   },
+   "p_final": {
+    "H": 0.46950127274441406,
+    "D": 0.2660507212218347,
+    "A": 0.26444800603375135
+   },
+   "adj_clr": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "divergence": 0.0,
+   "enabled_factors": [
+    "market"
+   ],
+   "weights": {
+    "market": 1.0,
+    "elo": 0.0,
+    "llm": 0.0,
+    "injury": 0.0,
+    "rest": 0.0,
+    "form": 0.0
+   },
+   "evidence": [],
+   "intel_flags": [],
+   "shadow": {
+    "p_poisson": null,
+    "p_dixon_coles": null,
+    "note": "队名未映射到 football-data",
+    "affects_production": false
+   }
+  },
+  {
+   "num": "周一005",
+   "league": "葡超",
+   "home": "法马利康",
+   "away": "波尔图",
+   "date": "2026-12-22",
+   "time": "04:45",
+   "status": "ok",
+   "excluded": false,
+   "market_type": "had",
+   "hhad_line": null,
+   "odds_official": {
+    "H": 7.3,
+    "D": 4.4,
+    "A": 1.29
+   },
+   "overround": 0.13945282709220264,
+   "p_market": {
+    "H": 0.1202211255374579,
+    "D": 0.19945777645987334,
+    "A": 0.6803210980026687
+   },
+   "p_submodels": {
+    "market": {
+     "H": 0.1202211255374579,
+     "D": 0.19945777645987334,
+     "A": 0.6803210980026687
+    }
+   },
+   "p_final": {
+    "H": 0.12022112553745788,
+    "D": 0.1994577764598734,
+    "A": 0.6803210980026687
+   },
+   "adj_clr": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "divergence": 5.551115123125783e-17,
+   "enabled_factors": [
+    "market"
+   ],
+   "weights": {
+    "market": 1.0,
+    "elo": 0.0,
+    "llm": 0.0,
+    "injury": 0.0,
+    "rest": 0.0,
+    "form": 0.0
+   },
+   "evidence": [],
+   "intel_flags": [],
+   "shadow": {
+    "p_poisson": null,
+    "p_dixon_coles": null,
+    "note": "队名未映射到 football-data",
+    "affects_production": false
+   }
+  }
+ ],
+ "sha256": "a295d26b4ed12a29c2fa4abfd32336b2d5564543e63ffa4dfe5950975bf950e4"
+}

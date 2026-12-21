@@ -1,0 +1,116 @@
+{
+ "business_date": "2026-12-21",
+ "frozen_at": "2026-12-21T10:02:12",
+ "source_prediction": "ledger/predictions/2026-12-21_a295d26b4ed1.json",
+ "probability_basis": "竞彩官方去水（v0-market-only）；api-football 停用，无锐利共识",
+ "tickets": [
+  {
+   "id": "agent_4leg",
+   "owner": "agent",
+   "type": "4串1（002-005，命中优先版）",
+   "stake_yuan": 2.0,
+   "legs": [
+    {
+     "num": "周一002",
+     "match": "里奥阿维 vs 本菲卡",
+     "market_type": "hhad",
+     "hhad_line": "+2",
+     "pick": "A",
+     "pick_label": "让负（本菲卡净胜3球+）",
+     "odds": 1.83,
+     "p_official_devig": 0.479576
+    },
+    {
+     "num": "周一003",
+     "match": "切尔西 vs 维拉",
+     "market_type": "hhad",
+     "hhad_line": "-1",
+     "pick": "A",
+     "pick_label": "让负（维拉不败）",
+     "odds": 1.72,
+     "p_official_devig": 0.510156
+    },
+    {
+     "num": "周一004",
+     "match": "毕尔巴鄂 vs 贝蒂斯",
+     "market_type": "hhad",
+     "hhad_line": "-1",
+     "pick": "A",
+     "pick_label": "让负（贝蒂斯不败）",
+     "odds": 1.7,
+     "p_official_devig": 0.516351
+    },
+    {
+     "num": "周一005",
+     "match": "法马利康 vs 波尔图",
+     "market_type": "had",
+     "hhad_line": null,
+     "pick": "A",
+     "pick_label": "客胜",
+     "odds": 1.29,
+     "p_official_devig": 0.680321
+    }
+   ],
+   "n_legs": 4,
+   "odds": 6.9027,
+   "hit_prob": 0.08594475,
+   "hit_prob_pct": 8.59,
+   "potential_payout_yuan": 13.81,
+   "ev": -0.4068,
+   "note": "用户指定仅做 002-005 四串一；001 不做。002 仅开让球盘（+2）。003/004 取让负=维拉/贝蒂斯不败（命中优先）；005 取客胜。",
+   "alternatives": [
+    {
+     "id": "agent_4leg_aggressive",
+     "desc": "进取版：002让负 + 003主胜 + 004主胜 + 005客胜",
+     "legs": [
+      {
+       "num": "周一002",
+       "match": "里奥阿维 vs 本菲卡",
+       "market_type": "hhad",
+       "hhad_line": "+2",
+       "pick": "A",
+       "pick_label": "让负（本菲卡净胜3球+）",
+       "odds": 1.83,
+       "p_official_devig": 0.479576
+      },
+      {
+       "num": "周一003",
+       "match": "切尔西 vs 维拉",
+       "market_type": "had",
+       "hhad_line": null,
+       "pick": "H",
+       "pick_label": "主胜",
+       "odds": 1.84,
+       "p_official_devig": 0.477273
+      },
+      {
+       "num": "周一004",
+       "match": "毕尔巴鄂 vs 贝蒂斯",
+       "market_type": "had",
+       "hhad_line": null,
+       "pick": "H",
+       "pick_label": "主胜",
+       "odds": 1.87,
+       "p_official_devig": 0.469501
+      },
+      {
+       "num": "周一005",
+       "match": "法马利康 vs 波尔图",
+       "market_type": "had",
+       "hhad_line": null,
+       "pick": "A",
+       "pick_label": "客胜",
+       "odds": 1.29,
+       "p_official_devig": 0.680321
+      }
+     ],
+     "odds": 8.1227,
+     "hit_prob": 0.07310965,
+     "hit_prob_pct": 7.31,
+     "potential_payout_yuan": 16.25,
+     "ev": -0.4062
+    }
+   ]
+  }
+ ]
+}
