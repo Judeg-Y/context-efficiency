@@ -1,0 +1,50 @@
+{
+ "data": {
+  "n": 10624,
+  "from": "2024-08-01",
+  "to": "2026-12-20",
+  "train": 6552,
+  "test": 4072
+ },
+ "features": [
+  "elo_diff/100",
+  "home_ppg5_centered",
+  "home_unbeaten_streak/5",
+  "away_ppg5_inverted",
+  "away_winless_streak/5",
+  "rest_diff/5",
+  "h2h_home_edge",
+  "form_ppg_diff"
+ ],
+ "params": {
+  "alpha": 1.069540056292678,
+  "bH": -0.04150237997712987,
+  "bD": 0.015951890631984093,
+  "beta": {
+   "elo_diff/100": -0.013099101595462546,
+   "home_ppg5_centered": 0.006603715592914414,
+   "home_unbeaten_streak/5": 0.005732077839617454,
+   "away_ppg5_inverted": 0.003590858531731626,
+   "away_winless_streak/5": -0.035231772171214745,
+   "rest_diff/5": -0.0037503857758360865,
+   "h2h_home_edge": -0.009422403052811385,
+   "form_ppg_diff": -0.002415538389314934
+  }
+ },
+ "train": {
+  "market_ll": 0.9840749084314189,
+  "market_brier": 0.5865651112645027,
+  "model_ll": 0.9833752805164504,
+  "model_brier": 0.5861585522337954
+ },
+ "test": {
+  "market_ll": 0.9870909127621287,
+  "market_brier": 0.5884828428984217,
+  "model_ll": 0.9883359150650743,
+  "model_brier": 0.5893773075647827,
+  "dLL_mean": 0.0012450023029455762,
+  "dLL_se": 0.0007027897759914586,
+  "market_acc": 0.5240667976424361,
+  "model_acc": 0.5238212180746562
+ }
+}
