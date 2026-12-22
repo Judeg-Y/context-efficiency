@@ -1,0 +1,93 @@
+{
+ "rows": 1034,
+ "days": 84,
+ "from": "2026-09-22",
+ "to": "2026-12-20",
+ "topk": {
+  "4": {
+   "days": 78,
+   "legs": 312,
+   "leg_hit_pct": 67.9,
+   "all_hit_days": 16,
+   "all_hit_day_pct": 20.5,
+   "leg_ev_pct": -8.8,
+   "parlay_roi_pct": -20.7
+  },
+  "6": {
+   "days": 70,
+   "legs": 420,
+   "leg_hit_pct": 64.0,
+   "all_hit_days": 4,
+   "all_hit_day_pct": 5.7,
+   "leg_ev_pct": -11.8,
+   "parlay_roi_pct": -49.5
+  },
+  "8": {
+   "days": 58,
+   "legs": 464,
+   "leg_hit_pct": 63.6,
+   "all_hit_days": 2,
+   "all_hit_day_pct": 3.4,
+   "leg_ev_pct": -10.0,
+   "parlay_roi_pct": -75.4
+  }
+ },
+ "rules": {
+  "pf>=0.55": {
+   "n": 448,
+   "hit_pct": 66.7,
+   "ev_pct": -11.2,
+   "days_ge4": 49,
+   "days_ge6": 35,
+   "days_ge8": 21
+  },
+  "pf>=0.60": {
+   "n": 351,
+   "hit_pct": 70.4,
+   "ev_pct": -9.5,
+   "days_ge4": 43,
+   "days_ge6": 23,
+   "days_ge8": 12
+  },
+  "pf>=0.65": {
+   "n": 239,
+   "hit_pct": 73.2,
+   "ev_pct": -9.7,
+   "days_ge4": 29,
+   "days_ge6": 10,
+   "days_ge8": 1
+  },
+  "pf 0.60-0.80": {
+   "n": 341,
+   "hit_pct": 69.5,
+   "ev_pct": -10.0,
+   "days_ge4": 41,
+   "days_ge6": 21,
+   "days_ge8": 12
+  },
+  "pf>=0.60且主队热门": {
+   "n": 250,
+   "hit_pct": 70.8,
+   "ev_pct": -8.9,
+   "days_ge4": 26,
+   "days_ge6": 11,
+   "days_ge8": 4
+  },
+  "pf>=0.55且平赔概率<0.22": {
+   "n": 359,
+   "hit_pct": 69.4,
+   "ev_pct": -10.2,
+   "days_ge4": 45,
+   "days_ge6": 24,
+   "days_ge8": 11
+  },
+  "pf>=0.60主队+平概率<0.24": {
+   "n": 249,
+   "hit_pct": 70.7,
+   "ev_pct": -9.1,
+   "days_ge4": 26,
+   "days_ge6": 11,
+   "days_ge8": 4
+  }
+ }
+}
