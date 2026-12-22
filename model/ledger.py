@@ -23,6 +23,13 @@ import sys, json, math, hashlib, pathlib, datetime, collections, argparse
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
+try:
+    import v1 as v1mod
+except Exception:
+    try:
+        from model import v1 as v1mod
+    except Exception:
+        v1mod = None
 LEDGER = ROOT / "ledger"
 PRED = LEDGER / "predictions"
 SETTLE = LEDGER / "settlements"
@@ -214,6 +221,11 @@ def cmd_freeze(args):
     vers = load_versions()
     mver = vers.get("active") or "v0-market-only"
     weights = {"market": 1.0, "elo": 0.0, "llm": 0.0, "injury": 0.0, "rest": 0.0, "form": 0.0}
+    use_v1 = bool(v1mod and mver == v1mod.VERSION_NAME)
+    v1_state = v1mod.build_state() if use_v1 else None
+    if use_v1:
+        weights = {"market": 1.0, "v1_12ind": 1.0}
+        print(f"启用 {mver}：市场去水 + 12项指标（历史可得10项，天气/伤停固定5分）")
 
     # 读取赛前结构化情报标记（无标记则为空，不影响概率）
     gp = load_goals()
@@ -246,18 +258,31 @@ def cmd_freeze(args):
         s = sum(q)
         p_mkt = [x / s for x in q]
 
-        # 各子模型输出（当前仅市场模型启用）
+        # 各子模型输出
         sub = {"market": p_mkt}
-        # 综合：CLR 空间调整，adj 全 0 时严格等于市场
-        adj = [0.0, 0.0, 0.0]
+        v1_info = None
         base = [math.log(max(p, 1e-9)) for p in p_mkt]
-        z = [base[i] + adj[i] for i in range(3)]
-        m = max(z)
-        e = [math.exp(x - m) for x in z]
-        tot = sum(e)
-        p_final = [x / tot for x in e]
+        if use_v1:
+            try:
+                glf = float(hh.get("line")) if hh.get("line") not in (None, "") else 0.0
+            except Exception:
+                glf = 0.0
+            v1_info = v1_state.predict(r["home"], r["away"], r.get("league") or "", bday, p_mkt, glf)
+            p_final = v1_info["p_v1"]
+            sub["v1_12ind"] = p_final
+            adj = [math.log(max(p_final[i], 1e-9)) - base[i] for i in range(3)]
+            am = sum(adj) / 3.0
+            adj = [x - am for x in adj]
+        else:
+            # 市场模型：CLR 空间调整，adj 全 0 时严格等于市场
+            adj = [0.0, 0.0, 0.0]
+            z = [base[i] + adj[i] for i in range(3)]
+            m = max(z)
+            e = [math.exp(x - m) for x in z]
+            tot = sum(e)
+            p_final = [x / tot for x in e]
 
-        matches.append({
+        mrec = {
             "num": r["num"], "league": r["league"],
             "home": r["home"], "away": r["away"],
             "date": r["date"], "time": r["time"],
@@ -275,7 +300,11 @@ def cmd_freeze(args):
             "evidence": args.evidence or [],
             "intel_flags": [f for f in intel_flags if f.get("num") == r["num"]],
             "shadow": _shadow_block(r, gp, aidx),
-        })
+        }
+        if v1_info:
+            mrec["v1_dials"] = v1_info["dial_scores"]
+            mrec["v1_detail"] = v1_info["detail"]
+        matches.append(mrec)
 
     payload = {
         "bday": bday,
