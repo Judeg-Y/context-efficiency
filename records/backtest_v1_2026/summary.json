@@ -1,0 +1,103 @@
+{
+ "method": "v1 = 市场去水锚点 + 12项指标(10项历史可得，2项中性5分)，权重训练2024-08~2025-12冻结",
+ "n_test": 4072,
+ "hit": 2115,
+ "miss": 1957,
+ "hit_rate": 51.94,
+ "market_hit": 2134,
+ "market_hit_rate": 52.41,
+ "diff_matches": 209,
+ "diff_hit": 58,
+ "diff_market_hit": 77,
+ "by_month": {
+  "2026-01": {
+   "n": 515,
+   "hit": 256,
+   "hit_rate": 49.71,
+   "market_hit": 259,
+   "market_hit_rate": 50.29
+  },
+  "2026-02": {
+   "n": 258,
+   "hit": 132,
+   "hit_rate": 51.16,
+   "market_hit": 132,
+   "market_hit_rate": 51.16
+  },
+  "2026-03": {
+   "n": 390,
+   "hit": 198,
+   "hit_rate": 50.77,
+   "market_hit": 202,
+   "market_hit_rate": 51.79
+  },
+  "2026-04": {
+   "n": 433,
+   "hit": 217,
+   "hit_rate": 50.12,
+   "market_hit": 217,
+   "market_hit_rate": 50.12
+  },
+  "2026-05": {
+   "n": 419,
+   "hit": 209,
+   "hit_rate": 49.88,
+   "market_hit": 207,
+   "market_hit_rate": 49.4
+  },
+  "2026-06": {
+   "n": 127,
+   "hit": 73,
+   "hit_rate": 57.48,
+   "market_hit": 73,
+   "market_hit_rate": 57.48
+  },
+  "2026-07": {
+   "n": 190,
+   "hit": 101,
+   "hit_rate": 53.16,
+   "market_hit": 104,
+   "market_hit_rate": 54.74
+  },
+  "2026-08": {
+   "n": 395,
+   "hit": 219,
+   "hit_rate": 55.44,
+   "market_hit": 217,
+   "market_hit_rate": 54.94
+  },
+  "2026-09": {
+   "n": 393,
+   "hit": 218,
+   "hit_rate": 55.47,
+   "market_hit": 222,
+   "market_hit_rate": 56.49
+  },
+  "2026-10": {
+   "n": 382,
+   "hit": 205,
+   "hit_rate": 53.66,
+   "market_hit": 210,
+   "market_hit_rate": 54.97
+  },
+  "2026-11": {
+   "n": 358,
+   "hit": 194,
+   "hit_rate": 54.19,
+   "market_hit": 200,
+   "market_hit_rate": 55.87
+  },
+  "2026-12": {
+   "n": 212,
+   "hit": 93,
+   "hit_rate": 43.87,
+   "market_hit": 91,
+   "market_hit_rate": 42.92
+  }
+ },
+ "params": {
+  "alpha": 1.1546237275008904,
+  "bH": -0.01705244897116073,
+  "bD": 0.05263754133181582
+ }
+}
