@@ -1,0 +1,62 @@
+{
+ "first8_模型A(12指标+市场)": {
+  "label": "first8 | 模型A(12指标+市场)",
+  "days": 213,
+  "suit_hit": 63.5,
+  "unsuit_hit": 43.43,
+  "suit_all4_pct": 18.78,
+  "unsuit_all4_pct": 4.23,
+  "suit_roi": -23.6,
+  "unsuit_roi": -29.9,
+  "mkt_top4_hit": 63.15,
+  "mkt_top4_all4_pct": 18.31,
+  "mkt_top4_roi": -23.8,
+  "suit_minus_unsuit_pp_per_day": 20.07,
+  "diff_se_pp": 2.36
+ },
+ "first8_模型B(纯指标,不看市场)": {
+  "label": "first8 | 模型B(纯指标,不看市场)",
+  "days": 213,
+  "suit_hit": 58.45,
+  "unsuit_hit": 47.42,
+  "suit_all4_pct": 12.68,
+  "unsuit_all4_pct": 6.57,
+  "suit_roi": -32.7,
+  "unsuit_roi": -32.8,
+  "mkt_top4_hit": 63.15,
+  "mkt_top4_all4_pct": 18.31,
+  "mkt_top4_roi": -23.8,
+  "suit_minus_unsuit_pp_per_day": 11.03,
+  "diff_se_pp": 2.23
+ },
+ "top8mkt_模型A(12指标+市场)": {
+  "label": "top8mkt | 模型A(12指标+市场)",
+  "days": 213,
+  "suit_hit": 68.66,
+  "unsuit_hit": 54.23,
+  "suit_all4_pct": 23.47,
+  "unsuit_all4_pct": 8.92,
+  "suit_roi": -32.1,
+  "unsuit_roi": -36.8,
+  "mkt_top4_hit": 68.9,
+  "mkt_top4_all4_pct": 23.47,
+  "mkt_top4_roi": -33.2,
+  "suit_minus_unsuit_pp_per_day": 14.44,
+  "diff_se_pp": 2.29
+ },
+ "top8mkt_模型B(纯指标,不看市场)": {
+  "label": "top8mkt | 模型B(纯指标,不看市场)",
+  "days": 213,
+  "suit_hit": 65.14,
+  "unsuit_hit": 57.04,
+  "suit_all4_pct": 17.37,
+  "unsuit_all4_pct": 9.86,
+  "suit_roi": -45.2,
+  "unsuit_roi": -52.6,
+  "mkt_top4_hit": 68.9,
+  "mkt_top4_all4_pct": 23.47,
+  "mkt_top4_roi": -33.2,
+  "suit_minus_unsuit_pp_per_day": 8.1,
+  "diff_se_pp": 2.37
+ }
+}
