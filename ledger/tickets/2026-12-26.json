@@ -1,0 +1,103 @@
+{
+ "business_date": "2026-12-26",
+ "frozen_at": "2026-12-25T14:25:59+08:00",
+ "source_prediction": "ledger/predictions/2026-12-26_01693230fa6a.json",
+ "probability_basis": "竞彩官方去水（ledger/predictions 冻结 v1-market-12ind）；AI判断层影子见 research/shadow/judgment_2026-12-26.json",
+ "judgment_shadow": "research/shadow/judgment_2026-12-26.json",
+ "tickets": [
+  {
+   "id": "user_7leg",
+   "owner": "user",
+   "type": "7串1（用户方案）",
+   "stake_yuan": 2.0,
+   "legs": [
+    {
+     "num": "周六001",
+     "match": "西悉尼 vs 纽喷气机",
+     "market_type": "had",
+     "hhad_line": null,
+     "pick": "H",
+     "pick_label": "主胜",
+     "odds": 1.49,
+     "p_official_devig": 0.589042,
+     "p_v1": 0.565646
+    },
+    {
+     "num": "周六002",
+     "match": "维拉 vs 利兹联",
+     "market_type": "had",
+     "hhad_line": null,
+     "pick": "H",
+     "pick_label": "主胜",
+     "odds": 2.0,
+     "p_official_devig": 0.438867,
+     "p_v1": 0.417518
+    },
+    {
+     "num": "周六005",
+     "match": "埃弗顿 vs 桑德兰",
+     "market_type": "had",
+     "hhad_line": null,
+     "pick": "D",
+     "pick_label": "平",
+     "odds": 3.3,
+     "p_official_devig": 0.266002,
+     "p_v1": 0.270123
+    },
+    {
+     "num": "周六006",
+     "match": "热刺 vs 伯恩茅斯",
+     "market_type": "had",
+     "hhad_line": null,
+     "pick": "D",
+     "pick_label": "平",
+     "odds": 3.15,
+     "p_official_devig": 0.278544,
+     "p_v1": 0.282011
+    },
+    {
+     "num": "周六007",
+     "match": "伊普斯 vs 布伦特",
+     "market_type": "had",
+     "hhad_line": null,
+     "pick": "H",
+     "pick_label": "主胜",
+     "odds": 4.5,
+     "p_official_devig": 0.194956,
+     "p_v1": 0.194691
+    },
+    {
+     "num": "周六016",
+     "match": "赫尔城 vs 利物浦",
+     "market_type": "had",
+     "hhad_line": null,
+     "pick": "H",
+     "pick_label": "主胜",
+     "odds": 5.65,
+     "p_official_devig": 0.155316,
+     "p_v1": 0.146765
+    },
+    {
+     "num": "周六017",
+     "match": "纽卡斯尔 vs 曼城",
+     "market_type": "had",
+     "hhad_line": null,
+     "pick": "D",
+     "pick_label": "平",
+     "odds": 3.8,
+     "p_official_devig": 0.23094,
+     "p_v1": 0.226152
+    }
+   ],
+   "n_legs": 7,
+   "odds": 2992.8525,
+   "hit_prob": 0.00013394,
+   "hit_prob_pct": 0.0134,
+   "hit_prob_v1": 0.00011626,
+   "potential_payout_yuan": 5985.71,
+   "ev": -0.5991,
+   "ev_v1": -0.6521,
+   "note": "用户自选：001主胜 / 002主胜 / 005平 / 006平 / 007主胜 / 016主胜 / 017平；默认2元；全部胜平负盘；判断层仅001同向，其余6腿与判断层不同。"
+  }
+ ]
+}
